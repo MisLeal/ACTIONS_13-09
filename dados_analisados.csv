@@ -1,0 +1,2300 @@
+tipo_contacto,agente_accion,fecha_accion,NOME,Total
+cd,ext_aguisouz,2025-09-03,Aguida Manoela Pereira de Souza,26
+cd,ext_aguisouz,2025-09-04,Aguida Manoela Pereira de Souza,8
+cd,ext_aguisouz,2025-09-05,Aguida Manoela Pereira de Souza,5
+cd,ext_aguisouz,2025-09-08,Aguida Manoela Pereira de Souza,12
+cd,ext_aguisouz,2025-09-09,Aguida Manoela Pereira de Souza,8
+cd,ext_aguisouz,2025-09-12,Aguida Manoela Pereira de Souza,24
+cd,ext_alesr,2025-09-03,Alessandro Ferreira Rodrigues,26
+cd,ext_alesr,2025-09-04,Alessandro Ferreira Rodrigues,26
+cd,ext_alesr,2025-09-05,Alessandro Ferreira Rodrigues,33
+cd,ext_alesr,2025-09-06,Alessandro Ferreira Rodrigues,22
+cd,ext_alesr,2025-09-08,Alessandro Ferreira Rodrigues,30
+cd,ext_alesr,2025-09-09,Alessandro Ferreira Rodrigues,41
+cd,ext_alesr,2025-09-10,Alessandro Ferreira Rodrigues,22
+cd,ext_alesr,2025-09-11,Alessandro Ferreira Rodrigues,32
+cd,ext_alesr,2025-09-12,Alessandro Ferreira Rodrigues,28
+cd,ext_alesr,2025-09-13,Alessandro Ferreira Rodrigues,5
+cd,ext_anderoc,2025-09-09,ANDERSON JORGE DUARTE DA ROCHA ,35
+cd,ext_anderoc,2025-09-10,ANDERSON JORGE DUARTE DA ROCHA ,71
+cd,ext_anderoc,2025-09-11,ANDERSON JORGE DUARTE DA ROCHA ,27
+cd,ext_anderoc,2025-09-12,ANDERSON JORGE DUARTE DA ROCHA ,57
+cd,ext_anivo,2025-09-03,Ana Clara Dos Santos Ivo,16
+cd,ext_anivo,2025-09-04,Ana Clara Dos Santos Ivo,14
+cd,ext_anivo,2025-09-05,Ana Clara Dos Santos Ivo,6
+cd,ext_anivo,2025-09-06,Ana Clara Dos Santos Ivo,17
+cd,ext_anivo,2025-09-08,Ana Clara Dos Santos Ivo,10
+cd,ext_anivo,2025-09-09,Ana Clara Dos Santos Ivo,11
+cd,ext_anivo,2025-09-11,Ana Clara Dos Santos Ivo,12
+cd,ext_anivo,2025-09-12,Ana Clara Dos Santos Ivo,13
+cd,ext_anivo,2025-09-13,Ana Clara Dos Santos Ivo,2
+cd,ext_anmart,2025-09-03,Andreia Torres Rocha Martins,33
+cd,ext_anmart,2025-09-04,Andreia Torres Rocha Martins,34
+cd,ext_anmart,2025-09-05,Andreia Torres Rocha Martins,25
+cd,ext_anmart,2025-09-06,Andreia Torres Rocha Martins,11
+cd,ext_anmart,2025-09-08,Andreia Torres Rocha Martins,29
+cd,ext_anmart,2025-09-09,Andreia Torres Rocha Martins,33
+cd,ext_anmart,2025-09-10,Andreia Torres Rocha Martins,29
+cd,ext_anmart,2025-09-11,Andreia Torres Rocha Martins,33
+cd,ext_anmart,2025-09-12,Andreia Torres Rocha Martins,38
+cd,ext_anmart,2025-09-13,Andreia Torres Rocha Martins,2
+cd,ext_annl,2025-09-10,ANNA LUIZA RIBEIRO COSTA ,1
+cd,ext_asilv,2025-09-03,ANA CAROLINA DOS SANTOS SILVA,18
+cd,ext_asilv,2025-09-04,ANA CAROLINA DOS SANTOS SILVA,38
+cd,ext_asilv,2025-09-05,ANA CAROLINA DOS SANTOS SILVA,49
+cd,ext_asilv,2025-09-06,ANA CAROLINA DOS SANTOS SILVA,38
+cd,ext_asilv,2025-09-08,ANA CAROLINA DOS SANTOS SILVA,36
+cd,ext_asilv,2025-09-09,ANA CAROLINA DOS SANTOS SILVA,38
+cd,ext_asilv,2025-09-10,ANA CAROLINA DOS SANTOS SILVA,48
+cd,ext_asilv,2025-09-11,ANA CAROLINA DOS SANTOS SILVA,42
+cd,ext_asilv,2025-09-12,ANA CAROLINA DOS SANTOS SILVA,38
+cd,ext_asilv,2025-09-13,ANA CAROLINA DOS SANTOS SILVA,8
+cd,ext_ayxavier,2025-09-03,AYLA MIRANDA XAVIER,61
+cd,ext_ayxavier,2025-09-04,AYLA MIRANDA XAVIER,69
+cd,ext_ayxavier,2025-09-05,AYLA MIRANDA XAVIER,102
+cd,ext_ayxavier,2025-09-06,AYLA MIRANDA XAVIER,3
+cd,ext_ayxavier,2025-09-08,AYLA MIRANDA XAVIER,89
+cd,ext_ayxavier,2025-09-09,AYLA MIRANDA XAVIER,70
+cd,ext_ayxavier,2025-09-10,AYLA MIRANDA XAVIER,29
+cd,ext_ayxavier,2025-09-11,AYLA MIRANDA XAVIER,11
+cd,ext_ayxavier,2025-09-12,AYLA MIRANDA XAVIER,26
+cd,ext_ayxavier,2025-09-13,AYLA MIRANDA XAVIER,1
+cd,ext_beatraze,2025-09-03,Beatriz Saraiva de Azevedo,15
+cd,ext_beatraze,2025-09-04,Beatriz Saraiva de Azevedo,13
+cd,ext_beatraze,2025-09-05,Beatriz Saraiva de Azevedo,14
+cd,ext_beatraze,2025-09-06,Beatriz Saraiva de Azevedo,9
+cd,ext_beatraze,2025-09-08,Beatriz Saraiva de Azevedo,15
+cd,ext_beatraze,2025-09-09,Beatriz Saraiva de Azevedo,12
+cd,ext_beatraze,2025-09-10,Beatriz Saraiva de Azevedo,14
+cd,ext_beatraze,2025-09-11,Beatriz Saraiva de Azevedo,3
+cd,ext_beatraze,2025-09-12,Beatriz Saraiva de Azevedo,11
+cd,ext_beatraze,2025-09-13,Beatriz Saraiva de Azevedo,2
+cd,ext_besilv,2025-09-03,Beatriz Soares Da Silva,11
+cd,ext_besilv,2025-09-04,Beatriz Soares Da Silva,7
+cd,ext_besilv,2025-09-05,Beatriz Soares Da Silva,14
+cd,ext_besilv,2025-09-06,Beatriz Soares Da Silva,3
+cd,ext_besilv,2025-09-08,Beatriz Soares Da Silva,14
+cd,ext_besilv,2025-09-09,Beatriz Soares Da Silva,3
+cd,ext_besilv,2025-09-10,Beatriz Soares Da Silva,8
+cd,ext_besilv,2025-09-11,Beatriz Soares Da Silva,2
+cd,ext_besilv,2025-09-12,Beatriz Soares Da Silva,1
+cd,ext_bev,2025-09-03,BEATRIZ NEIVA SOUZA VIEIRA ,125
+cd,ext_bev,2025-09-04,BEATRIZ NEIVA SOUZA VIEIRA ,124
+cd,ext_bev,2025-09-05,BEATRIZ NEIVA SOUZA VIEIRA ,31
+cd,ext_bev,2025-09-08,BEATRIZ NEIVA SOUZA VIEIRA ,86
+cd,ext_bev,2025-09-09,BEATRIZ NEIVA SOUZA VIEIRA ,145
+cd,ext_bev,2025-09-10,BEATRIZ NEIVA SOUZA VIEIRA ,164
+cd,ext_bev,2025-09-11,BEATRIZ NEIVA SOUZA VIEIRA ,172
+cd,ext_brebrito,2025-09-03,Brenda Gabrielle Lima Brito,4
+cd,ext_brebrito,2025-09-04,Brenda Gabrielle Lima Brito,8
+cd,ext_brebrito,2025-09-05,Brenda Gabrielle Lima Brito,1
+cd,ext_brebrito,2025-09-10,Brenda Gabrielle Lima Brito,3
+cd,ext_brebrito,2025-09-11,Brenda Gabrielle Lima Brito,1
+cd,ext_brebrito,2025-09-12,Brenda Gabrielle Lima Brito,16
+cd,ext_brenndna,2025-09-05,Brennda Yasmin Alves Do Nascimento,52
+cd,ext_brenndna,2025-09-06,Brennda Yasmin Alves Do Nascimento,52
+cd,ext_brenndna,2025-09-08,Brennda Yasmin Alves Do Nascimento,67
+cd,ext_brenndna,2025-09-09,Brennda Yasmin Alves Do Nascimento,70
+cd,ext_brenndna,2025-09-10,Brennda Yasmin Alves Do Nascimento,66
+cd,ext_brenndna,2025-09-11,Brennda Yasmin Alves Do Nascimento,72
+cd,ext_brenndna,2025-09-12,Brennda Yasmin Alves Do Nascimento,83
+cd,ext_brenndna,2025-09-13,Brennda Yasmin Alves Do Nascimento,8
+cd,ext_cail,2025-09-04,Caio Victor Mazieiro de Lima,6
+cd,ext_cail,2025-09-05,Caio Victor Mazieiro de Lima,4
+cd,ext_cail,2025-09-06,Caio Victor Mazieiro de Lima,4
+cd,ext_cail,2025-09-08,Caio Victor Mazieiro de Lima,5
+cd,ext_cail,2025-09-09,Caio Victor Mazieiro de Lima,1
+cd,ext_cail,2025-09-10,Caio Victor Mazieiro de Lima,3
+cd,ext_cail,2025-09-11,Caio Victor Mazieiro de Lima,6
+cd,ext_cail,2025-09-12,Caio Victor Mazieiro de Lima,2
+cd,ext_caljulia,2025-09-03,JULIANO RIBEIRO CALDAS,12
+cd,ext_caljulia,2025-09-04,JULIANO RIBEIRO CALDAS,21
+cd,ext_caljulia,2025-09-05,JULIANO RIBEIRO CALDAS,5
+cd,ext_caljulia,2025-09-09,JULIANO RIBEIRO CALDAS,3
+cd,ext_caljulia,2025-09-10,JULIANO RIBEIRO CALDAS,3
+cd,ext_cardclar,2025-09-03,CLARA DE SOUSA CARDOSO ,101
+cd,ext_cardclar,2025-09-04,CLARA DE SOUSA CARDOSO ,90
+cd,ext_cardclar,2025-09-05,CLARA DE SOUSA CARDOSO ,84
+cd,ext_cardclar,2025-09-08,CLARA DE SOUSA CARDOSO ,101
+cd,ext_cardclar,2025-09-09,CLARA DE SOUSA CARDOSO ,92
+cd,ext_cardclar,2025-09-10,CLARA DE SOUSA CARDOSO ,152
+cd,ext_cardclar,2025-09-11,CLARA DE SOUSA CARDOSO ,156
+cd,ext_cardclar,2025-09-12,CLARA DE SOUSA CARDOSO ,89
+cd,ext_carvsara,2025-09-03,Sarah Ataides Carvalho,3
+cd,ext_carvsara,2025-09-05,Sarah Ataides Carvalho,2
+cd,ext_cealenca,2025-09-03,CESAR FELLIPE LUCENA DE ALENCAR,43
+cd,ext_cealenca,2025-09-04,CESAR FELLIPE LUCENA DE ALENCAR,44
+cd,ext_cealenca,2025-09-08,CESAR FELLIPE LUCENA DE ALENCAR,29
+cd,ext_cealenca,2025-09-09,CESAR FELLIPE LUCENA DE ALENCAR,22
+cd,ext_cealenca,2025-09-10,CESAR FELLIPE LUCENA DE ALENCAR,40
+cd,ext_cealenca,2025-09-12,CESAR FELLIPE LUCENA DE ALENCAR,34
+cd,ext_chraiol,2025-09-03,Chayane Silveira Raiol,51
+cd,ext_chraiol,2025-09-04,Chayane Silveira Raiol,44
+cd,ext_chraiol,2025-09-05,Chayane Silveira Raiol,51
+cd,ext_chraiol,2025-09-06,Chayane Silveira Raiol,69
+cd,ext_chraiol,2025-09-08,Chayane Silveira Raiol,36
+cd,ext_chraiol,2025-09-09,Chayane Silveira Raiol,75
+cd,ext_chraiol,2025-09-10,Chayane Silveira Raiol,35
+cd,ext_chraiol,2025-09-11,Chayane Silveira Raiol,38
+cd,ext_chraiol,2025-09-12,Chayane Silveira Raiol,27
+cd,ext_chraiol,2025-09-13,Chayane Silveira Raiol,2
+cd,ext_correhen,2025-09-10,Henrique Oliveira Correa,1
+cd,ext_correhen,2025-09-12,Henrique Oliveira Correa,9
+cd,ext_crislaij,2025-09-03,Crislainy Serafim de Jesus,14
+cd,ext_crislaij,2025-09-04,Crislainy Serafim de Jesus,21
+cd,ext_crislaij,2025-09-05,Crislainy Serafim de Jesus,20
+cd,ext_crislaij,2025-09-06,Crislainy Serafim de Jesus,13
+cd,ext_crislaij,2025-09-08,Crislainy Serafim de Jesus,24
+cd,ext_crislaij,2025-09-09,Crislainy Serafim de Jesus,31
+cd,ext_crislaij,2025-09-10,Crislainy Serafim de Jesus,18
+cd,ext_crislaij,2025-09-11,Crislainy Serafim de Jesus,21
+cd,ext_crislaij,2025-09-12,Crislainy Serafim de Jesus,14
+cd,ext_danieb,2025-09-03,DANIEL LIMA BARBOSA,41
+cd,ext_danieb,2025-09-04,DANIEL LIMA BARBOSA,25
+cd,ext_danieb,2025-09-05,DANIEL LIMA BARBOSA,37
+cd,ext_danieb,2025-09-08,DANIEL LIMA BARBOSA,27
+cd,ext_danieb,2025-09-09,DANIEL LIMA BARBOSA,29
+cd,ext_danieb,2025-09-10,DANIEL LIMA BARBOSA,41
+cd,ext_danieb,2025-09-11,DANIEL LIMA BARBOSA,36
+cd,ext_danieb,2025-09-12,DANIEL LIMA BARBOSA,28
+cd,ext_dousa,2025-09-03,DOUGLAS OLIVEIRA DOS SANTOS ,109
+cd,ext_dousa,2025-09-04,DOUGLAS OLIVEIRA DOS SANTOS ,92
+cd,ext_dousa,2025-09-05,DOUGLAS OLIVEIRA DOS SANTOS ,72
+cd,ext_dousa,2025-09-08,DOUGLAS OLIVEIRA DOS SANTOS ,83
+cd,ext_dousa,2025-09-09,DOUGLAS OLIVEIRA DOS SANTOS ,83
+cd,ext_dousa,2025-09-10,DOUGLAS OLIVEIRA DOS SANTOS ,143
+cd,ext_dousa,2025-09-11,DOUGLAS OLIVEIRA DOS SANTOS ,135
+cd,ext_dousa,2025-09-12,DOUGLAS OLIVEIRA DOS SANTOS ,74
+cd,ext_edisjuni,2025-09-06,EDISON GALDINO JUNIOR ,29
+cd,ext_edisjuni,2025-09-08,EDISON GALDINO JUNIOR ,107
+cd,ext_edisjuni,2025-09-09,EDISON GALDINO JUNIOR ,67
+cd,ext_edisjuni,2025-09-10,EDISON GALDINO JUNIOR ,87
+cd,ext_edisjuni,2025-09-11,EDISON GALDINO JUNIOR ,60
+cd,ext_edisjuni,2025-09-12,EDISON GALDINO JUNIOR ,51
+cd,ext_edisjuni,2025-09-13,EDISON GALDINO JUNIOR ,20
+cd,ext_emills,2025-09-04,Emilly Neves Da Silva,105
+cd,ext_emo,2025-09-03,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,28
+cd,ext_emo,2025-09-04,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,21
+cd,ext_emo,2025-09-05,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,17
+cd,ext_emo,2025-09-06,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,18
+cd,ext_emo,2025-09-08,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,22
+cd,ext_emo,2025-09-09,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,16
+cd,ext_emo,2025-09-10,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,38
+cd,ext_emo,2025-09-11,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,17
+cd,ext_emo,2025-09-12,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,33
+cd,ext_emo,2025-09-13,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,4
+cd,ext_erickrio,2025-09-03,Erick Fernando Da Conceicao Rios,5
+cd,ext_erickrio,2025-09-04,Erick Fernando Da Conceicao Rios,11
+cd,ext_erickrio,2025-09-05,Erick Fernando Da Conceicao Rios,10
+cd,ext_erickrio,2025-09-08,Erick Fernando Da Conceicao Rios,9
+cd,ext_erickrio,2025-09-10,Erick Fernando Da Conceicao Rios,7
+cd,ext_erickrio,2025-09-11,Erick Fernando Da Conceicao Rios,7
+cd,ext_erickrio,2025-09-12,Erick Fernando Da Conceicao Rios,6
+cd,ext_fekaic,2025-09-04,Kaic Miguel da Silva Ferreira,32
+cd,ext_fekaic,2025-09-05,Kaic Miguel da Silva Ferreira,12
+cd,ext_fekaic,2025-09-06,Kaic Miguel da Silva Ferreira,34
+cd,ext_fekaic,2025-09-08,Kaic Miguel da Silva Ferreira,38
+cd,ext_fekaic,2025-09-09,Kaic Miguel da Silva Ferreira,44
+cd,ext_fekaic,2025-09-10,Kaic Miguel da Silva Ferreira,21
+cd,ext_fekaic,2025-09-11,Kaic Miguel da Silva Ferreira,31
+cd,ext_fekaic,2025-09-12,Kaic Miguel da Silva Ferreira,28
+cd,ext_fekaic,2025-09-13,Kaic Miguel da Silva Ferreira,3
+cd,ext_gabrlibe,2025-09-08,Gabriel Ferreira Liberato,2
+cd,ext_gabrlibe,2025-09-10,Gabriel Ferreira Liberato,1
+cd,ext_gabrlibe,2025-09-11,Gabriel Ferreira Liberato,1
+cd,ext_gbilpere,2025-09-09,Gabriel Rodrigues Pereira ,3
+cd,ext_gbilpere,2025-09-10,Gabriel Rodrigues Pereira ,9
+cd,ext_gbilpere,2025-09-11,Gabriel Rodrigues Pereira ,8
+cd,ext_gbilpere,2025-09-12,Gabriel Rodrigues Pereira ,6
+cd,ext_gbilpere,2025-09-13,Gabriel Rodrigues Pereira ,1
+cd,ext_gianmend,2025-09-03,Giana Gisely de Sousa Mendes,40
+cd,ext_gianmend,2025-09-04,Giana Gisely de Sousa Mendes,31
+cd,ext_gianmend,2025-09-05,Giana Gisely de Sousa Mendes,31
+cd,ext_gianmend,2025-09-06,Giana Gisely de Sousa Mendes,17
+cd,ext_gianmend,2025-09-08,Giana Gisely de Sousa Mendes,37
+cd,ext_gianmend,2025-09-09,Giana Gisely de Sousa Mendes,18
+cd,ext_gianmend,2025-09-10,Giana Gisely de Sousa Mendes,17
+cd,ext_gianmend,2025-09-11,Giana Gisely de Sousa Mendes,30
+cd,ext_gianmend,2025-09-12,Giana Gisely de Sousa Mendes,14
+cd,ext_giog,2025-09-03,Giovanna Soares Araújo Gonçalves,22
+cd,ext_giog,2025-09-04,Giovanna Soares Araújo Gonçalves,18
+cd,ext_giog,2025-09-05,Giovanna Soares Araújo Gonçalves,19
+cd,ext_giog,2025-09-06,Giovanna Soares Araújo Gonçalves,28
+cd,ext_giog,2025-09-08,Giovanna Soares Araújo Gonçalves,22
+cd,ext_giog,2025-09-09,Giovanna Soares Araújo Gonçalves,12
+cd,ext_giog,2025-09-10,Giovanna Soares Araújo Gonçalves,28
+cd,ext_giog,2025-09-11,Giovanna Soares Araújo Gonçalves,21
+cd,ext_giog,2025-09-12,Giovanna Soares Araújo Gonçalves,19
+cd,ext_giog,2025-09-13,Giovanna Soares Araújo Gonçalves,5
+cd,ext_giso,2025-09-03,Geovani Lucio Soares,6
+cd,ext_giso,2025-09-04,Geovani Lucio Soares,4
+cd,ext_giso,2025-09-05,Geovani Lucio Soares,5
+cd,ext_giso,2025-09-06,Geovani Lucio Soares,3
+cd,ext_giso,2025-09-08,Geovani Lucio Soares,5
+cd,ext_giso,2025-09-09,Geovani Lucio Soares,10
+cd,ext_giso,2025-09-10,Geovani Lucio Soares,12
+cd,ext_giso,2025-09-11,Geovani Lucio Soares,6
+cd,ext_giso,2025-09-12,Geovani Lucio Soares,6
+cd,ext_gomesj,2025-09-03,JOÃO VITOR DOS SANTOS GOMES,36
+cd,ext_gomesj,2025-09-04,JOÃO VITOR DOS SANTOS GOMES,53
+cd,ext_grazielg,2025-09-03,Maria Graziella Oliveira Gomes,54
+cd,ext_grazielg,2025-09-04,Maria Graziella Oliveira Gomes,50
+cd,ext_grazielg,2025-09-05,Maria Graziella Oliveira Gomes,58
+cd,ext_grazielg,2025-09-08,Maria Graziella Oliveira Gomes,42
+cd,ext_grazielg,2025-09-09,Maria Graziella Oliveira Gomes,48
+cd,ext_grazielg,2025-09-10,Maria Graziella Oliveira Gomes,62
+cd,ext_grazielg,2025-09-11,Maria Graziella Oliveira Gomes,85
+cd,ext_grazielg,2025-09-12,Maria Graziella Oliveira Gomes,75
+cd,ext_guilhec,2025-09-03,GUILHERME DANIEL GARCIA DA COSTA,34
+cd,ext_guilhec,2025-09-05,GUILHERME DANIEL GARCIA DA COSTA,52
+cd,ext_guilhec,2025-09-06,GUILHERME DANIEL GARCIA DA COSTA,42
+cd,ext_guilhec,2025-09-08,GUILHERME DANIEL GARCIA DA COSTA,39
+cd,ext_guilhec,2025-09-09,GUILHERME DANIEL GARCIA DA COSTA,65
+cd,ext_guilhec,2025-09-10,GUILHERME DANIEL GARCIA DA COSTA,56
+cd,ext_guilhec,2025-09-11,GUILHERME DANIEL GARCIA DA COSTA,37
+cd,ext_guilhec,2025-09-12,GUILHERME DANIEL GARCIA DA COSTA,44
+cd,ext_guilhec,2025-09-13,GUILHERME DANIEL GARCIA DA COSTA,10
+cd,ext_gunscime,2025-09-03,Gustavo Pereira Do Nascimento ,1
+cd,ext_gunscime,2025-09-05,Gustavo Pereira Do Nascimento ,1
+cd,ext_gunscime,2025-09-08,Gustavo Pereira Do Nascimento ,1
+cd,ext_hajunior,2025-09-03,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,23
+cd,ext_hajunior,2025-09-04,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,39
+cd,ext_hajunior,2025-09-05,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,9
+cd,ext_hajunior,2025-09-06,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,12
+cd,ext_hajunior,2025-09-08,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,20
+cd,ext_hajunior,2025-09-09,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,16
+cd,ext_hajunior,2025-09-11,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,7
+cd,ext_hajunior,2025-09-12,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,29
+cd,ext_hajunior,2025-09-13,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,1
+cd,ext_hiavieir,2025-09-03,Hiago Victor De Souza Vieira,76
+cd,ext_hiavieir,2025-09-04,Hiago Victor De Souza Vieira,81
+cd,ext_hiavieir,2025-09-05,Hiago Victor De Souza Vieira,75
+cd,ext_hiavieir,2025-09-08,Hiago Victor De Souza Vieira,73
+cd,ext_hiavieir,2025-09-09,Hiago Victor De Souza Vieira,81
+cd,ext_hiavieir,2025-09-10,Hiago Victor De Souza Vieira,95
+cd,ext_hiavieir,2025-09-11,Hiago Victor De Souza Vieira,84
+cd,ext_hiavieir,2025-09-12,Hiago Victor De Souza Vieira,61
+cd,ext_ialiocad,2025-09-04,Iago Kauan Pereira Liocadio,15
+cd,ext_ialiocad,2025-09-05,Iago Kauan Pereira Liocadio,2
+cd,ext_ialiocad,2025-09-08,Iago Kauan Pereira Liocadio,4
+cd,ext_ialiocad,2025-09-11,Iago Kauan Pereira Liocadio,11
+cd,ext_ialiocad,2025-09-12,Iago Kauan Pereira Liocadio,12
+cd,ext_igso,2025-09-03,IGOR DE ARAUJO SOUSA,84
+cd,ext_igso,2025-09-04,IGOR DE ARAUJO SOUSA,83
+cd,ext_igso,2025-09-05,IGOR DE ARAUJO SOUSA,74
+cd,ext_igso,2025-09-06,IGOR DE ARAUJO SOUSA,69
+cd,ext_igso,2025-09-08,IGOR DE ARAUJO SOUSA,82
+cd,ext_igso,2025-09-09,IGOR DE ARAUJO SOUSA,82
+cd,ext_igso,2025-09-10,IGOR DE ARAUJO SOUSA,89
+cd,ext_igso,2025-09-11,IGOR DE ARAUJO SOUSA,119
+cd,ext_igso,2025-09-12,IGOR DE ARAUJO SOUSA,94
+cd,ext_igso,2025-09-13,IGOR DE ARAUJO SOUSA,27
+cd,ext_incardoz,2025-09-03,INGRID SIQUEIRA CARDOZO,46
+cd,ext_incardoz,2025-09-04,INGRID SIQUEIRA CARDOZO,38
+cd,ext_incardoz,2025-09-05,INGRID SIQUEIRA CARDOZO,34
+cd,ext_incardoz,2025-09-06,INGRID SIQUEIRA CARDOZO,28
+cd,ext_incardoz,2025-09-08,INGRID SIQUEIRA CARDOZO,47
+cd,ext_incardoz,2025-09-09,INGRID SIQUEIRA CARDOZO,41
+cd,ext_incardoz,2025-09-10,INGRID SIQUEIRA CARDOZO,29
+cd,ext_incardoz,2025-09-11,INGRID SIQUEIRA CARDOZO,13
+cd,ext_incardoz,2025-09-12,INGRID SIQUEIRA CARDOZO,17
+cd,ext_incardoz,2025-09-13,INGRID SIQUEIRA CARDOZO,5
+cd,ext_iosousa,2025-09-03,Ione Daina De Sousa,32
+cd,ext_iosousa,2025-09-04,Ione Daina De Sousa,11
+cd,ext_iosousa,2025-09-08,Ione Daina De Sousa,12
+cd,ext_iosousa,2025-09-09,Ione Daina De Sousa,5
+cd,ext_iosousa,2025-09-10,Ione Daina De Sousa,11
+cd,ext_iosousa,2025-09-11,Ione Daina De Sousa,8
+cd,ext_iosousa,2025-09-12,Ione Daina De Sousa,31
+cd,ext_isabesa,2025-09-05,Isabella Eyshila Vitoriano Dos Santos,1
+cd,ext_issanto,2025-09-03,ISABELA MENEZES DOS SANTOS,59
+cd,ext_issanto,2025-09-04,ISABELA MENEZES DOS SANTOS,85
+cd,ext_issanto,2025-09-05,ISABELA MENEZES DOS SANTOS,69
+cd,ext_issanto,2025-09-06,ISABELA MENEZES DOS SANTOS,74
+cd,ext_issanto,2025-09-08,ISABELA MENEZES DOS SANTOS,63
+cd,ext_issanto,2025-09-09,ISABELA MENEZES DOS SANTOS,54
+cd,ext_issanto,2025-09-10,ISABELA MENEZES DOS SANTOS,84
+cd,ext_issanto,2025-09-11,ISABELA MENEZES DOS SANTOS,125
+cd,ext_issanto,2025-09-12,ISABELA MENEZES DOS SANTOS,75
+cd,ext_issanto,2025-09-13,ISABELA MENEZES DOS SANTOS,10
+cd,ext_italconc,2025-09-03,Italo Carvalho Da Conceição,9
+cd,ext_italconc,2025-09-04,Italo Carvalho Da Conceição,22
+cd,ext_italconc,2025-09-05,Italo Carvalho Da Conceição,12
+cd,ext_italconc,2025-09-10,Italo Carvalho Da Conceição,9
+cd,ext_italconc,2025-09-11,Italo Carvalho Da Conceição,10
+cd,ext_italconc,2025-09-12,Italo Carvalho Da Conceição,6
+cd,ext_its,2025-09-03,Italo Rian Alves da Silva,37
+cd,ext_its,2025-09-04,Italo Rian Alves da Silva,47
+cd,ext_its,2025-09-05,Italo Rian Alves da Silva,51
+cd,ext_its,2025-09-06,Italo Rian Alves da Silva,53
+cd,ext_its,2025-09-08,Italo Rian Alves da Silva,68
+cd,ext_its,2025-09-09,Italo Rian Alves da Silva,55
+cd,ext_its,2025-09-11,Italo Rian Alves da Silva,57
+cd,ext_its,2025-09-12,Italo Rian Alves da Silva,42
+cd,ext_its,2025-09-13,Italo Rian Alves da Silva,5
+cd,ext_jeff,2025-09-03,Jefferson Rodrigues Fernandes,30
+cd,ext_jeff,2025-09-04,Jefferson Rodrigues Fernandes,27
+cd,ext_jeff,2025-09-05,Jefferson Rodrigues Fernandes,19
+cd,ext_jeff,2025-09-08,Jefferson Rodrigues Fernandes,27
+cd,ext_jeff,2025-09-09,Jefferson Rodrigues Fernandes,25
+cd,ext_jeff,2025-09-10,Jefferson Rodrigues Fernandes,40
+cd,ext_jeff,2025-09-11,Jefferson Rodrigues Fernandes,45
+cd,ext_jeff,2025-09-12,Jefferson Rodrigues Fernandes,61
+cd,ext_jhenifso,2025-09-03,JHENIFFER ALVES DE SOUSA,49
+cd,ext_jhenifso,2025-09-04,JHENIFFER ALVES DE SOUSA,21
+cd,ext_jhenifso,2025-09-05,JHENIFFER ALVES DE SOUSA,29
+cd,ext_jhenifso,2025-09-08,JHENIFFER ALVES DE SOUSA,17
+cd,ext_jhenifso,2025-09-09,JHENIFFER ALVES DE SOUSA,33
+cd,ext_jhenifso,2025-09-10,JHENIFFER ALVES DE SOUSA,48
+cd,ext_jhenifso,2025-09-11,JHENIFFER ALVES DE SOUSA,34
+cd,ext_jhenifso,2025-09-12,JHENIFFER ALVES DE SOUSA,29
+cd,ext_jhenifso,2025-09-13,JHENIFFER ALVES DE SOUSA,7
+cd,ext_jhonngom,2025-09-03,Jhonnys Junior Gomes De Sousa,45
+cd,ext_jhonngom,2025-09-04,Jhonnys Junior Gomes De Sousa,48
+cd,ext_jhonngom,2025-09-05,Jhonnys Junior Gomes De Sousa,51
+cd,ext_jhonngom,2025-09-08,Jhonnys Junior Gomes De Sousa,44
+cd,ext_jhonngom,2025-09-09,Jhonnys Junior Gomes De Sousa,50
+cd,ext_jhonngom,2025-09-10,Jhonnys Junior Gomes De Sousa,48
+cd,ext_jhonngom,2025-09-11,Jhonnys Junior Gomes De Sousa,47
+cd,ext_jhonngom,2025-09-12,Jhonnys Junior Gomes De Sousa,32
+cd,ext_joafe,2025-09-03,JOAO PAULO RODRIGUES FERNANDES,68
+cd,ext_joafe,2025-09-04,JOAO PAULO RODRIGUES FERNANDES,84
+cd,ext_joafe,2025-09-08,JOAO PAULO RODRIGUES FERNANDES,54
+cd,ext_joafe,2025-09-09,JOAO PAULO RODRIGUES FERNANDES,83
+cd,ext_joigoula,2025-09-03,JOICE COSTA GOULART,81
+cd,ext_joigoula,2025-09-04,JOICE COSTA GOULART,74
+cd,ext_joigoula,2025-09-05,JOICE COSTA GOULART,78
+cd,ext_joigoula,2025-09-06,JOICE COSTA GOULART,76
+cd,ext_joigoula,2025-09-08,JOICE COSTA GOULART,72
+cd,ext_joigoula,2025-09-09,JOICE COSTA GOULART,70
+cd,ext_joigoula,2025-09-10,JOICE COSTA GOULART,77
+cd,ext_joigoula,2025-09-12,JOICE COSTA GOULART,99
+cd,ext_joigoula,2025-09-13,JOICE COSTA GOULART,10
+cd,ext_josiaand,2025-09-03,Joseane de Andrade Rego,63
+cd,ext_josiaand,2025-09-04,Joseane de Andrade Rego,64
+cd,ext_josiaand,2025-09-05,Joseane de Andrade Rego,60
+cd,ext_josiaand,2025-09-06,Joseane de Andrade Rego,55
+cd,ext_josiaand,2025-09-08,Joseane de Andrade Rego,59
+cd,ext_josiaand,2025-09-09,Joseane de Andrade Rego,68
+cd,ext_josiaand,2025-09-10,Joseane de Andrade Rego,70
+cd,ext_josiaand,2025-09-11,Joseane de Andrade Rego,58
+cd,ext_josiaand,2025-09-12,Joseane de Andrade Rego,72
+cd,ext_josiaand,2025-09-13,Joseane de Andrade Rego,10
+cd,ext_julgraca,2025-09-03,Julia Oliveira da Graça,32
+cd,ext_julgraca,2025-09-04,Julia Oliveira da Graça,58
+cd,ext_julgraca,2025-09-05,Julia Oliveira da Graça,45
+cd,ext_julgraca,2025-09-06,Julia Oliveira da Graça,32
+cd,ext_julgraca,2025-09-08,Julia Oliveira da Graça,56
+cd,ext_julgraca,2025-09-09,Julia Oliveira da Graça,62
+cd,ext_julgraca,2025-09-10,Julia Oliveira da Graça,70
+cd,ext_julgraca,2025-09-11,Julia Oliveira da Graça,24
+cd,ext_julgraca,2025-09-12,Julia Oliveira da Graça,38
+cd,ext_julgraca,2025-09-13,Julia Oliveira da Graça,5
+cd,ext_juligoul,2025-09-04,JULIA COSTA GOULART ,7
+cd,ext_juligoul,2025-09-05,JULIA COSTA GOULART ,18
+cd,ext_juligoul,2025-09-06,JULIA COSTA GOULART ,13
+cd,ext_juligoul,2025-09-08,JULIA COSTA GOULART ,40
+cd,ext_juligoul,2025-09-09,JULIA COSTA GOULART ,35
+cd,ext_juligoul,2025-09-10,JULIA COSTA GOULART ,90
+cd,ext_jullyssa,2025-09-08,JHULLY RAMOS DOS SANTOS ,3
+cd,ext_jullyssa,2025-09-11,JHULLY RAMOS DOS SANTOS ,4
+cd,ext_karicsil,2025-09-03,Karoline Rodrigues da Silva,19
+cd,ext_karicsil,2025-09-04,Karoline Rodrigues da Silva,12
+cd,ext_karicsil,2025-09-05,Karoline Rodrigues da Silva,11
+cd,ext_karicsil,2025-09-06,Karoline Rodrigues da Silva,6
+cd,ext_karicsil,2025-09-12,Karoline Rodrigues da Silva,12
+cd,ext_kasmarqu,2025-09-03,Kassia Nathalia Marques De Matos,11
+cd,ext_kasmarqu,2025-09-04,Kassia Nathalia Marques De Matos,25
+cd,ext_kasmarqu,2025-09-08,Kassia Nathalia Marques De Matos,10
+cd,ext_kasmarqu,2025-09-09,Kassia Nathalia Marques De Matos,15
+cd,ext_kasmarqu,2025-09-10,Kassia Nathalia Marques De Matos,28
+cd,ext_kasmarqu,2025-09-11,Kassia Nathalia Marques De Matos,37
+cd,ext_kevebarb,2025-09-03,KEVEN SAMUEL SOUSA BARBOSA ,3
+cd,ext_kevebarb,2025-09-04,KEVEN SAMUEL SOUSA BARBOSA ,4
+cd,ext_kevebarb,2025-09-05,KEVEN SAMUEL SOUSA BARBOSA ,6
+cd,ext_kevebarb,2025-09-08,KEVEN SAMUEL SOUSA BARBOSA ,5
+cd,ext_kevebarb,2025-09-09,KEVEN SAMUEL SOUSA BARBOSA ,2
+cd,ext_kevebarb,2025-09-11,KEVEN SAMUEL SOUSA BARBOSA ,5
+cd,ext_kevebarb,2025-09-12,KEVEN SAMUEL SOUSA BARBOSA ,24
+cd,ext_kevebarb,2025-09-13,KEVEN SAMUEL SOUSA BARBOSA ,1
+cd,ext_lauramac,2025-09-03,LAURA VICENTE MACIEL,68
+cd,ext_lauramac,2025-09-04,LAURA VICENTE MACIEL,50
+cd,ext_lauramac,2025-09-05,LAURA VICENTE MACIEL,57
+cd,ext_lauramac,2025-09-06,LAURA VICENTE MACIEL,45
+cd,ext_lauramac,2025-09-08,LAURA VICENTE MACIEL,68
+cd,ext_lauramac,2025-09-09,LAURA VICENTE MACIEL,52
+cd,ext_lauramac,2025-09-10,LAURA VICENTE MACIEL,56
+cd,ext_lauramac,2025-09-11,LAURA VICENTE MACIEL,45
+cd,ext_lauramac,2025-09-12,LAURA VICENTE MACIEL,47
+cd,ext_lauramac,2025-09-13,LAURA VICENTE MACIEL,7
+cd,ext_leroc,2025-09-03,LEONARDO DOS SANTOS ROCHA ,66
+cd,ext_leroc,2025-09-05,LEONARDO DOS SANTOS ROCHA ,79
+cd,ext_leroc,2025-09-08,LEONARDO DOS SANTOS ROCHA ,103
+cd,ext_leroc,2025-09-09,LEONARDO DOS SANTOS ROCHA ,105
+cd,ext_leroc,2025-09-10,LEONARDO DOS SANTOS ROCHA ,107
+cd,ext_leroc,2025-09-11,LEONARDO DOS SANTOS ROCHA ,89
+cd,ext_leroc,2025-09-12,LEONARDO DOS SANTOS ROCHA ,65
+cd,ext_letico,2025-09-03,Leticia Mirella Carvalho De Oliveira,86
+cd,ext_letico,2025-09-04,Leticia Mirella Carvalho De Oliveira,57
+cd,ext_letico,2025-09-05,Leticia Mirella Carvalho De Oliveira,76
+cd,ext_letico,2025-09-06,Leticia Mirella Carvalho De Oliveira,60
+cd,ext_letico,2025-09-08,Leticia Mirella Carvalho De Oliveira,78
+cd,ext_letico,2025-09-09,Leticia Mirella Carvalho De Oliveira,64
+cd,ext_letico,2025-09-10,Leticia Mirella Carvalho De Oliveira,66
+cd,ext_letico,2025-09-11,Leticia Mirella Carvalho De Oliveira,50
+cd,ext_letico,2025-09-12,Leticia Mirella Carvalho De Oliveira,51
+cd,ext_letico,2025-09-13,Leticia Mirella Carvalho De Oliveira,11
+cd,ext_lig,2025-09-05,Gabrielly Brito Lima,4
+cd,ext_lig,2025-09-09,Gabrielly Brito Lima,3
+cd,ext_lig,2025-09-10,Gabrielly Brito Lima,3
+cd,ext_lilaisa,2025-09-03,LAISA VIANA LIMA ,77
+cd,ext_lilaisa,2025-09-04,LAISA VIANA LIMA ,59
+cd,ext_lilaisa,2025-09-05,LAISA VIANA LIMA ,55
+cd,ext_lilaisa,2025-09-06,LAISA VIANA LIMA ,60
+cd,ext_lilaisa,2025-09-08,LAISA VIANA LIMA ,65
+cd,ext_lilaisa,2025-09-09,LAISA VIANA LIMA ,56
+cd,ext_lilaisa,2025-09-11,LAISA VIANA LIMA ,58
+cd,ext_lilaisa,2025-09-12,LAISA VIANA LIMA ,59
+cd,ext_lilaisa,2025-09-13,LAISA VIANA LIMA ,6
+cd,ext_lofreire,2025-09-03,Lorenne Araujo Freire ,5
+cd,ext_lofreire,2025-09-04,Lorenne Araujo Freire ,2
+cd,ext_lofreire,2025-09-06,Lorenne Araujo Freire ,51
+cd,ext_lofreire,2025-09-08,Lorenne Araujo Freire ,69
+cd,ext_lofreire,2025-09-09,Lorenne Araujo Freire ,64
+cd,ext_lofreire,2025-09-10,Lorenne Araujo Freire ,77
+cd,ext_lofreire,2025-09-11,Lorenne Araujo Freire ,124
+cd,ext_lofreire,2025-09-12,Lorenne Araujo Freire ,40
+cd,ext_lucmat,2025-09-03,Lucas Oliveira Matos,1
+cd,ext_lucmat,2025-09-05,Lucas Oliveira Matos,1
+cd,ext_lucmat,2025-09-08,Lucas Oliveira Matos,2
+cd,ext_lucmat,2025-09-09,Lucas Oliveira Matos,5
+cd,ext_lucmat,2025-09-10,Lucas Oliveira Matos,1
+cd,ext_lucmor,2025-09-03,Lucas Pires Moreira,23
+cd,ext_lucmor,2025-09-04,Lucas Pires Moreira,14
+cd,ext_lucmor,2025-09-05,Lucas Pires Moreira,38
+cd,ext_lucmor,2025-09-06,Lucas Pires Moreira,3
+cd,ext_lucmor,2025-09-08,Lucas Pires Moreira,27
+cd,ext_lucmor,2025-09-09,Lucas Pires Moreira,32
+cd,ext_lucmor,2025-09-10,Lucas Pires Moreira,19
+cd,ext_lucmor,2025-09-11,Lucas Pires Moreira,39
+cd,ext_lucmor,2025-09-12,Lucas Pires Moreira,26
+cd,ext_luin,2025-09-10,Luiz Gustavo Nascimento,2
+cd,ext_luin,2025-09-11,Luiz Gustavo Nascimento,1
+cd,ext_luizn,2025-09-03,Luiz Eduardo de Souza Nascimento,26
+cd,ext_luizn,2025-09-04,Luiz Eduardo de Souza Nascimento,35
+cd,ext_luizn,2025-09-05,Luiz Eduardo de Souza Nascimento,38
+cd,ext_luizn,2025-09-06,Luiz Eduardo de Souza Nascimento,28
+cd,ext_luizn,2025-09-08,Luiz Eduardo de Souza Nascimento,41
+cd,ext_luizn,2025-09-09,Luiz Eduardo de Souza Nascimento,49
+cd,ext_luizn,2025-09-10,Luiz Eduardo de Souza Nascimento,17
+cd,ext_luizn,2025-09-11,Luiz Eduardo de Souza Nascimento,40
+cd,ext_luizn,2025-09-12,Luiz Eduardo de Souza Nascimento,33
+cd,ext_luizn,2025-09-13,Luiz Eduardo de Souza Nascimento,2
+cd,ext_machavei,2025-09-03,MANUELLE LUIZA GOVEIA CHAVEIRO ,43
+cd,ext_machavei,2025-09-04,MANUELLE LUIZA GOVEIA CHAVEIRO ,78
+cd,ext_machavei,2025-09-08,MANUELLE LUIZA GOVEIA CHAVEIRO ,90
+cd,ext_machavei,2025-09-09,MANUELLE LUIZA GOVEIA CHAVEIRO ,30
+cd,ext_malodani,2025-09-03,Daniel Martins Lopes,1
+cd,ext_malodani,2025-09-04,Daniel Martins Lopes,3
+cd,ext_malodani,2025-09-09,Daniel Martins Lopes,1
+cd,ext_malodani,2025-09-10,Daniel Martins Lopes,1
+cd,ext_mapi,2025-09-08,Maria Clara Da Silva Pinheiro,2
+cd,ext_mapi,2025-09-09,Maria Clara Da Silva Pinheiro,4
+cd,ext_mapi,2025-09-11,Maria Clara Da Silva Pinheiro,2
+cd,ext_mapi,2025-09-12,Maria Clara Da Silva Pinheiro,5
+cd,ext_maranna,2025-09-03,Anna Carolina Dantas Martins,9
+cd,ext_maranna,2025-09-04,Anna Carolina Dantas Martins,14
+cd,ext_maranna,2025-09-05,Anna Carolina Dantas Martins,14
+cd,ext_maranna,2025-09-06,Anna Carolina Dantas Martins,11
+cd,ext_maranna,2025-09-08,Anna Carolina Dantas Martins,8
+cd,ext_maranna,2025-09-09,Anna Carolina Dantas Martins,20
+cd,ext_maranna,2025-09-10,Anna Carolina Dantas Martins,8
+cd,ext_maranna,2025-09-11,Anna Carolina Dantas Martins,10
+cd,ext_maranna,2025-09-12,Anna Carolina Dantas Martins,6
+cd,ext_marcuama,2025-09-03,MARCUS HYAN DE JESUS AMADO,83
+cd,ext_marcuama,2025-09-04,MARCUS HYAN DE JESUS AMADO,95
+cd,ext_marcuama,2025-09-05,MARCUS HYAN DE JESUS AMADO,114
+cd,ext_marcuama,2025-09-08,MARCUS HYAN DE JESUS AMADO,58
+cd,ext_marcuama,2025-09-09,MARCUS HYAN DE JESUS AMADO,66
+cd,ext_marcuama,2025-09-10,MARCUS HYAN DE JESUS AMADO,104
+cd,ext_marcuama,2025-09-11,MARCUS HYAN DE JESUS AMADO,110
+cd,ext_marcuama,2025-09-12,MARCUS HYAN DE JESUS AMADO,92
+cd,ext_marcuama,2025-09-13,MARCUS HYAN DE JESUS AMADO,14
+cd,ext_mardeus,2025-09-03,MARIA RITA MEDEIROS DE DEUS ,73
+cd,ext_mardeus,2025-09-04,MARIA RITA MEDEIROS DE DEUS ,50
+cd,ext_mardeus,2025-09-05,MARIA RITA MEDEIROS DE DEUS ,45
+cd,ext_mardeus,2025-09-06,MARIA RITA MEDEIROS DE DEUS ,68
+cd,ext_mardeus,2025-09-08,MARIA RITA MEDEIROS DE DEUS ,59
+cd,ext_mardeus,2025-09-09,MARIA RITA MEDEIROS DE DEUS ,11
+cd,ext_mardeus,2025-09-11,MARIA RITA MEDEIROS DE DEUS ,79
+cd,ext_mardeus,2025-09-12,MARIA RITA MEDEIROS DE DEUS ,10
+cd,ext_mardeus,2025-09-13,MARIA RITA MEDEIROS DE DEUS ,11
+cd,ext_marienro,2025-09-04,Mariene Vitoria Rodrigues Do O,16
+cd,ext_marienro,2025-09-05,Mariene Vitoria Rodrigues Do O,4
+cd,ext_marienro,2025-09-08,Mariene Vitoria Rodrigues Do O,7
+cd,ext_marienro,2025-09-09,Mariene Vitoria Rodrigues Do O,9
+cd,ext_marienro,2025-09-10,Mariene Vitoria Rodrigues Do O,7
+cd,ext_marienro,2025-09-13,Mariene Vitoria Rodrigues Do O,1
+cd,ext_marifr,2025-09-03,MARIA EDUARDA DOS SANTOS FREITAS ,70
+cd,ext_marifr,2025-09-04,MARIA EDUARDA DOS SANTOS FREITAS ,93
+cd,ext_marifr,2025-09-05,MARIA EDUARDA DOS SANTOS FREITAS ,90
+cd,ext_marifr,2025-09-06,MARIA EDUARDA DOS SANTOS FREITAS ,71
+cd,ext_marifr,2025-09-08,MARIA EDUARDA DOS SANTOS FREITAS ,60
+cd,ext_marifr,2025-09-09,MARIA EDUARDA DOS SANTOS FREITAS ,70
+cd,ext_marifr,2025-09-10,MARIA EDUARDA DOS SANTOS FREITAS ,83
+cd,ext_marifr,2025-09-11,MARIA EDUARDA DOS SANTOS FREITAS ,116
+cd,ext_marifr,2025-09-12,MARIA EDUARDA DOS SANTOS FREITAS ,79
+cd,ext_marifr,2025-09-13,MARIA EDUARDA DOS SANTOS FREITAS ,9
+cd,ext_marisnaa,2025-09-03,MARIA ISABELA PEREIRA SANTANA,62
+cd,ext_marisnaa,2025-09-04,MARIA ISABELA PEREIRA SANTANA,49
+cd,ext_marisnaa,2025-09-05,MARIA ISABELA PEREIRA SANTANA,30
+cd,ext_marisnaa,2025-09-08,MARIA ISABELA PEREIRA SANTANA,32
+cd,ext_marisnaa,2025-09-09,MARIA ISABELA PEREIRA SANTANA,36
+cd,ext_marisnaa,2025-09-10,MARIA ISABELA PEREIRA SANTANA,41
+cd,ext_marisnaa,2025-09-11,MARIA ISABELA PEREIRA SANTANA,42
+cd,ext_marisnaa,2025-09-12,MARIA ISABELA PEREIRA SANTANA,36
+cd,ext_marqj,2025-09-03,Joao Pedro Reis Marques de Oliveira,1
+cd,ext_marqj,2025-09-06,Joao Pedro Reis Marques de Oliveira,2
+cd,ext_marqj,2025-09-08,Joao Pedro Reis Marques de Oliveira,2
+cd,ext_marqj,2025-09-09,Joao Pedro Reis Marques de Oliveira,4
+cd,ext_marqj,2025-09-11,Joao Pedro Reis Marques de Oliveira,5
+cd,ext_marqj,2025-09-12,Joao Pedro Reis Marques de Oliveira,3
+cd,ext_mattimot,2025-09-03,Matheus Henrique Souza Timoteo,8
+cd,ext_mattimot,2025-09-04,Matheus Henrique Souza Timoteo,16
+cd,ext_mattimot,2025-09-05,Matheus Henrique Souza Timoteo,5
+cd,ext_mattimot,2025-09-08,Matheus Henrique Souza Timoteo,6
+cd,ext_mattimot,2025-09-09,Matheus Henrique Souza Timoteo,13
+cd,ext_mattimot,2025-09-10,Matheus Henrique Souza Timoteo,16
+cd,ext_mattimot,2025-09-11,Matheus Henrique Souza Timoteo,10
+cd,ext_mattimot,2025-09-12,Matheus Henrique Souza Timoteo,8
+cd,ext_maylrodr,2025-09-03,MAYLA SILVA RODRIGUES ,16
+cd,ext_maylrodr,2025-09-04,MAYLA SILVA RODRIGUES ,10
+cd,ext_maylrodr,2025-09-05,MAYLA SILVA RODRIGUES ,1
+cd,ext_maylrodr,2025-09-09,MAYLA SILVA RODRIGUES ,3
+cd,ext_maylrodr,2025-09-10,MAYLA SILVA RODRIGUES ,11
+cd,ext_maylrodr,2025-09-12,MAYLA SILVA RODRIGUES ,3
+cd,ext_melqalve,2025-09-04,Melquiana Alves De Deus Lisboa,7
+cd,ext_melqalve,2025-09-05,Melquiana Alves De Deus Lisboa,4
+cd,ext_melqalve,2025-09-10,Melquiana Alves De Deus Lisboa,8
+cd,ext_melqalve,2025-09-11,Melquiana Alves De Deus Lisboa,8
+cd,ext_melqalve,2025-09-12,Melquiana Alves De Deus Lisboa,11
+cd,ext_miguearc,2025-09-03,Miguel Arcanjo Pereira Da Silva,21
+cd,ext_miguearc,2025-09-04,Miguel Arcanjo Pereira Da Silva,26
+cd,ext_miguearc,2025-09-05,Miguel Arcanjo Pereira Da Silva,19
+cd,ext_miguearc,2025-09-08,Miguel Arcanjo Pereira Da Silva,8
+cd,ext_miguearc,2025-09-09,Miguel Arcanjo Pereira Da Silva,4
+cd,ext_miguearc,2025-09-10,Miguel Arcanjo Pereira Da Silva,10
+cd,ext_miguearc,2025-09-11,Miguel Arcanjo Pereira Da Silva,18
+cd,ext_miguearc,2025-09-12,Miguel Arcanjo Pereira Da Silva,19
+cd,ext_moa,2025-09-03,ANA JULIA OLIVEIRA DE MORAIS ,30
+cd,ext_moa,2025-09-04,ANA JULIA OLIVEIRA DE MORAIS ,21
+cd,ext_moa,2025-09-05,ANA JULIA OLIVEIRA DE MORAIS ,24
+cd,ext_moa,2025-09-08,ANA JULIA OLIVEIRA DE MORAIS ,2
+cd,ext_moa,2025-09-09,ANA JULIA OLIVEIRA DE MORAIS ,19
+cd,ext_moa,2025-09-10,ANA JULIA OLIVEIRA DE MORAIS ,25
+cd,ext_moa,2025-09-11,ANA JULIA OLIVEIRA DE MORAIS ,23
+cd,ext_moa,2025-09-12,ANA JULIA OLIVEIRA DE MORAIS ,18
+cd,ext_mroso,2025-09-12,MARCO ANTONIO GOMES DE SOUZA,20
+cd,ext_mycbezer,2025-09-03,Myckaelly Eduarda Da Silva Bezerra,1
+cd,ext_mycbezer,2025-09-04,Myckaelly Eduarda Da Silva Bezerra,3
+cd,ext_mycbezer,2025-09-05,Myckaelly Eduarda Da Silva Bezerra,8
+cd,ext_mycbezer,2025-09-08,Myckaelly Eduarda Da Silva Bezerra,5
+cd,ext_mycbezer,2025-09-09,Myckaelly Eduarda Da Silva Bezerra,6
+cd,ext_mycbezer,2025-09-10,Myckaelly Eduarda Da Silva Bezerra,6
+cd,ext_mycbezer,2025-09-11,Myckaelly Eduarda Da Silva Bezerra,4
+cd,ext_mycbezer,2025-09-12,Myckaelly Eduarda Da Silva Bezerra,14
+cd,ext_naslaura,2025-09-03,Laura Nicole Ferreira Do Nascimento,5
+cd,ext_naslaura,2025-09-04,Laura Nicole Ferreira Do Nascimento,15
+cd,ext_naslaura,2025-09-05,Laura Nicole Ferreira Do Nascimento,6
+cd,ext_naslaura,2025-09-08,Laura Nicole Ferreira Do Nascimento,8
+cd,ext_naslaura,2025-09-09,Laura Nicole Ferreira Do Nascimento,8
+cd,ext_naslaura,2025-09-10,Laura Nicole Ferreira Do Nascimento,12
+cd,ext_naslaura,2025-09-11,Laura Nicole Ferreira Do Nascimento,2
+cd,ext_naslaura,2025-09-12,Laura Nicole Ferreira Do Nascimento,10
+cd,ext_naslaura,2025-09-13,Laura Nicole Ferreira Do Nascimento,1
+cd,ext_nathanim,2025-09-03,Nathaniel Mendes De Moraes ,73
+cd,ext_nathanim,2025-09-04,Nathaniel Mendes De Moraes ,65
+cd,ext_nathanim,2025-09-05,Nathaniel Mendes De Moraes ,48
+cd,ext_nawribei,2025-09-03,Nawhan da Silva Ribeiro,5
+cd,ext_nawribei,2025-09-04,Nawhan da Silva Ribeiro,7
+cd,ext_nawribei,2025-09-05,Nawhan da Silva Ribeiro,5
+cd,ext_nevitor,2025-09-03,Vitor Gabriel Batista Neves,13
+cd,ext_nevitor,2025-09-04,Vitor Gabriel Batista Neves,12
+cd,ext_nevitor,2025-09-05,Vitor Gabriel Batista Neves,4
+cd,ext_nevitor,2025-09-08,Vitor Gabriel Batista Neves,9
+cd,ext_nevitor,2025-09-09,Vitor Gabriel Batista Neves,4
+cd,ext_nevitor,2025-09-10,Vitor Gabriel Batista Neves,10
+cd,ext_nevitor,2025-09-11,Vitor Gabriel Batista Neves,10
+cd,ext_nevitor,2025-09-12,Vitor Gabriel Batista Neves,13
+cd,ext_nimeira,2025-09-03,NICKOLAS MENDES MEIRA,21
+cd,ext_nimeira,2025-09-04,NICKOLAS MENDES MEIRA,22
+cd,ext_nimeira,2025-09-05,NICKOLAS MENDES MEIRA,13
+cd,ext_nimeira,2025-09-06,NICKOLAS MENDES MEIRA,10
+cd,ext_nimeira,2025-09-08,NICKOLAS MENDES MEIRA,16
+cd,ext_nimeira,2025-09-09,NICKOLAS MENDES MEIRA,10
+cd,ext_nimeira,2025-09-10,NICKOLAS MENDES MEIRA,13
+cd,ext_nimeira,2025-09-11,NICKOLAS MENDES MEIRA,27
+cd,ext_nimeira,2025-09-12,NICKOLAS MENDES MEIRA,10
+cd,ext_nimeira,2025-09-13,NICKOLAS MENDES MEIRA,4
+cd,ext_nubiansi,2025-09-03,NUBIANE PEREIRA DA SILVA,2
+cd,ext_nubiansi,2025-09-04,NUBIANE PEREIRA DA SILVA,4
+cd,ext_nubiansi,2025-09-05,NUBIANE PEREIRA DA SILVA,4
+cd,ext_nubiansi,2025-09-06,NUBIANE PEREIRA DA SILVA,5
+cd,ext_nubiansi,2025-09-08,NUBIANE PEREIRA DA SILVA,3
+cd,ext_nubiansi,2025-09-09,NUBIANE PEREIRA DA SILVA,2
+cd,ext_nubiansi,2025-09-10,NUBIANE PEREIRA DA SILVA,2
+cd,ext_nubiansi,2025-09-11,NUBIANE PEREIRA DA SILVA,4
+cd,ext_nubiansi,2025-09-12,NUBIANE PEREIRA DA SILVA,3
+cd,ext_oliveray,2025-09-03,RAYSSA FALCAO DE MACEDO ,52
+cd,ext_oliveray,2025-09-04,RAYSSA FALCAO DE MACEDO ,34
+cd,ext_oliveray,2025-09-05,RAYSSA FALCAO DE MACEDO ,26
+cd,ext_oliveray,2025-09-06,RAYSSA FALCAO DE MACEDO ,10
+cd,ext_oliveray,2025-09-08,RAYSSA FALCAO DE MACEDO ,42
+cd,ext_oliveray,2025-09-09,RAYSSA FALCAO DE MACEDO ,17
+cd,ext_oliveray,2025-09-10,RAYSSA FALCAO DE MACEDO ,30
+cd,ext_oliveray,2025-09-11,RAYSSA FALCAO DE MACEDO ,34
+cd,ext_oliveray,2025-09-12,RAYSSA FALCAO DE MACEDO ,26
+cd,ext_oliveray,2025-09-13,RAYSSA FALCAO DE MACEDO ,3
+cd,ext_pabgama,2025-09-03,Pablo Henrique Torres Gama,22
+cd,ext_pabgama,2025-09-04,Pablo Henrique Torres Gama,28
+cd,ext_pabgama,2025-09-05,Pablo Henrique Torres Gama,22
+cd,ext_pabgama,2025-09-06,Pablo Henrique Torres Gama,21
+cd,ext_pabgama,2025-09-08,Pablo Henrique Torres Gama,13
+cd,ext_pabgama,2025-09-09,Pablo Henrique Torres Gama,22
+cd,ext_pabgama,2025-09-10,Pablo Henrique Torres Gama,27
+cd,ext_pabgama,2025-09-11,Pablo Henrique Torres Gama,21
+cd,ext_pabgama,2025-09-12,Pablo Henrique Torres Gama,22
+cd,ext_pabgama,2025-09-13,Pablo Henrique Torres Gama,6
+cd,ext_paulassu,2025-09-03,Paulo Ricardo Pereira De Asuncao Grangeiro,7
+cd,ext_paulassu,2025-09-04,Paulo Ricardo Pereira De Asuncao Grangeiro,10
+cd,ext_paulassu,2025-09-05,Paulo Ricardo Pereira De Asuncao Grangeiro,7
+cd,ext_paulassu,2025-09-06,Paulo Ricardo Pereira De Asuncao Grangeiro,4
+cd,ext_paulassu,2025-09-08,Paulo Ricardo Pereira De Asuncao Grangeiro,8
+cd,ext_paulassu,2025-09-09,Paulo Ricardo Pereira De Asuncao Grangeiro,5
+cd,ext_paulassu,2025-09-10,Paulo Ricardo Pereira De Asuncao Grangeiro,14
+cd,ext_paulassu,2025-09-11,Paulo Ricardo Pereira De Asuncao Grangeiro,6
+cd,ext_paulassu,2025-09-12,Paulo Ricardo Pereira De Asuncao Grangeiro,10
+cd,ext_paulassu,2025-09-13,Paulo Ricardo Pereira De Asuncao Grangeiro,3
+cd,ext_pedro,2025-09-03,PEDRO HENRIQUE SILVA DE OLIVEIRA ,3
+cd,ext_pedro,2025-09-04,PEDRO HENRIQUE SILVA DE OLIVEIRA ,5
+cd,ext_pedro,2025-09-05,PEDRO HENRIQUE SILVA DE OLIVEIRA ,1
+cd,ext_pedro,2025-09-06,PEDRO HENRIQUE SILVA DE OLIVEIRA ,4
+cd,ext_pedro,2025-09-08,PEDRO HENRIQUE SILVA DE OLIVEIRA ,1
+cd,ext_pedro,2025-09-09,PEDRO HENRIQUE SILVA DE OLIVEIRA ,3
+cd,ext_pedro,2025-09-10,PEDRO HENRIQUE SILVA DE OLIVEIRA ,4
+cd,ext_pedro,2025-09-11,PEDRO HENRIQUE SILVA DE OLIVEIRA ,4
+cd,ext_pedro,2025-09-12,PEDRO HENRIQUE SILVA DE OLIVEIRA ,1
+cd,ext_peemeric,2025-09-03,Pedro Augusto Costa Emerick,34
+cd,ext_peemeric,2025-09-04,Pedro Augusto Costa Emerick,21
+cd,ext_peemeric,2025-09-05,Pedro Augusto Costa Emerick,11
+cd,ext_peemeric,2025-09-09,Pedro Augusto Costa Emerick,13
+cd,ext_peresuel,2025-09-03,SUELEN POLLIANA SANTOS PEREIRA ,24
+cd,ext_peresuel,2025-09-04,SUELEN POLLIANA SANTOS PEREIRA ,34
+cd,ext_peresuel,2025-09-05,SUELEN POLLIANA SANTOS PEREIRA ,26
+cd,ext_peresuel,2025-09-06,SUELEN POLLIANA SANTOS PEREIRA ,17
+cd,ext_peresuel,2025-09-08,SUELEN POLLIANA SANTOS PEREIRA ,24
+cd,ext_peresuel,2025-09-09,SUELEN POLLIANA SANTOS PEREIRA ,24
+cd,ext_peresuel,2025-09-10,SUELEN POLLIANA SANTOS PEREIRA ,22
+cd,ext_peresuel,2025-09-11,SUELEN POLLIANA SANTOS PEREIRA ,35
+cd,ext_peresuel,2025-09-12,SUELEN POLLIANA SANTOS PEREIRA ,13
+cd,ext_peresuel,2025-09-13,SUELEN POLLIANA SANTOS PEREIRA ,6
+cd,ext_quelmart,2025-09-03,Quele Alves Martins,24
+cd,ext_quelmart,2025-09-04,Quele Alves Martins,54
+cd,ext_quelmart,2025-09-05,Quele Alves Martins,61
+cd,ext_quelmart,2025-09-06,Quele Alves Martins,37
+cd,ext_quelmart,2025-09-08,Quele Alves Martins,48
+cd,ext_quelmart,2025-09-09,Quele Alves Martins,34
+cd,ext_quelmart,2025-09-10,Quele Alves Martins,16
+cd,ext_quelmart,2025-09-11,Quele Alves Martins,14
+cd,ext_quelmart,2025-09-12,Quele Alves Martins,32
+cd,ext_quelmart,2025-09-13,Quele Alves Martins,1
+cd,ext_quereis,2025-09-08,QUEZIA EMANUELA SILVA REIS ,2
+cd,ext_quereis,2025-09-09,QUEZIA EMANUELA SILVA REIS ,3
+cd,ext_quereis,2025-09-11,QUEZIA EMANUELA SILVA REIS ,2
+cd,ext_quereis,2025-09-12,QUEZIA EMANUELA SILVA REIS ,9
+cd,ext_quereis,2025-09-13,QUEZIA EMANUELA SILVA REIS ,1
+cd,ext_raitavar,2025-09-03,Raissa Regina Da Silva Tavares,6
+cd,ext_raitavar,2025-09-04,Raissa Regina Da Silva Tavares,13
+cd,ext_raitavar,2025-09-08,Raissa Regina Da Silva Tavares,7
+cd,ext_raitavar,2025-09-09,Raissa Regina Da Silva Tavares,5
+cd,ext_raitavar,2025-09-10,Raissa Regina Da Silva Tavares,5
+cd,ext_raitavar,2025-09-12,Raissa Regina Da Silva Tavares,11
+cd,ext_raitavar,2025-09-13,Raissa Regina Da Silva Tavares,1
+cd,ext_raqusil,2025-09-03,Raquel Meneses Fernandes da Silva,89
+cd,ext_raqusil,2025-09-04,Raquel Meneses Fernandes da Silva,58
+cd,ext_raqusil,2025-09-05,Raquel Meneses Fernandes da Silva,70
+cd,ext_raqusil,2025-09-06,Raquel Meneses Fernandes da Silva,66
+cd,ext_raqusil,2025-09-08,Raquel Meneses Fernandes da Silva,79
+cd,ext_raqusil,2025-09-09,Raquel Meneses Fernandes da Silva,82
+cd,ext_raqusil,2025-09-10,Raquel Meneses Fernandes da Silva,81
+cd,ext_raqusil,2025-09-11,Raquel Meneses Fernandes da Silva,115
+cd,ext_raqusil,2025-09-12,Raquel Meneses Fernandes da Silva,87
+cd,ext_raqusil,2025-09-13,Raquel Meneses Fernandes da Silva,20
+cd,ext_riasilv,2025-09-03,MARIA CLARA PEREIRA DA SILVA ,77
+cd,ext_riasilv,2025-09-04,MARIA CLARA PEREIRA DA SILVA ,59
+cd,ext_riasilv,2025-09-05,MARIA CLARA PEREIRA DA SILVA ,56
+cd,ext_riasilv,2025-09-06,MARIA CLARA PEREIRA DA SILVA ,68
+cd,ext_riasilv,2025-09-08,MARIA CLARA PEREIRA DA SILVA ,55
+cd,ext_riasilv,2025-09-09,MARIA CLARA PEREIRA DA SILVA ,73
+cd,ext_riasilv,2025-09-10,MARIA CLARA PEREIRA DA SILVA ,79
+cd,ext_riasilv,2025-09-11,MARIA CLARA PEREIRA DA SILVA ,84
+cd,ext_riasilv,2025-09-12,MARIA CLARA PEREIRA DA SILVA ,83
+cd,ext_riasilv,2025-09-13,MARIA CLARA PEREIRA DA SILVA ,7
+cd,ext_rosoluan,2025-09-03,Luan Rodrigues De Sousa,18
+cd,ext_rosoluan,2025-09-04,Luan Rodrigues De Sousa,16
+cd,ext_rosoluan,2025-09-05,Luan Rodrigues De Sousa,21
+cd,ext_rosoluan,2025-09-06,Luan Rodrigues De Sousa,18
+cd,ext_rosoluan,2025-09-08,Luan Rodrigues De Sousa,8
+cd,ext_rosoluan,2025-09-10,Luan Rodrigues De Sousa,22
+cd,ext_rosoluan,2025-09-11,Luan Rodrigues De Sousa,20
+cd,ext_rosoluan,2025-09-12,Luan Rodrigues De Sousa,19
+cd,ext_rosoluan,2025-09-13,Luan Rodrigues De Sousa,2
+cd,ext_sanrubia,2025-09-08,Rubia Andreia Dos Santos,10
+cd,ext_sanrubia,2025-09-09,Rubia Andreia Dos Santos,11
+cd,ext_sanrubia,2025-09-10,Rubia Andreia Dos Santos,8
+cd,ext_sanrubia,2025-09-11,Rubia Andreia Dos Santos,11
+cd,ext_sanrubia,2025-09-12,Rubia Andreia Dos Santos,6
+cd,ext_santdi,2025-09-03,DIEGO VICTOR CARNEIRO DE SANTANA,4
+cd,ext_santdi,2025-09-04,DIEGO VICTOR CARNEIRO DE SANTANA,20
+cd,ext_santdi,2025-09-05,DIEGO VICTOR CARNEIRO DE SANTANA,14
+cd,ext_santdi,2025-09-06,DIEGO VICTOR CARNEIRO DE SANTANA,4
+cd,ext_santdi,2025-09-08,DIEGO VICTOR CARNEIRO DE SANTANA,9
+cd,ext_santdi,2025-09-09,DIEGO VICTOR CARNEIRO DE SANTANA,3
+cd,ext_santdi,2025-09-10,DIEGO VICTOR CARNEIRO DE SANTANA,16
+cd,ext_santdi,2025-09-12,DIEGO VICTOR CARNEIRO DE SANTANA,2
+cd,ext_santdi,2025-09-13,DIEGO VICTOR CARNEIRO DE SANTANA,1
+cd,ext_santle,2025-09-03,LEANDRO BRITO PEREIRA DOS SANTOS,32
+cd,ext_santle,2025-09-04,LEANDRO BRITO PEREIRA DOS SANTOS,38
+cd,ext_santle,2025-09-05,LEANDRO BRITO PEREIRA DOS SANTOS,17
+cd,ext_santle,2025-09-06,LEANDRO BRITO PEREIRA DOS SANTOS,9
+cd,ext_santle,2025-09-08,LEANDRO BRITO PEREIRA DOS SANTOS,27
+cd,ext_santle,2025-09-09,LEANDRO BRITO PEREIRA DOS SANTOS,10
+cd,ext_santle,2025-09-10,LEANDRO BRITO PEREIRA DOS SANTOS,37
+cd,ext_santle,2025-09-11,LEANDRO BRITO PEREIRA DOS SANTOS,26
+cd,ext_santle,2025-09-12,LEANDRO BRITO PEREIRA DOS SANTOS,24
+cd,ext_santle,2025-09-13,LEANDRO BRITO PEREIRA DOS SANTOS,5
+cd,ext_sarao,2025-09-04,Sarah Cristina Costa de Oliveira,27
+cd,ext_sarao,2025-09-05,Sarah Cristina Costa de Oliveira,33
+cd,ext_sarao,2025-09-08,Sarah Cristina Costa de Oliveira,19
+cd,ext_sarao,2025-09-09,Sarah Cristina Costa de Oliveira,44
+cd,ext_sarao,2025-09-10,Sarah Cristina Costa de Oliveira,48
+cd,ext_sarao,2025-09-11,Sarah Cristina Costa de Oliveira,28
+cd,ext_sathi,2025-09-03,Thiago Oliveira Santos,26
+cd,ext_sathi,2025-09-04,Thiago Oliveira Santos,77
+cd,ext_sathi,2025-09-05,Thiago Oliveira Santos,104
+cd,ext_sathi,2025-09-08,Thiago Oliveira Santos,64
+cd,ext_sathi,2025-09-09,Thiago Oliveira Santos,74
+cd,ext_sathi,2025-09-10,Thiago Oliveira Santos,105
+cd,ext_sathi,2025-09-11,Thiago Oliveira Santos,72
+cd,ext_sathi,2025-09-12,Thiago Oliveira Santos,70
+cd,ext_sidavyd,2025-09-03,DAVYD LUKAS DA CONCEIÇÃO SILVA,31
+cd,ext_sidavyd,2025-09-04,DAVYD LUKAS DA CONCEIÇÃO SILVA,13
+cd,ext_sidavyd,2025-09-05,DAVYD LUKAS DA CONCEIÇÃO SILVA,19
+cd,ext_sidavyd,2025-09-08,DAVYD LUKAS DA CONCEIÇÃO SILVA,24
+cd,ext_sidavyd,2025-09-09,DAVYD LUKAS DA CONCEIÇÃO SILVA,10
+cd,ext_sidavyd,2025-09-10,DAVYD LUKAS DA CONCEIÇÃO SILVA,7
+cd,ext_sidavyd,2025-09-11,DAVYD LUKAS DA CONCEIÇÃO SILVA,14
+cd,ext_sidavyd,2025-09-12,DAVYD LUKAS DA CONCEIÇÃO SILVA,6
+cd,ext_silelien,2025-09-03,Eliene Souza Da Silva,18
+cd,ext_silelien,2025-09-04,Eliene Souza Da Silva,25
+cd,ext_silelien,2025-09-05,Eliene Souza Da Silva,19
+cd,ext_silelien,2025-09-08,Eliene Souza Da Silva,20
+cd,ext_silelien,2025-09-09,Eliene Souza Da Silva,16
+cd,ext_silelien,2025-09-10,Eliene Souza Da Silva,13
+cd,ext_silelien,2025-09-11,Eliene Souza Da Silva,19
+cd,ext_silelien,2025-09-12,Eliene Souza Da Silva,23
+cd,ext_silelien,2025-09-13,Eliene Souza Da Silva,4
+cd,ext_silet,2025-09-03,LETICIA SANTANA DA SILVA ,5
+cd,ext_silet,2025-09-04,LETICIA SANTANA DA SILVA ,27
+cd,ext_silet,2025-09-08,LETICIA SANTANA DA SILVA ,25
+cd,ext_silet,2025-09-09,LETICIA SANTANA DA SILVA ,25
+cd,ext_silsilv,2025-09-03,Maria Eduarda Campos da Silva,26
+cd,ext_silsilv,2025-09-04,Maria Eduarda Campos da Silva,23
+cd,ext_silsilv,2025-09-05,Maria Eduarda Campos da Silva,29
+cd,ext_silsilv,2025-09-06,Maria Eduarda Campos da Silva,19
+cd,ext_silsilv,2025-09-08,Maria Eduarda Campos da Silva,26
+cd,ext_silsilv,2025-09-09,Maria Eduarda Campos da Silva,18
+cd,ext_silsilv,2025-09-10,Maria Eduarda Campos da Silva,25
+cd,ext_silsilv,2025-09-11,Maria Eduarda Campos da Silva,29
+cd,ext_silsilv,2025-09-12,Maria Eduarda Campos da Silva,14
+cd,ext_silsilv,2025-09-13,Maria Eduarda Campos da Silva,1
+cd,ext_silvizab,2025-09-03,Izabella Pereira Da Silva,8
+cd,ext_silvizab,2025-09-04,Izabella Pereira Da Silva,13
+cd,ext_silvizab,2025-09-09,Izabella Pereira Da Silva,8
+cd,ext_silvizab,2025-09-10,Izabella Pereira Da Silva,10
+cd,ext_silvizab,2025-09-11,Izabella Pereira Da Silva,5
+cd,ext_soaguiar,2025-09-03,LUCAS SOUSA AGUIAR ,15
+cd,ext_soaguiar,2025-09-04,LUCAS SOUSA AGUIAR ,20
+cd,ext_soaguiar,2025-09-05,LUCAS SOUSA AGUIAR ,15
+cd,ext_soaguiar,2025-09-08,LUCAS SOUSA AGUIAR ,5
+cd,ext_soaguiar,2025-09-10,LUCAS SOUSA AGUIAR ,11
+cd,ext_soaraiss,2025-09-04,Raissa Vitoria Rodrigues Feitosa,32
+cd,ext_soaraiss,2025-09-06,Raissa Vitoria Rodrigues Feitosa,25
+cd,ext_soaraiss,2025-09-08,Raissa Vitoria Rodrigues Feitosa,37
+cd,ext_soaraiss,2025-09-10,Raissa Vitoria Rodrigues Feitosa,30
+cd,ext_soaraiss,2025-09-12,Raissa Vitoria Rodrigues Feitosa,25
+cd,ext_sothalyt,2025-09-03,THALYTA GABRIELA FERNANDES DE SOUZA ,40
+cd,ext_sothalyt,2025-09-04,THALYTA GABRIELA FERNANDES DE SOUZA ,23
+cd,ext_sothalyt,2025-09-05,THALYTA GABRIELA FERNANDES DE SOUZA ,38
+cd,ext_sothalyt,2025-09-08,THALYTA GABRIELA FERNANDES DE SOUZA ,55
+cd,ext_sothalyt,2025-09-09,THALYTA GABRIELA FERNANDES DE SOUZA ,23
+cd,ext_sothalyt,2025-09-10,THALYTA GABRIELA FERNANDES DE SOUZA ,2
+cd,ext_sothalyt,2025-09-11,THALYTA GABRIELA FERNANDES DE SOUZA ,27
+cd,ext_sothalyt,2025-09-12,THALYTA GABRIELA FERNANDES DE SOUZA ,29
+cd,ext_sousbarb,2025-09-10,BARBARA RIBEIRO DOS SANTOS SOUSA ,13
+cd,ext_sousbarb,2025-09-11,BARBARA RIBEIRO DOS SANTOS SOUSA ,11
+cd,ext_sousbarb,2025-09-12,BARBARA RIBEIRO DOS SANTOS SOUSA ,21
+cd,ext_sousbarb,2025-09-13,BARBARA RIBEIRO DOS SANTOS SOUSA ,4
+cd,ext_stelasou,2025-09-03,Stela Bezerra De Souza,44
+cd,ext_stelasou,2025-09-04,Stela Bezerra De Souza,26
+cd,ext_stelasou,2025-09-05,Stela Bezerra De Souza,33
+cd,ext_stelasou,2025-09-08,Stela Bezerra De Souza,39
+cd,ext_stelasou,2025-09-09,Stela Bezerra De Souza,51
+cd,ext_stelasou,2025-09-10,Stela Bezerra De Souza,42
+cd,ext_stelasou,2025-09-11,Stela Bezerra De Souza,31
+cd,ext_stephas,2025-09-03,STEPHANE SOPHIA GONZAGA DA SILVA,13
+cd,ext_stephas,2025-09-04,STEPHANE SOPHIA GONZAGA DA SILVA,12
+cd,ext_stephas,2025-09-08,STEPHANE SOPHIA GONZAGA DA SILVA,1
+cd,ext_stephas,2025-09-09,STEPHANE SOPHIA GONZAGA DA SILVA,1
+cd,ext_stephas,2025-09-10,STEPHANE SOPHIA GONZAGA DA SILVA,7
+cd,ext_stephas,2025-09-11,STEPHANE SOPHIA GONZAGA DA SILVA,3
+cd,ext_stephas,2025-09-12,STEPHANE SOPHIA GONZAGA DA SILVA,5
+cd,ext_talits,2025-09-03,TALITA GABRIELA CORDEIRO SANTANA,39
+cd,ext_talits,2025-09-04,TALITA GABRIELA CORDEIRO SANTANA,33
+cd,ext_talits,2025-09-05,TALITA GABRIELA CORDEIRO SANTANA,30
+cd,ext_talits,2025-09-06,TALITA GABRIELA CORDEIRO SANTANA,23
+cd,ext_talits,2025-09-08,TALITA GABRIELA CORDEIRO SANTANA,31
+cd,ext_talits,2025-09-09,TALITA GABRIELA CORDEIRO SANTANA,27
+cd,ext_talits,2025-09-10,TALITA GABRIELA CORDEIRO SANTANA,38
+cd,ext_talits,2025-09-11,TALITA GABRIELA CORDEIRO SANTANA,35
+cd,ext_talits,2025-09-12,TALITA GABRIELA CORDEIRO SANTANA,17
+cd,ext_talits,2025-09-13,TALITA GABRIELA CORDEIRO SANTANA,3
+cd,ext_tava,2025-09-04,ANA LUISA GUEDES TAVARES ,9
+cd,ext_tava,2025-09-05,ANA LUISA GUEDES TAVARES ,4
+cd,ext_tava,2025-09-06,ANA LUISA GUEDES TAVARES ,1
+cd,ext_tava,2025-09-08,ANA LUISA GUEDES TAVARES ,7
+cd,ext_tava,2025-09-09,ANA LUISA GUEDES TAVARES ,8
+cd,ext_tava,2025-09-10,ANA LUISA GUEDES TAVARES ,4
+cd,ext_tava,2025-09-11,ANA LUISA GUEDES TAVARES ,2
+cd,ext_tava,2025-09-12,ANA LUISA GUEDES TAVARES ,2
+cd,ext_theferre,2025-09-03,Therlys Alencar Ferreira,40
+cd,ext_theferre,2025-09-04,Therlys Alencar Ferreira,28
+cd,ext_theferre,2025-09-05,Therlys Alencar Ferreira,53
+cd,ext_theferre,2025-09-06,Therlys Alencar Ferreira,44
+cd,ext_theferre,2025-09-08,Therlys Alencar Ferreira,15
+cd,ext_theferre,2025-09-09,Therlys Alencar Ferreira,61
+cd,ext_theferre,2025-09-11,Therlys Alencar Ferreira,41
+cd,ext_theferre,2025-09-12,Therlys Alencar Ferreira,27
+cd,ext_theferre,2025-09-13,Therlys Alencar Ferreira,5
+cd,ext_valqucar,2025-09-03,Valquiria Alves Ferreira de Carvalho,81
+cd,ext_valqucar,2025-09-04,Valquiria Alves Ferreira de Carvalho,64
+cd,ext_valqucar,2025-09-05,Valquiria Alves Ferreira de Carvalho,64
+cd,ext_valqucar,2025-09-06,Valquiria Alves Ferreira de Carvalho,65
+cd,ext_valqucar,2025-09-09,Valquiria Alves Ferreira de Carvalho,77
+cd,ext_valqucar,2025-09-10,Valquiria Alves Ferreira de Carvalho,107
+cd,ext_valqucar,2025-09-11,Valquiria Alves Ferreira de Carvalho,90
+cd,ext_valqucar,2025-09-12,Valquiria Alves Ferreira de Carvalho,97
+cd,ext_valqucar,2025-09-13,Valquiria Alves Ferreira de Carvalho,16
+cd,ext_vanec,2025-09-03,Vanessa da Silva Costa,16
+cd,ext_vanec,2025-09-04,Vanessa da Silva Costa,12
+cd,ext_vanec,2025-09-05,Vanessa da Silva Costa,10
+cd,ext_vanec,2025-09-06,Vanessa da Silva Costa,15
+cd,ext_vanec,2025-09-08,Vanessa da Silva Costa,13
+cd,ext_vanec,2025-09-10,Vanessa da Silva Costa,14
+cd,ext_vanec,2025-09-11,Vanessa da Silva Costa,14
+cd,ext_vanec,2025-09-12,Vanessa da Silva Costa,15
+cd,ext_vanec,2025-09-13,Vanessa da Silva Costa,6
+cd,ext_vitomati,2025-09-03,VITOR MORAES MATIAS ,66
+cd,ext_vitomati,2025-09-04,VITOR MORAES MATIAS ,83
+cd,ext_vitomati,2025-09-05,VITOR MORAES MATIAS ,78
+cd,ext_vitomati,2025-09-06,VITOR MORAES MATIAS ,65
+cd,ext_vitomati,2025-09-08,VITOR MORAES MATIAS ,63
+cd,ext_vitomati,2025-09-09,VITOR MORAES MATIAS ,83
+cd,ext_vitomati,2025-09-10,VITOR MORAES MATIAS ,99
+cd,ext_vitomati,2025-09-11,VITOR MORAES MATIAS ,112
+cd,ext_vitomati,2025-09-12,VITOR MORAES MATIAS ,94
+cd,ext_vitomati,2025-09-13,VITOR MORAES MATIAS ,19
+cd,ext_yasms,2025-09-03,YASMIN ALVES DE SOUSA,38
+cd,ext_yasms,2025-09-05,YASMIN ALVES DE SOUSA,41
+cd,ext_yasms,2025-09-06,YASMIN ALVES DE SOUSA,44
+cd,ext_yasms,2025-09-08,YASMIN ALVES DE SOUSA,40
+cd,ext_yasms,2025-09-09,YASMIN ALVES DE SOUSA,36
+cd,ext_yasms,2025-09-10,YASMIN ALVES DE SOUSA,60
+cd,ext_yasms,2025-09-12,YASMIN ALVES DE SOUSA,44
+cd,ext_yasms,2025-09-13,YASMIN ALVES DE SOUSA,6
+ci,ext_aguisouz,2025-09-03,Aguida Manoela Pereira de Souza,14
+ci,ext_aguisouz,2025-09-04,Aguida Manoela Pereira de Souza,6
+ci,ext_aguisouz,2025-09-05,Aguida Manoela Pereira de Souza,7
+ci,ext_aguisouz,2025-09-08,Aguida Manoela Pereira de Souza,9
+ci,ext_aguisouz,2025-09-09,Aguida Manoela Pereira de Souza,9
+ci,ext_aguisouz,2025-09-12,Aguida Manoela Pereira de Souza,2
+ci,ext_alesr,2025-09-03,Alessandro Ferreira Rodrigues,1
+ci,ext_alesr,2025-09-04,Alessandro Ferreira Rodrigues,2
+ci,ext_alesr,2025-09-05,Alessandro Ferreira Rodrigues,1
+ci,ext_alesr,2025-09-10,Alessandro Ferreira Rodrigues,1
+ci,ext_alesr,2025-09-11,Alessandro Ferreira Rodrigues,2
+ci,ext_alesr,2025-09-12,Alessandro Ferreira Rodrigues,1
+ci,ext_anderoc,2025-09-09,ANDERSON JORGE DUARTE DA ROCHA ,3
+ci,ext_anderoc,2025-09-10,ANDERSON JORGE DUARTE DA ROCHA ,6
+ci,ext_anderoc,2025-09-11,ANDERSON JORGE DUARTE DA ROCHA ,5
+ci,ext_anderoc,2025-09-12,ANDERSON JORGE DUARTE DA ROCHA ,1
+ci,ext_anivo,2025-09-03,Ana Clara Dos Santos Ivo,2
+ci,ext_anivo,2025-09-04,Ana Clara Dos Santos Ivo,1
+ci,ext_anmart,2025-09-03,Andreia Torres Rocha Martins,7
+ci,ext_anmart,2025-09-04,Andreia Torres Rocha Martins,3
+ci,ext_anmart,2025-09-05,Andreia Torres Rocha Martins,3
+ci,ext_anmart,2025-09-06,Andreia Torres Rocha Martins,1
+ci,ext_anmart,2025-09-08,Andreia Torres Rocha Martins,2
+ci,ext_anmart,2025-09-09,Andreia Torres Rocha Martins,1
+ci,ext_anmart,2025-09-11,Andreia Torres Rocha Martins,3
+ci,ext_anmart,2025-09-12,Andreia Torres Rocha Martins,1
+ci,ext_asilv,2025-09-04,ANA CAROLINA DOS SANTOS SILVA,1
+ci,ext_ayxavier,2025-09-03,AYLA MIRANDA XAVIER,2
+ci,ext_ayxavier,2025-09-04,AYLA MIRANDA XAVIER,3
+ci,ext_ayxavier,2025-09-08,AYLA MIRANDA XAVIER,3
+ci,ext_beatraze,2025-09-04,Beatriz Saraiva de Azevedo,2
+ci,ext_beatraze,2025-09-05,Beatriz Saraiva de Azevedo,1
+ci,ext_beatraze,2025-09-06,Beatriz Saraiva de Azevedo,1
+ci,ext_beatraze,2025-09-09,Beatriz Saraiva de Azevedo,1
+ci,ext_bev,2025-09-03,BEATRIZ NEIVA SOUZA VIEIRA ,19
+ci,ext_bev,2025-09-04,BEATRIZ NEIVA SOUZA VIEIRA ,14
+ci,ext_bev,2025-09-05,BEATRIZ NEIVA SOUZA VIEIRA ,4
+ci,ext_bev,2025-09-08,BEATRIZ NEIVA SOUZA VIEIRA ,9
+ci,ext_bev,2025-09-09,BEATRIZ NEIVA SOUZA VIEIRA ,29
+ci,ext_bev,2025-09-10,BEATRIZ NEIVA SOUZA VIEIRA ,17
+ci,ext_bev,2025-09-11,BEATRIZ NEIVA SOUZA VIEIRA ,12
+ci,ext_brebrito,2025-09-03,Brenda Gabrielle Lima Brito,2
+ci,ext_brebrito,2025-09-04,Brenda Gabrielle Lima Brito,1
+ci,ext_brebrito,2025-09-05,Brenda Gabrielle Lima Brito,4
+ci,ext_brebrito,2025-09-10,Brenda Gabrielle Lima Brito,2
+ci,ext_brebrito,2025-09-12,Brenda Gabrielle Lima Brito,6
+ci,ext_brenndna,2025-09-05,Brennda Yasmin Alves Do Nascimento,5
+ci,ext_brenndna,2025-09-06,Brennda Yasmin Alves Do Nascimento,3
+ci,ext_brenndna,2025-09-08,Brennda Yasmin Alves Do Nascimento,4
+ci,ext_brenndna,2025-09-09,Brennda Yasmin Alves Do Nascimento,8
+ci,ext_brenndna,2025-09-10,Brennda Yasmin Alves Do Nascimento,6
+ci,ext_brenndna,2025-09-11,Brennda Yasmin Alves Do Nascimento,2
+ci,ext_brenndna,2025-09-12,Brennda Yasmin Alves Do Nascimento,1
+ci,ext_cail,2025-09-04,Caio Victor Mazieiro de Lima,1
+ci,ext_cail,2025-09-05,Caio Victor Mazieiro de Lima,3
+ci,ext_cail,2025-09-06,Caio Victor Mazieiro de Lima,2
+ci,ext_cail,2025-09-08,Caio Victor Mazieiro de Lima,1
+ci,ext_cail,2025-09-09,Caio Victor Mazieiro de Lima,2
+ci,ext_cail,2025-09-10,Caio Victor Mazieiro de Lima,2
+ci,ext_cail,2025-09-11,Caio Victor Mazieiro de Lima,2
+ci,ext_cail,2025-09-12,Caio Victor Mazieiro de Lima,3
+ci,ext_cardclar,2025-09-03,CLARA DE SOUSA CARDOSO ,9
+ci,ext_cardclar,2025-09-04,CLARA DE SOUSA CARDOSO ,19
+ci,ext_cardclar,2025-09-05,CLARA DE SOUSA CARDOSO ,10
+ci,ext_cardclar,2025-09-08,CLARA DE SOUSA CARDOSO ,12
+ci,ext_cardclar,2025-09-09,CLARA DE SOUSA CARDOSO ,8
+ci,ext_cardclar,2025-09-10,CLARA DE SOUSA CARDOSO ,14
+ci,ext_cardclar,2025-09-11,CLARA DE SOUSA CARDOSO ,15
+ci,ext_cardclar,2025-09-12,CLARA DE SOUSA CARDOSO ,7
+ci,ext_cealenca,2025-09-03,CESAR FELLIPE LUCENA DE ALENCAR,10
+ci,ext_cealenca,2025-09-04,CESAR FELLIPE LUCENA DE ALENCAR,11
+ci,ext_cealenca,2025-09-08,CESAR FELLIPE LUCENA DE ALENCAR,8
+ci,ext_cealenca,2025-09-09,CESAR FELLIPE LUCENA DE ALENCAR,3
+ci,ext_cealenca,2025-09-10,CESAR FELLIPE LUCENA DE ALENCAR,5
+ci,ext_cealenca,2025-09-12,CESAR FELLIPE LUCENA DE ALENCAR,1
+ci,ext_chraiol,2025-09-03,Chayane Silveira Raiol,15
+ci,ext_chraiol,2025-09-04,Chayane Silveira Raiol,2
+ci,ext_chraiol,2025-09-05,Chayane Silveira Raiol,11
+ci,ext_chraiol,2025-09-06,Chayane Silveira Raiol,4
+ci,ext_chraiol,2025-09-08,Chayane Silveira Raiol,7
+ci,ext_chraiol,2025-09-09,Chayane Silveira Raiol,11
+ci,ext_chraiol,2025-09-10,Chayane Silveira Raiol,6
+ci,ext_chraiol,2025-09-11,Chayane Silveira Raiol,1
+ci,ext_chraiol,2025-09-12,Chayane Silveira Raiol,6
+ci,ext_crislaij,2025-09-03,Crislainy Serafim de Jesus,3
+ci,ext_crislaij,2025-09-04,Crislainy Serafim de Jesus,2
+ci,ext_crislaij,2025-09-05,Crislainy Serafim de Jesus,9
+ci,ext_crislaij,2025-09-06,Crislainy Serafim de Jesus,1
+ci,ext_crislaij,2025-09-08,Crislainy Serafim de Jesus,2
+ci,ext_crislaij,2025-09-09,Crislainy Serafim de Jesus,8
+ci,ext_crislaij,2025-09-10,Crislainy Serafim de Jesus,3
+ci,ext_crislaij,2025-09-11,Crislainy Serafim de Jesus,1
+ci,ext_crislaij,2025-09-12,Crislainy Serafim de Jesus,1
+ci,ext_danieb,2025-09-03,DANIEL LIMA BARBOSA,5
+ci,ext_danieb,2025-09-04,DANIEL LIMA BARBOSA,3
+ci,ext_danieb,2025-09-05,DANIEL LIMA BARBOSA,5
+ci,ext_danieb,2025-09-08,DANIEL LIMA BARBOSA,2
+ci,ext_danieb,2025-09-09,DANIEL LIMA BARBOSA,2
+ci,ext_danieb,2025-09-10,DANIEL LIMA BARBOSA,3
+ci,ext_danieb,2025-09-11,DANIEL LIMA BARBOSA,2
+ci,ext_danieb,2025-09-12,DANIEL LIMA BARBOSA,2
+ci,ext_dousa,2025-09-03,DOUGLAS OLIVEIRA DOS SANTOS ,9
+ci,ext_dousa,2025-09-04,DOUGLAS OLIVEIRA DOS SANTOS ,10
+ci,ext_dousa,2025-09-05,DOUGLAS OLIVEIRA DOS SANTOS ,10
+ci,ext_dousa,2025-09-08,DOUGLAS OLIVEIRA DOS SANTOS ,6
+ci,ext_dousa,2025-09-09,DOUGLAS OLIVEIRA DOS SANTOS ,6
+ci,ext_dousa,2025-09-10,DOUGLAS OLIVEIRA DOS SANTOS ,9
+ci,ext_dousa,2025-09-11,DOUGLAS OLIVEIRA DOS SANTOS ,8
+ci,ext_dousa,2025-09-12,DOUGLAS OLIVEIRA DOS SANTOS ,6
+ci,ext_edisjuni,2025-09-06,EDISON GALDINO JUNIOR ,4
+ci,ext_edisjuni,2025-09-08,EDISON GALDINO JUNIOR ,3
+ci,ext_edisjuni,2025-09-09,EDISON GALDINO JUNIOR ,1
+ci,ext_edisjuni,2025-09-10,EDISON GALDINO JUNIOR ,6
+ci,ext_edisjuni,2025-09-11,EDISON GALDINO JUNIOR ,1
+ci,ext_emills,2025-09-04,Emilly Neves Da Silva,6
+ci,ext_emo,2025-09-03,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,1
+ci,ext_emo,2025-09-05,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,1
+ci,ext_emo,2025-09-06,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,1
+ci,ext_emo,2025-09-08,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,3
+ci,ext_emo,2025-09-09,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,4
+ci,ext_emo,2025-09-10,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,6
+ci,ext_emo,2025-09-11,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,1
+ci,ext_emo,2025-09-12,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,1
+ci,ext_erickrio,2025-09-03,Erick Fernando Da Conceicao Rios,1
+ci,ext_erickrio,2025-09-04,Erick Fernando Da Conceicao Rios,1
+ci,ext_erickrio,2025-09-10,Erick Fernando Da Conceicao Rios,1
+ci,ext_erickrio,2025-09-11,Erick Fernando Da Conceicao Rios,2
+ci,ext_fekaic,2025-09-04,Kaic Miguel da Silva Ferreira,3
+ci,ext_fekaic,2025-09-05,Kaic Miguel da Silva Ferreira,2
+ci,ext_fekaic,2025-09-06,Kaic Miguel da Silva Ferreira,4
+ci,ext_fekaic,2025-09-08,Kaic Miguel da Silva Ferreira,5
+ci,ext_fekaic,2025-09-09,Kaic Miguel da Silva Ferreira,6
+ci,ext_fekaic,2025-09-10,Kaic Miguel da Silva Ferreira,2
+ci,ext_fekaic,2025-09-11,Kaic Miguel da Silva Ferreira,1
+ci,ext_fekaic,2025-09-12,Kaic Miguel da Silva Ferreira,8
+ci,ext_gianmend,2025-09-06,Giana Gisely de Sousa Mendes,1
+ci,ext_gianmend,2025-09-10,Giana Gisely de Sousa Mendes,3
+ci,ext_gianmend,2025-09-12,Giana Gisely de Sousa Mendes,2
+ci,ext_giog,2025-09-03,Giovanna Soares Araújo Gonçalves,8
+ci,ext_giog,2025-09-04,Giovanna Soares Araújo Gonçalves,5
+ci,ext_giog,2025-09-05,Giovanna Soares Araújo Gonçalves,7
+ci,ext_giog,2025-09-06,Giovanna Soares Araújo Gonçalves,15
+ci,ext_giog,2025-09-08,Giovanna Soares Araújo Gonçalves,1
+ci,ext_giog,2025-09-09,Giovanna Soares Araújo Gonçalves,4
+ci,ext_giog,2025-09-10,Giovanna Soares Araújo Gonçalves,5
+ci,ext_giog,2025-09-11,Giovanna Soares Araújo Gonçalves,2
+ci,ext_giog,2025-09-12,Giovanna Soares Araújo Gonçalves,2
+ci,ext_giog,2025-09-13,Giovanna Soares Araújo Gonçalves,1
+ci,ext_gomesj,2025-09-03,JOÃO VITOR DOS SANTOS GOMES,3
+ci,ext_gomesj,2025-09-04,JOÃO VITOR DOS SANTOS GOMES,6
+ci,ext_grazielg,2025-09-03,Maria Graziella Oliveira Gomes,1
+ci,ext_grazielg,2025-09-04,Maria Graziella Oliveira Gomes,8
+ci,ext_grazielg,2025-09-05,Maria Graziella Oliveira Gomes,1
+ci,ext_grazielg,2025-09-08,Maria Graziella Oliveira Gomes,7
+ci,ext_grazielg,2025-09-09,Maria Graziella Oliveira Gomes,5
+ci,ext_grazielg,2025-09-10,Maria Graziella Oliveira Gomes,3
+ci,ext_grazielg,2025-09-11,Maria Graziella Oliveira Gomes,2
+ci,ext_grazielg,2025-09-12,Maria Graziella Oliveira Gomes,5
+ci,ext_guilhec,2025-09-03,GUILHERME DANIEL GARCIA DA COSTA,5
+ci,ext_guilhec,2025-09-05,GUILHERME DANIEL GARCIA DA COSTA,3
+ci,ext_guilhec,2025-09-06,GUILHERME DANIEL GARCIA DA COSTA,1
+ci,ext_guilhec,2025-09-08,GUILHERME DANIEL GARCIA DA COSTA,3
+ci,ext_guilhec,2025-09-09,GUILHERME DANIEL GARCIA DA COSTA,1
+ci,ext_guilhec,2025-09-10,GUILHERME DANIEL GARCIA DA COSTA,4
+ci,ext_guilhec,2025-09-11,GUILHERME DANIEL GARCIA DA COSTA,2
+ci,ext_guilhec,2025-09-12,GUILHERME DANIEL GARCIA DA COSTA,1
+ci,ext_hajunior,2025-09-03,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,1
+ci,ext_hajunior,2025-09-04,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,7
+ci,ext_hajunior,2025-09-05,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,2
+ci,ext_hajunior,2025-09-06,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,2
+ci,ext_hajunior,2025-09-08,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,3
+ci,ext_hajunior,2025-09-09,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,5
+ci,ext_hajunior,2025-09-12,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,3
+ci,ext_hiavieir,2025-09-03,Hiago Victor De Souza Vieira,4
+ci,ext_hiavieir,2025-09-04,Hiago Victor De Souza Vieira,7
+ci,ext_hiavieir,2025-09-05,Hiago Victor De Souza Vieira,6
+ci,ext_hiavieir,2025-09-08,Hiago Victor De Souza Vieira,5
+ci,ext_hiavieir,2025-09-09,Hiago Victor De Souza Vieira,8
+ci,ext_hiavieir,2025-09-10,Hiago Victor De Souza Vieira,6
+ci,ext_hiavieir,2025-09-11,Hiago Victor De Souza Vieira,4
+ci,ext_hiavieir,2025-09-12,Hiago Victor De Souza Vieira,2
+ci,ext_ialiocad,2025-09-12,Iago Kauan Pereira Liocadio,2
+ci,ext_igso,2025-09-03,IGOR DE ARAUJO SOUSA,13
+ci,ext_igso,2025-09-04,IGOR DE ARAUJO SOUSA,5
+ci,ext_igso,2025-09-05,IGOR DE ARAUJO SOUSA,7
+ci,ext_igso,2025-09-06,IGOR DE ARAUJO SOUSA,1
+ci,ext_igso,2025-09-08,IGOR DE ARAUJO SOUSA,4
+ci,ext_igso,2025-09-09,IGOR DE ARAUJO SOUSA,6
+ci,ext_igso,2025-09-10,IGOR DE ARAUJO SOUSA,4
+ci,ext_igso,2025-09-11,IGOR DE ARAUJO SOUSA,3
+ci,ext_igso,2025-09-12,IGOR DE ARAUJO SOUSA,8
+ci,ext_igso,2025-09-13,IGOR DE ARAUJO SOUSA,1
+ci,ext_incardoz,2025-09-03,INGRID SIQUEIRA CARDOZO,6
+ci,ext_incardoz,2025-09-04,INGRID SIQUEIRA CARDOZO,12
+ci,ext_incardoz,2025-09-05,INGRID SIQUEIRA CARDOZO,7
+ci,ext_incardoz,2025-09-06,INGRID SIQUEIRA CARDOZO,4
+ci,ext_incardoz,2025-09-08,INGRID SIQUEIRA CARDOZO,6
+ci,ext_incardoz,2025-09-09,INGRID SIQUEIRA CARDOZO,6
+ci,ext_incardoz,2025-09-10,INGRID SIQUEIRA CARDOZO,2
+ci,ext_incardoz,2025-09-11,INGRID SIQUEIRA CARDOZO,4
+ci,ext_incardoz,2025-09-12,INGRID SIQUEIRA CARDOZO,3
+ci,ext_iosousa,2025-09-03,Ione Daina De Sousa,5
+ci,ext_iosousa,2025-09-04,Ione Daina De Sousa,2
+ci,ext_iosousa,2025-09-08,Ione Daina De Sousa,2
+ci,ext_iosousa,2025-09-12,Ione Daina De Sousa,2
+ci,ext_issanto,2025-09-03,ISABELA MENEZES DOS SANTOS,9
+ci,ext_issanto,2025-09-04,ISABELA MENEZES DOS SANTOS,6
+ci,ext_issanto,2025-09-05,ISABELA MENEZES DOS SANTOS,8
+ci,ext_issanto,2025-09-06,ISABELA MENEZES DOS SANTOS,2
+ci,ext_issanto,2025-09-08,ISABELA MENEZES DOS SANTOS,6
+ci,ext_issanto,2025-09-09,ISABELA MENEZES DOS SANTOS,5
+ci,ext_issanto,2025-09-10,ISABELA MENEZES DOS SANTOS,4
+ci,ext_issanto,2025-09-11,ISABELA MENEZES DOS SANTOS,4
+ci,ext_issanto,2025-09-12,ISABELA MENEZES DOS SANTOS,6
+ci,ext_issanto,2025-09-13,ISABELA MENEZES DOS SANTOS,1
+ci,ext_its,2025-09-03,Italo Rian Alves da Silva,2
+ci,ext_its,2025-09-04,Italo Rian Alves da Silva,3
+ci,ext_its,2025-09-05,Italo Rian Alves da Silva,5
+ci,ext_its,2025-09-06,Italo Rian Alves da Silva,6
+ci,ext_its,2025-09-08,Italo Rian Alves da Silva,5
+ci,ext_its,2025-09-09,Italo Rian Alves da Silva,3
+ci,ext_its,2025-09-11,Italo Rian Alves da Silva,9
+ci,ext_its,2025-09-12,Italo Rian Alves da Silva,2
+ci,ext_its,2025-09-13,Italo Rian Alves da Silva,1
+ci,ext_jeff,2025-09-03,Jefferson Rodrigues Fernandes,7
+ci,ext_jeff,2025-09-04,Jefferson Rodrigues Fernandes,1
+ci,ext_jeff,2025-09-05,Jefferson Rodrigues Fernandes,5
+ci,ext_jeff,2025-09-08,Jefferson Rodrigues Fernandes,7
+ci,ext_jeff,2025-09-09,Jefferson Rodrigues Fernandes,2
+ci,ext_jeff,2025-09-10,Jefferson Rodrigues Fernandes,5
+ci,ext_jeff,2025-09-11,Jefferson Rodrigues Fernandes,7
+ci,ext_jeff,2025-09-12,Jefferson Rodrigues Fernandes,3
+ci,ext_jhenifso,2025-09-03,JHENIFFER ALVES DE SOUSA,9
+ci,ext_jhenifso,2025-09-04,JHENIFFER ALVES DE SOUSA,1
+ci,ext_jhenifso,2025-09-05,JHENIFFER ALVES DE SOUSA,8
+ci,ext_jhenifso,2025-09-08,JHENIFFER ALVES DE SOUSA,2
+ci,ext_jhenifso,2025-09-09,JHENIFFER ALVES DE SOUSA,2
+ci,ext_jhenifso,2025-09-10,JHENIFFER ALVES DE SOUSA,5
+ci,ext_jhenifso,2025-09-11,JHENIFFER ALVES DE SOUSA,3
+ci,ext_jhenifso,2025-09-12,JHENIFFER ALVES DE SOUSA,5
+ci,ext_jhenifso,2025-09-13,JHENIFFER ALVES DE SOUSA,1
+ci,ext_jhonngom,2025-09-03,Jhonnys Junior Gomes De Sousa,8
+ci,ext_jhonngom,2025-09-04,Jhonnys Junior Gomes De Sousa,9
+ci,ext_jhonngom,2025-09-05,Jhonnys Junior Gomes De Sousa,6
+ci,ext_jhonngom,2025-09-08,Jhonnys Junior Gomes De Sousa,12
+ci,ext_jhonngom,2025-09-09,Jhonnys Junior Gomes De Sousa,8
+ci,ext_jhonngom,2025-09-10,Jhonnys Junior Gomes De Sousa,6
+ci,ext_jhonngom,2025-09-11,Jhonnys Junior Gomes De Sousa,1
+ci,ext_jhonngom,2025-09-12,Jhonnys Junior Gomes De Sousa,3
+ci,ext_joafe,2025-09-03,JOAO PAULO RODRIGUES FERNANDES,10
+ci,ext_joafe,2025-09-04,JOAO PAULO RODRIGUES FERNANDES,7
+ci,ext_joafe,2025-09-08,JOAO PAULO RODRIGUES FERNANDES,5
+ci,ext_joafe,2025-09-09,JOAO PAULO RODRIGUES FERNANDES,10
+ci,ext_joigoula,2025-09-03,JOICE COSTA GOULART,3
+ci,ext_joigoula,2025-09-04,JOICE COSTA GOULART,2
+ci,ext_joigoula,2025-09-05,JOICE COSTA GOULART,9
+ci,ext_joigoula,2025-09-06,JOICE COSTA GOULART,8
+ci,ext_joigoula,2025-09-08,JOICE COSTA GOULART,3
+ci,ext_joigoula,2025-09-09,JOICE COSTA GOULART,7
+ci,ext_joigoula,2025-09-10,JOICE COSTA GOULART,3
+ci,ext_joigoula,2025-09-12,JOICE COSTA GOULART,5
+ci,ext_josiaand,2025-09-03,Joseane de Andrade Rego,11
+ci,ext_josiaand,2025-09-04,Joseane de Andrade Rego,9
+ci,ext_josiaand,2025-09-05,Joseane de Andrade Rego,6
+ci,ext_josiaand,2025-09-06,Joseane de Andrade Rego,11
+ci,ext_josiaand,2025-09-08,Joseane de Andrade Rego,7
+ci,ext_josiaand,2025-09-09,Joseane de Andrade Rego,5
+ci,ext_josiaand,2025-09-10,Joseane de Andrade Rego,6
+ci,ext_josiaand,2025-09-11,Joseane de Andrade Rego,6
+ci,ext_josiaand,2025-09-12,Joseane de Andrade Rego,4
+ci,ext_josiaand,2025-09-13,Joseane de Andrade Rego,1
+ci,ext_julgraca,2025-09-03,Julia Oliveira da Graça,6
+ci,ext_julgraca,2025-09-04,Julia Oliveira da Graça,5
+ci,ext_julgraca,2025-09-05,Julia Oliveira da Graça,7
+ci,ext_julgraca,2025-09-06,Julia Oliveira da Graça,8
+ci,ext_julgraca,2025-09-08,Julia Oliveira da Graça,9
+ci,ext_julgraca,2025-09-09,Julia Oliveira da Graça,11
+ci,ext_julgraca,2025-09-10,Julia Oliveira da Graça,6
+ci,ext_julgraca,2025-09-11,Julia Oliveira da Graça,5
+ci,ext_julgraca,2025-09-12,Julia Oliveira da Graça,3
+ci,ext_julgraca,2025-09-13,Julia Oliveira da Graça,1
+ci,ext_juligoul,2025-09-04,JULIA COSTA GOULART ,1
+ci,ext_juligoul,2025-09-05,JULIA COSTA GOULART ,2
+ci,ext_juligoul,2025-09-06,JULIA COSTA GOULART ,1
+ci,ext_juligoul,2025-09-08,JULIA COSTA GOULART ,4
+ci,ext_juligoul,2025-09-09,JULIA COSTA GOULART ,6
+ci,ext_juligoul,2025-09-10,JULIA COSTA GOULART ,12
+ci,ext_jullyssa,2025-09-08,JHULLY RAMOS DOS SANTOS ,1
+ci,ext_karicsil,2025-09-03,Karoline Rodrigues da Silva,1
+ci,ext_karicsil,2025-09-04,Karoline Rodrigues da Silva,2
+ci,ext_karicsil,2025-09-05,Karoline Rodrigues da Silva,1
+ci,ext_karicsil,2025-09-12,Karoline Rodrigues da Silva,2
+ci,ext_kasmarqu,2025-09-11,Kassia Nathalia Marques De Matos,3
+ci,ext_kevebarb,2025-09-12,KEVEN SAMUEL SOUSA BARBOSA ,1
+ci,ext_lauramac,2025-09-03,LAURA VICENTE MACIEL,5
+ci,ext_lauramac,2025-09-04,LAURA VICENTE MACIEL,2
+ci,ext_lauramac,2025-09-05,LAURA VICENTE MACIEL,8
+ci,ext_lauramac,2025-09-06,LAURA VICENTE MACIEL,13
+ci,ext_lauramac,2025-09-08,LAURA VICENTE MACIEL,12
+ci,ext_lauramac,2025-09-09,LAURA VICENTE MACIEL,6
+ci,ext_lauramac,2025-09-10,LAURA VICENTE MACIEL,4
+ci,ext_lauramac,2025-09-11,LAURA VICENTE MACIEL,4
+ci,ext_lauramac,2025-09-12,LAURA VICENTE MACIEL,4
+ci,ext_leroc,2025-09-05,LEONARDO DOS SANTOS ROCHA ,7
+ci,ext_leroc,2025-09-08,LEONARDO DOS SANTOS ROCHA ,5
+ci,ext_leroc,2025-09-09,LEONARDO DOS SANTOS ROCHA ,1
+ci,ext_leroc,2025-09-10,LEONARDO DOS SANTOS ROCHA ,14
+ci,ext_leroc,2025-09-11,LEONARDO DOS SANTOS ROCHA ,2
+ci,ext_leroc,2025-09-12,LEONARDO DOS SANTOS ROCHA ,3
+ci,ext_letico,2025-09-03,Leticia Mirella Carvalho De Oliveira,3
+ci,ext_letico,2025-09-04,Leticia Mirella Carvalho De Oliveira,7
+ci,ext_letico,2025-09-05,Leticia Mirella Carvalho De Oliveira,9
+ci,ext_letico,2025-09-06,Leticia Mirella Carvalho De Oliveira,6
+ci,ext_letico,2025-09-08,Leticia Mirella Carvalho De Oliveira,8
+ci,ext_letico,2025-09-09,Leticia Mirella Carvalho De Oliveira,5
+ci,ext_letico,2025-09-10,Leticia Mirella Carvalho De Oliveira,3
+ci,ext_letico,2025-09-11,Leticia Mirella Carvalho De Oliveira,5
+ci,ext_letico,2025-09-12,Leticia Mirella Carvalho De Oliveira,6
+ci,ext_lilaisa,2025-09-03,LAISA VIANA LIMA ,3
+ci,ext_lilaisa,2025-09-04,LAISA VIANA LIMA ,3
+ci,ext_lilaisa,2025-09-05,LAISA VIANA LIMA ,7
+ci,ext_lilaisa,2025-09-06,LAISA VIANA LIMA ,5
+ci,ext_lilaisa,2025-09-08,LAISA VIANA LIMA ,3
+ci,ext_lilaisa,2025-09-09,LAISA VIANA LIMA ,8
+ci,ext_lilaisa,2025-09-11,LAISA VIANA LIMA ,2
+ci,ext_lilaisa,2025-09-12,LAISA VIANA LIMA ,3
+ci,ext_lofreire,2025-09-06,Lorenne Araujo Freire ,2
+ci,ext_lofreire,2025-09-08,Lorenne Araujo Freire ,1
+ci,ext_lofreire,2025-09-10,Lorenne Araujo Freire ,1
+ci,ext_lucmor,2025-09-05,Lucas Pires Moreira,1
+ci,ext_lucmor,2025-09-08,Lucas Pires Moreira,1
+ci,ext_lucmor,2025-09-09,Lucas Pires Moreira,2
+ci,ext_lucmor,2025-09-11,Lucas Pires Moreira,3
+ci,ext_luizn,2025-09-03,Luiz Eduardo de Souza Nascimento,4
+ci,ext_luizn,2025-09-04,Luiz Eduardo de Souza Nascimento,3
+ci,ext_luizn,2025-09-05,Luiz Eduardo de Souza Nascimento,3
+ci,ext_luizn,2025-09-06,Luiz Eduardo de Souza Nascimento,5
+ci,ext_luizn,2025-09-08,Luiz Eduardo de Souza Nascimento,2
+ci,ext_luizn,2025-09-09,Luiz Eduardo de Souza Nascimento,2
+ci,ext_luizn,2025-09-10,Luiz Eduardo de Souza Nascimento,4
+ci,ext_luizn,2025-09-11,Luiz Eduardo de Souza Nascimento,4
+ci,ext_luizn,2025-09-13,Luiz Eduardo de Souza Nascimento,1
+ci,ext_machavei,2025-09-03,MANUELLE LUIZA GOVEIA CHAVEIRO ,3
+ci,ext_machavei,2025-09-04,MANUELLE LUIZA GOVEIA CHAVEIRO ,9
+ci,ext_machavei,2025-09-08,MANUELLE LUIZA GOVEIA CHAVEIRO ,4
+ci,ext_machavei,2025-09-09,MANUELLE LUIZA GOVEIA CHAVEIRO ,2
+ci,ext_mapi,2025-09-08,Maria Clara Da Silva Pinheiro,1
+ci,ext_mapi,2025-09-10,Maria Clara Da Silva Pinheiro,2
+ci,ext_maranna,2025-09-03,Anna Carolina Dantas Martins,5
+ci,ext_maranna,2025-09-04,Anna Carolina Dantas Martins,11
+ci,ext_maranna,2025-09-05,Anna Carolina Dantas Martins,4
+ci,ext_maranna,2025-09-06,Anna Carolina Dantas Martins,10
+ci,ext_maranna,2025-09-08,Anna Carolina Dantas Martins,14
+ci,ext_maranna,2025-09-09,Anna Carolina Dantas Martins,4
+ci,ext_maranna,2025-09-10,Anna Carolina Dantas Martins,2
+ci,ext_maranna,2025-09-11,Anna Carolina Dantas Martins,1
+ci,ext_maranna,2025-09-12,Anna Carolina Dantas Martins,8
+ci,ext_marcuama,2025-09-03,MARCUS HYAN DE JESUS AMADO,3
+ci,ext_marcuama,2025-09-04,MARCUS HYAN DE JESUS AMADO,13
+ci,ext_marcuama,2025-09-05,MARCUS HYAN DE JESUS AMADO,10
+ci,ext_marcuama,2025-09-08,MARCUS HYAN DE JESUS AMADO,1
+ci,ext_marcuama,2025-09-09,MARCUS HYAN DE JESUS AMADO,6
+ci,ext_marcuama,2025-09-10,MARCUS HYAN DE JESUS AMADO,7
+ci,ext_marcuama,2025-09-11,MARCUS HYAN DE JESUS AMADO,6
+ci,ext_marcuama,2025-09-12,MARCUS HYAN DE JESUS AMADO,3
+ci,ext_marcuama,2025-09-13,MARCUS HYAN DE JESUS AMADO,1
+ci,ext_mardeus,2025-09-05,MARIA RITA MEDEIROS DE DEUS ,1
+ci,ext_mardeus,2025-09-08,MARIA RITA MEDEIROS DE DEUS ,2
+ci,ext_marifr,2025-09-03,MARIA EDUARDA DOS SANTOS FREITAS ,7
+ci,ext_marifr,2025-09-04,MARIA EDUARDA DOS SANTOS FREITAS ,8
+ci,ext_marifr,2025-09-05,MARIA EDUARDA DOS SANTOS FREITAS ,10
+ci,ext_marifr,2025-09-06,MARIA EDUARDA DOS SANTOS FREITAS ,7
+ci,ext_marifr,2025-09-08,MARIA EDUARDA DOS SANTOS FREITAS ,5
+ci,ext_marifr,2025-09-09,MARIA EDUARDA DOS SANTOS FREITAS ,3
+ci,ext_marifr,2025-09-10,MARIA EDUARDA DOS SANTOS FREITAS ,9
+ci,ext_marifr,2025-09-11,MARIA EDUARDA DOS SANTOS FREITAS ,6
+ci,ext_marifr,2025-09-12,MARIA EDUARDA DOS SANTOS FREITAS ,10
+ci,ext_marisnaa,2025-09-03,MARIA ISABELA PEREIRA SANTANA,3
+ci,ext_marisnaa,2025-09-04,MARIA ISABELA PEREIRA SANTANA,8
+ci,ext_marisnaa,2025-09-05,MARIA ISABELA PEREIRA SANTANA,7
+ci,ext_marisnaa,2025-09-08,MARIA ISABELA PEREIRA SANTANA,1
+ci,ext_marisnaa,2025-09-09,MARIA ISABELA PEREIRA SANTANA,6
+ci,ext_marisnaa,2025-09-10,MARIA ISABELA PEREIRA SANTANA,4
+ci,ext_marisnaa,2025-09-11,MARIA ISABELA PEREIRA SANTANA,3
+ci,ext_marisnaa,2025-09-12,MARIA ISABELA PEREIRA SANTANA,6
+ci,ext_mattimot,2025-09-10,Matheus Henrique Souza Timoteo,1
+ci,ext_mattimot,2025-09-11,Matheus Henrique Souza Timoteo,1
+ci,ext_maylrodr,2025-09-03,MAYLA SILVA RODRIGUES ,7
+ci,ext_maylrodr,2025-09-04,MAYLA SILVA RODRIGUES ,2
+ci,ext_maylrodr,2025-09-08,MAYLA SILVA RODRIGUES ,2
+ci,ext_maylrodr,2025-09-09,MAYLA SILVA RODRIGUES ,3
+ci,ext_maylrodr,2025-09-10,MAYLA SILVA RODRIGUES ,1
+ci,ext_melqalve,2025-09-04,Melquiana Alves De Deus Lisboa,2
+ci,ext_melqalve,2025-09-10,Melquiana Alves De Deus Lisboa,1
+ci,ext_melqalve,2025-09-11,Melquiana Alves De Deus Lisboa,2
+ci,ext_melqalve,2025-09-12,Melquiana Alves De Deus Lisboa,1
+ci,ext_miguearc,2025-09-03,Miguel Arcanjo Pereira Da Silva,1
+ci,ext_miguearc,2025-09-04,Miguel Arcanjo Pereira Da Silva,2
+ci,ext_miguearc,2025-09-05,Miguel Arcanjo Pereira Da Silva,5
+ci,ext_miguearc,2025-09-08,Miguel Arcanjo Pereira Da Silva,1
+ci,ext_miguearc,2025-09-10,Miguel Arcanjo Pereira Da Silva,2
+ci,ext_miguearc,2025-09-11,Miguel Arcanjo Pereira Da Silva,1
+ci,ext_miguearc,2025-09-12,Miguel Arcanjo Pereira Da Silva,1
+ci,ext_moa,2025-09-04,ANA JULIA OLIVEIRA DE MORAIS ,1
+ci,ext_moa,2025-09-09,ANA JULIA OLIVEIRA DE MORAIS ,1
+ci,ext_mroso,2025-09-12,MARCO ANTONIO GOMES DE SOUZA,5
+ci,ext_mycbezer,2025-09-03,Myckaelly Eduarda Da Silva Bezerra,5
+ci,ext_mycbezer,2025-09-05,Myckaelly Eduarda Da Silva Bezerra,2
+ci,ext_mycbezer,2025-09-08,Myckaelly Eduarda Da Silva Bezerra,2
+ci,ext_mycbezer,2025-09-09,Myckaelly Eduarda Da Silva Bezerra,4
+ci,ext_mycbezer,2025-09-10,Myckaelly Eduarda Da Silva Bezerra,4
+ci,ext_mycbezer,2025-09-11,Myckaelly Eduarda Da Silva Bezerra,2
+ci,ext_mycbezer,2025-09-12,Myckaelly Eduarda Da Silva Bezerra,2
+ci,ext_naslaura,2025-09-03,Laura Nicole Ferreira Do Nascimento,4
+ci,ext_naslaura,2025-09-04,Laura Nicole Ferreira Do Nascimento,2
+ci,ext_naslaura,2025-09-05,Laura Nicole Ferreira Do Nascimento,3
+ci,ext_naslaura,2025-09-08,Laura Nicole Ferreira Do Nascimento,5
+ci,ext_naslaura,2025-09-09,Laura Nicole Ferreira Do Nascimento,2
+ci,ext_naslaura,2025-09-10,Laura Nicole Ferreira Do Nascimento,1
+ci,ext_naslaura,2025-09-11,Laura Nicole Ferreira Do Nascimento,1
+ci,ext_naslaura,2025-09-12,Laura Nicole Ferreira Do Nascimento,5
+ci,ext_nathanim,2025-09-03,Nathaniel Mendes De Moraes ,2
+ci,ext_nathanim,2025-09-04,Nathaniel Mendes De Moraes ,1
+ci,ext_nawribei,2025-09-04,Nawhan da Silva Ribeiro,2
+ci,ext_nawribei,2025-09-05,Nawhan da Silva Ribeiro,1
+ci,ext_nevitor,2025-09-03,Vitor Gabriel Batista Neves,1
+ci,ext_nevitor,2025-09-04,Vitor Gabriel Batista Neves,3
+ci,ext_nevitor,2025-09-05,Vitor Gabriel Batista Neves,1
+ci,ext_nevitor,2025-09-08,Vitor Gabriel Batista Neves,1
+ci,ext_nevitor,2025-09-10,Vitor Gabriel Batista Neves,1
+ci,ext_nevitor,2025-09-11,Vitor Gabriel Batista Neves,1
+ci,ext_nimeira,2025-09-03,NICKOLAS MENDES MEIRA,1
+ci,ext_nubiansi,2025-09-03,NUBIANE PEREIRA DA SILVA,5
+ci,ext_nubiansi,2025-09-04,NUBIANE PEREIRA DA SILVA,6
+ci,ext_nubiansi,2025-09-05,NUBIANE PEREIRA DA SILVA,2
+ci,ext_nubiansi,2025-09-06,NUBIANE PEREIRA DA SILVA,2
+ci,ext_nubiansi,2025-09-08,NUBIANE PEREIRA DA SILVA,3
+ci,ext_nubiansi,2025-09-09,NUBIANE PEREIRA DA SILVA,6
+ci,ext_nubiansi,2025-09-10,NUBIANE PEREIRA DA SILVA,3
+ci,ext_nubiansi,2025-09-11,NUBIANE PEREIRA DA SILVA,3
+ci,ext_oliveray,2025-09-03,RAYSSA FALCAO DE MACEDO ,1
+ci,ext_oliveray,2025-09-04,RAYSSA FALCAO DE MACEDO ,4
+ci,ext_oliveray,2025-09-05,RAYSSA FALCAO DE MACEDO ,1
+ci,ext_oliveray,2025-09-08,RAYSSA FALCAO DE MACEDO ,4
+ci,ext_oliveray,2025-09-09,RAYSSA FALCAO DE MACEDO ,1
+ci,ext_oliveray,2025-09-10,RAYSSA FALCAO DE MACEDO ,2
+ci,ext_oliveray,2025-09-11,RAYSSA FALCAO DE MACEDO ,1
+ci,ext_pabgama,2025-09-03,Pablo Henrique Torres Gama,1
+ci,ext_pabgama,2025-09-05,Pablo Henrique Torres Gama,4
+ci,ext_pabgama,2025-09-06,Pablo Henrique Torres Gama,2
+ci,ext_pabgama,2025-09-08,Pablo Henrique Torres Gama,1
+ci,ext_pabgama,2025-09-10,Pablo Henrique Torres Gama,4
+ci,ext_pabgama,2025-09-11,Pablo Henrique Torres Gama,1
+ci,ext_paulassu,2025-09-05,Paulo Ricardo Pereira De Asuncao Grangeiro,2
+ci,ext_paulassu,2025-09-10,Paulo Ricardo Pereira De Asuncao Grangeiro,1
+ci,ext_paulassu,2025-09-11,Paulo Ricardo Pereira De Asuncao Grangeiro,1
+ci,ext_paulassu,2025-09-12,Paulo Ricardo Pereira De Asuncao Grangeiro,2
+ci,ext_peresuel,2025-09-04,SUELEN POLLIANA SANTOS PEREIRA ,1
+ci,ext_peresuel,2025-09-05,SUELEN POLLIANA SANTOS PEREIRA ,1
+ci,ext_peresuel,2025-09-09,SUELEN POLLIANA SANTOS PEREIRA ,1
+ci,ext_peresuel,2025-09-12,SUELEN POLLIANA SANTOS PEREIRA ,1
+ci,ext_quelmart,2025-09-03,Quele Alves Martins,1
+ci,ext_quelmart,2025-09-04,Quele Alves Martins,2
+ci,ext_quelmart,2025-09-05,Quele Alves Martins,1
+ci,ext_quelmart,2025-09-06,Quele Alves Martins,6
+ci,ext_quelmart,2025-09-08,Quele Alves Martins,3
+ci,ext_quelmart,2025-09-09,Quele Alves Martins,3
+ci,ext_quelmart,2025-09-10,Quele Alves Martins,1
+ci,ext_quelmart,2025-09-11,Quele Alves Martins,4
+ci,ext_quelmart,2025-09-12,Quele Alves Martins,13
+ci,ext_quelmart,2025-09-13,Quele Alves Martins,4
+ci,ext_raitavar,2025-09-09,Raissa Regina Da Silva Tavares,1
+ci,ext_raitavar,2025-09-12,Raissa Regina Da Silva Tavares,1
+ci,ext_raqusil,2025-09-03,Raquel Meneses Fernandes da Silva,9
+ci,ext_raqusil,2025-09-04,Raquel Meneses Fernandes da Silva,4
+ci,ext_raqusil,2025-09-05,Raquel Meneses Fernandes da Silva,8
+ci,ext_raqusil,2025-09-06,Raquel Meneses Fernandes da Silva,4
+ci,ext_raqusil,2025-09-08,Raquel Meneses Fernandes da Silva,1
+ci,ext_raqusil,2025-09-09,Raquel Meneses Fernandes da Silva,8
+ci,ext_raqusil,2025-09-10,Raquel Meneses Fernandes da Silva,6
+ci,ext_raqusil,2025-09-11,Raquel Meneses Fernandes da Silva,2
+ci,ext_raqusil,2025-09-12,Raquel Meneses Fernandes da Silva,8
+ci,ext_raqusil,2025-09-13,Raquel Meneses Fernandes da Silva,2
+ci,ext_riasilv,2025-09-03,MARIA CLARA PEREIRA DA SILVA ,8
+ci,ext_riasilv,2025-09-04,MARIA CLARA PEREIRA DA SILVA ,8
+ci,ext_riasilv,2025-09-05,MARIA CLARA PEREIRA DA SILVA ,9
+ci,ext_riasilv,2025-09-06,MARIA CLARA PEREIRA DA SILVA ,17
+ci,ext_riasilv,2025-09-08,MARIA CLARA PEREIRA DA SILVA ,6
+ci,ext_riasilv,2025-09-09,MARIA CLARA PEREIRA DA SILVA ,6
+ci,ext_riasilv,2025-09-10,MARIA CLARA PEREIRA DA SILVA ,8
+ci,ext_riasilv,2025-09-11,MARIA CLARA PEREIRA DA SILVA ,2
+ci,ext_riasilv,2025-09-12,MARIA CLARA PEREIRA DA SILVA ,13
+ci,ext_rosoluan,2025-09-03,Luan Rodrigues De Sousa,8
+ci,ext_rosoluan,2025-09-04,Luan Rodrigues De Sousa,11
+ci,ext_rosoluan,2025-09-05,Luan Rodrigues De Sousa,6
+ci,ext_rosoluan,2025-09-06,Luan Rodrigues De Sousa,6
+ci,ext_rosoluan,2025-09-08,Luan Rodrigues De Sousa,4
+ci,ext_rosoluan,2025-09-10,Luan Rodrigues De Sousa,8
+ci,ext_rosoluan,2025-09-11,Luan Rodrigues De Sousa,3
+ci,ext_rosoluan,2025-09-12,Luan Rodrigues De Sousa,6
+ci,ext_rosoluan,2025-09-13,Luan Rodrigues De Sousa,1
+ci,ext_sanrubia,2025-09-13,Rubia Andreia Dos Santos,2
+ci,ext_santdi,2025-09-04,DIEGO VICTOR CARNEIRO DE SANTANA,1
+ci,ext_santle,2025-09-05,LEANDRO BRITO PEREIRA DOS SANTOS,1
+ci,ext_santle,2025-09-09,LEANDRO BRITO PEREIRA DOS SANTOS,2
+ci,ext_santle,2025-09-10,LEANDRO BRITO PEREIRA DOS SANTOS,3
+ci,ext_santle,2025-09-12,LEANDRO BRITO PEREIRA DOS SANTOS,2
+ci,ext_sarao,2025-09-05,Sarah Cristina Costa de Oliveira,3
+ci,ext_sarao,2025-09-09,Sarah Cristina Costa de Oliveira,1
+ci,ext_sarao,2025-09-11,Sarah Cristina Costa de Oliveira,1
+ci,ext_sathi,2025-09-03,Thiago Oliveira Santos,2
+ci,ext_sathi,2025-09-04,Thiago Oliveira Santos,2
+ci,ext_sathi,2025-09-05,Thiago Oliveira Santos,6
+ci,ext_sathi,2025-09-08,Thiago Oliveira Santos,6
+ci,ext_sathi,2025-09-09,Thiago Oliveira Santos,6
+ci,ext_sathi,2025-09-10,Thiago Oliveira Santos,8
+ci,ext_sathi,2025-09-11,Thiago Oliveira Santos,2
+ci,ext_sathi,2025-09-12,Thiago Oliveira Santos,4
+ci,ext_sidavyd,2025-09-03,DAVYD LUKAS DA CONCEIÇÃO SILVA,4
+ci,ext_sidavyd,2025-09-04,DAVYD LUKAS DA CONCEIÇÃO SILVA,4
+ci,ext_sidavyd,2025-09-05,DAVYD LUKAS DA CONCEIÇÃO SILVA,6
+ci,ext_sidavyd,2025-09-08,DAVYD LUKAS DA CONCEIÇÃO SILVA,2
+ci,ext_sidavyd,2025-09-11,DAVYD LUKAS DA CONCEIÇÃO SILVA,1
+ci,ext_silelien,2025-09-03,Eliene Souza Da Silva,6
+ci,ext_silelien,2025-09-04,Eliene Souza Da Silva,5
+ci,ext_silelien,2025-09-05,Eliene Souza Da Silva,4
+ci,ext_silelien,2025-09-08,Eliene Souza Da Silva,2
+ci,ext_silelien,2025-09-10,Eliene Souza Da Silva,2
+ci,ext_silelien,2025-09-11,Eliene Souza Da Silva,1
+ci,ext_silelien,2025-09-12,Eliene Souza Da Silva,3
+ci,ext_silelien,2025-09-13,Eliene Souza Da Silva,1
+ci,ext_silet,2025-09-03,LETICIA SANTANA DA SILVA ,6
+ci,ext_silet,2025-09-04,LETICIA SANTANA DA SILVA ,4
+ci,ext_silet,2025-09-08,LETICIA SANTANA DA SILVA ,5
+ci,ext_silet,2025-09-09,LETICIA SANTANA DA SILVA ,2
+ci,ext_silsilv,2025-09-03,Maria Eduarda Campos da Silva,10
+ci,ext_silsilv,2025-09-04,Maria Eduarda Campos da Silva,3
+ci,ext_silsilv,2025-09-05,Maria Eduarda Campos da Silva,7
+ci,ext_silsilv,2025-09-06,Maria Eduarda Campos da Silva,2
+ci,ext_silsilv,2025-09-08,Maria Eduarda Campos da Silva,3
+ci,ext_silsilv,2025-09-09,Maria Eduarda Campos da Silva,3
+ci,ext_silsilv,2025-09-10,Maria Eduarda Campos da Silva,4
+ci,ext_silsilv,2025-09-11,Maria Eduarda Campos da Silva,5
+ci,ext_silsilv,2025-09-13,Maria Eduarda Campos da Silva,1
+ci,ext_silvizab,2025-09-03,Izabella Pereira Da Silva,3
+ci,ext_silvizab,2025-09-04,Izabella Pereira Da Silva,1
+ci,ext_soaguiar,2025-09-03,LUCAS SOUSA AGUIAR ,9
+ci,ext_soaguiar,2025-09-04,LUCAS SOUSA AGUIAR ,7
+ci,ext_soaguiar,2025-09-05,LUCAS SOUSA AGUIAR ,6
+ci,ext_soaguiar,2025-09-08,LUCAS SOUSA AGUIAR ,3
+ci,ext_soaguiar,2025-09-10,LUCAS SOUSA AGUIAR ,5
+ci,ext_soaraiss,2025-09-04,Raissa Vitoria Rodrigues Feitosa,5
+ci,ext_soaraiss,2025-09-06,Raissa Vitoria Rodrigues Feitosa,3
+ci,ext_soaraiss,2025-09-08,Raissa Vitoria Rodrigues Feitosa,3
+ci,ext_soaraiss,2025-09-10,Raissa Vitoria Rodrigues Feitosa,1
+ci,ext_soaraiss,2025-09-12,Raissa Vitoria Rodrigues Feitosa,2
+ci,ext_sothalyt,2025-09-03,THALYTA GABRIELA FERNANDES DE SOUZA ,1
+ci,ext_sousbarb,2025-09-11,BARBARA RIBEIRO DOS SANTOS SOUSA ,1
+ci,ext_stelasou,2025-09-03,Stela Bezerra De Souza,2
+ci,ext_stelasou,2025-09-08,Stela Bezerra De Souza,3
+ci,ext_stelasou,2025-09-09,Stela Bezerra De Souza,3
+ci,ext_stelasou,2025-09-10,Stela Bezerra De Souza,1
+ci,ext_stephas,2025-09-03,STEPHANE SOPHIA GONZAGA DA SILVA,1
+ci,ext_stephas,2025-09-04,STEPHANE SOPHIA GONZAGA DA SILVA,2
+ci,ext_stephas,2025-09-05,STEPHANE SOPHIA GONZAGA DA SILVA,2
+ci,ext_stephas,2025-09-10,STEPHANE SOPHIA GONZAGA DA SILVA,1
+ci,ext_stephas,2025-09-12,STEPHANE SOPHIA GONZAGA DA SILVA,1
+ci,ext_talits,2025-09-08,TALITA GABRIELA CORDEIRO SANTANA,1
+ci,ext_tava,2025-09-04,ANA LUISA GUEDES TAVARES ,3
+ci,ext_tava,2025-09-05,ANA LUISA GUEDES TAVARES ,2
+ci,ext_theferre,2025-09-03,Therlys Alencar Ferreira,2
+ci,ext_theferre,2025-09-04,Therlys Alencar Ferreira,4
+ci,ext_theferre,2025-09-05,Therlys Alencar Ferreira,1
+ci,ext_theferre,2025-09-06,Therlys Alencar Ferreira,1
+ci,ext_theferre,2025-09-09,Therlys Alencar Ferreira,5
+ci,ext_theferre,2025-09-11,Therlys Alencar Ferreira,1
+ci,ext_theferre,2025-09-12,Therlys Alencar Ferreira,1
+ci,ext_theferre,2025-09-13,Therlys Alencar Ferreira,1
+ci,ext_valqucar,2025-09-03,Valquiria Alves Ferreira de Carvalho,1
+ci,ext_valqucar,2025-09-04,Valquiria Alves Ferreira de Carvalho,1
+ci,ext_valqucar,2025-09-05,Valquiria Alves Ferreira de Carvalho,1
+ci,ext_valqucar,2025-09-06,Valquiria Alves Ferreira de Carvalho,3
+ci,ext_valqucar,2025-09-09,Valquiria Alves Ferreira de Carvalho,4
+ci,ext_valqucar,2025-09-11,Valquiria Alves Ferreira de Carvalho,3
+ci,ext_valqucar,2025-09-12,Valquiria Alves Ferreira de Carvalho,4
+ci,ext_vanec,2025-09-04,Vanessa da Silva Costa,4
+ci,ext_vanec,2025-09-05,Vanessa da Silva Costa,2
+ci,ext_vanec,2025-09-06,Vanessa da Silva Costa,2
+ci,ext_vanec,2025-09-08,Vanessa da Silva Costa,1
+ci,ext_vanec,2025-09-10,Vanessa da Silva Costa,2
+ci,ext_vanec,2025-09-11,Vanessa da Silva Costa,2
+ci,ext_vanec,2025-09-12,Vanessa da Silva Costa,1
+ci,ext_vitomati,2025-09-03,VITOR MORAES MATIAS ,7
+ci,ext_vitomati,2025-09-04,VITOR MORAES MATIAS ,6
+ci,ext_vitomati,2025-09-05,VITOR MORAES MATIAS ,7
+ci,ext_vitomati,2025-09-06,VITOR MORAES MATIAS ,8
+ci,ext_vitomati,2025-09-08,VITOR MORAES MATIAS ,14
+ci,ext_vitomati,2025-09-09,VITOR MORAES MATIAS ,11
+ci,ext_vitomati,2025-09-10,VITOR MORAES MATIAS ,9
+ci,ext_vitomati,2025-09-12,VITOR MORAES MATIAS ,6
+ci,ext_vitomati,2025-09-13,VITOR MORAES MATIAS ,2
+ci,ext_yasms,2025-09-03,YASMIN ALVES DE SOUSA,4
+ci,ext_yasms,2025-09-05,YASMIN ALVES DE SOUSA,4
+ci,ext_yasms,2025-09-06,YASMIN ALVES DE SOUSA,6
+ci,ext_yasms,2025-09-08,YASMIN ALVES DE SOUSA,7
+ci,ext_yasms,2025-09-09,YASMIN ALVES DE SOUSA,5
+ci,ext_yasms,2025-09-10,YASMIN ALVES DE SOUSA,7
+ci,ext_yasms,2025-09-12,YASMIN ALVES DE SOUSA,10
+nct,ext_aguisouz,2025-09-03,Aguida Manoela Pereira de Souza,83
+nct,ext_aguisouz,2025-09-04,Aguida Manoela Pereira de Souza,141
+nct,ext_aguisouz,2025-09-05,Aguida Manoela Pereira de Souza,181
+nct,ext_aguisouz,2025-09-08,Aguida Manoela Pereira de Souza,116
+nct,ext_aguisouz,2025-09-09,Aguida Manoela Pereira de Souza,80
+nct,ext_aguisouz,2025-09-12,Aguida Manoela Pereira de Souza,105
+nct,ext_alesr,2025-09-03,Alessandro Ferreira Rodrigues,20
+nct,ext_alesr,2025-09-04,Alessandro Ferreira Rodrigues,58
+nct,ext_alesr,2025-09-05,Alessandro Ferreira Rodrigues,44
+nct,ext_alesr,2025-09-06,Alessandro Ferreira Rodrigues,27
+nct,ext_alesr,2025-09-08,Alessandro Ferreira Rodrigues,48
+nct,ext_alesr,2025-09-09,Alessandro Ferreira Rodrigues,49
+nct,ext_alesr,2025-09-10,Alessandro Ferreira Rodrigues,26
+nct,ext_alesr,2025-09-11,Alessandro Ferreira Rodrigues,35
+nct,ext_alesr,2025-09-12,Alessandro Ferreira Rodrigues,51
+nct,ext_alesr,2025-09-13,Alessandro Ferreira Rodrigues,4
+nct,ext_anderoc,2025-09-09,ANDERSON JORGE DUARTE DA ROCHA ,12
+nct,ext_anderoc,2025-09-10,ANDERSON JORGE DUARTE DA ROCHA ,20
+nct,ext_anderoc,2025-09-11,ANDERSON JORGE DUARTE DA ROCHA ,2
+nct,ext_anderoc,2025-09-12,ANDERSON JORGE DUARTE DA ROCHA ,13
+nct,ext_anivo,2025-09-03,Ana Clara Dos Santos Ivo,1
+nct,ext_anivo,2025-09-04,Ana Clara Dos Santos Ivo,2
+nct,ext_anivo,2025-09-05,Ana Clara Dos Santos Ivo,8
+nct,ext_anivo,2025-09-06,Ana Clara Dos Santos Ivo,8
+nct,ext_anivo,2025-09-09,Ana Clara Dos Santos Ivo,1
+nct,ext_anivo,2025-09-11,Ana Clara Dos Santos Ivo,1
+nct,ext_anmart,2025-09-03,Andreia Torres Rocha Martins,40
+nct,ext_anmart,2025-09-04,Andreia Torres Rocha Martins,61
+nct,ext_anmart,2025-09-05,Andreia Torres Rocha Martins,28
+nct,ext_anmart,2025-09-06,Andreia Torres Rocha Martins,4
+nct,ext_anmart,2025-09-08,Andreia Torres Rocha Martins,41
+nct,ext_anmart,2025-09-09,Andreia Torres Rocha Martins,41
+nct,ext_anmart,2025-09-10,Andreia Torres Rocha Martins,54
+nct,ext_anmart,2025-09-11,Andreia Torres Rocha Martins,61
+nct,ext_anmart,2025-09-12,Andreia Torres Rocha Martins,28
+nct,ext_anmart,2025-09-13,Andreia Torres Rocha Martins,1
+nct,ext_asilv,2025-09-08,ANA CAROLINA DOS SANTOS SILVA,2
+nct,ext_asilv,2025-09-10,ANA CAROLINA DOS SANTOS SILVA,1
+nct,ext_asilv,2025-09-12,ANA CAROLINA DOS SANTOS SILVA,1
+nct,ext_ayxavier,2025-09-03,AYLA MIRANDA XAVIER,7
+nct,ext_ayxavier,2025-09-04,AYLA MIRANDA XAVIER,4
+nct,ext_ayxavier,2025-09-05,AYLA MIRANDA XAVIER,7
+nct,ext_ayxavier,2025-09-08,AYLA MIRANDA XAVIER,17
+nct,ext_ayxavier,2025-09-09,AYLA MIRANDA XAVIER,4
+nct,ext_ayxavier,2025-09-10,AYLA MIRANDA XAVIER,3
+nct,ext_ayxavier,2025-09-11,AYLA MIRANDA XAVIER,1
+nct,ext_beatraze,2025-09-03,Beatriz Saraiva de Azevedo,3
+nct,ext_beatraze,2025-09-04,Beatriz Saraiva de Azevedo,12
+nct,ext_beatraze,2025-09-05,Beatriz Saraiva de Azevedo,9
+nct,ext_beatraze,2025-09-06,Beatriz Saraiva de Azevedo,11
+nct,ext_beatraze,2025-09-08,Beatriz Saraiva de Azevedo,10
+nct,ext_beatraze,2025-09-09,Beatriz Saraiva de Azevedo,8
+nct,ext_beatraze,2025-09-10,Beatriz Saraiva de Azevedo,5
+nct,ext_beatraze,2025-09-11,Beatriz Saraiva de Azevedo,2
+nct,ext_beatraze,2025-09-12,Beatriz Saraiva de Azevedo,13
+nct,ext_beatraze,2025-09-13,Beatriz Saraiva de Azevedo,1
+nct,ext_bev,2025-09-03,BEATRIZ NEIVA SOUZA VIEIRA ,31
+nct,ext_bev,2025-09-04,BEATRIZ NEIVA SOUZA VIEIRA ,53
+nct,ext_bev,2025-09-05,BEATRIZ NEIVA SOUZA VIEIRA ,10
+nct,ext_bev,2025-09-08,BEATRIZ NEIVA SOUZA VIEIRA ,63
+nct,ext_bev,2025-09-09,BEATRIZ NEIVA SOUZA VIEIRA ,42
+nct,ext_bev,2025-09-10,BEATRIZ NEIVA SOUZA VIEIRA ,21
+nct,ext_bev,2025-09-11,BEATRIZ NEIVA SOUZA VIEIRA ,20
+nct,ext_brebrito,2025-09-03,Brenda Gabrielle Lima Brito,25
+nct,ext_brebrito,2025-09-04,Brenda Gabrielle Lima Brito,24
+nct,ext_brebrito,2025-09-05,Brenda Gabrielle Lima Brito,38
+nct,ext_brebrito,2025-09-10,Brenda Gabrielle Lima Brito,33
+nct,ext_brebrito,2025-09-11,Brenda Gabrielle Lima Brito,10
+nct,ext_brebrito,2025-09-12,Brenda Gabrielle Lima Brito,90
+nct,ext_brenndna,2025-09-05,Brennda Yasmin Alves Do Nascimento,72
+nct,ext_brenndna,2025-09-06,Brennda Yasmin Alves Do Nascimento,58
+nct,ext_brenndna,2025-09-08,Brennda Yasmin Alves Do Nascimento,88
+nct,ext_brenndna,2025-09-09,Brennda Yasmin Alves Do Nascimento,106
+nct,ext_brenndna,2025-09-10,Brennda Yasmin Alves Do Nascimento,69
+nct,ext_brenndna,2025-09-11,Brennda Yasmin Alves Do Nascimento,75
+nct,ext_brenndna,2025-09-12,Brennda Yasmin Alves Do Nascimento,34
+nct,ext_brenndna,2025-09-13,Brennda Yasmin Alves Do Nascimento,11
+nct,ext_cail,2025-09-04,Caio Victor Mazieiro de Lima,32
+nct,ext_cail,2025-09-05,Caio Victor Mazieiro de Lima,55
+nct,ext_cail,2025-09-06,Caio Victor Mazieiro de Lima,34
+nct,ext_cail,2025-09-08,Caio Victor Mazieiro de Lima,42
+nct,ext_cail,2025-09-09,Caio Victor Mazieiro de Lima,59
+nct,ext_cail,2025-09-10,Caio Victor Mazieiro de Lima,51
+nct,ext_cail,2025-09-11,Caio Victor Mazieiro de Lima,25
+nct,ext_cail,2025-09-12,Caio Victor Mazieiro de Lima,43
+nct,ext_caljulia,2025-09-03,JULIANO RIBEIRO CALDAS,22
+nct,ext_caljulia,2025-09-04,JULIANO RIBEIRO CALDAS,49
+nct,ext_caljulia,2025-09-05,JULIANO RIBEIRO CALDAS,38
+nct,ext_caljulia,2025-09-06,JULIANO RIBEIRO CALDAS,59
+nct,ext_caljulia,2025-09-08,JULIANO RIBEIRO CALDAS,137
+nct,ext_caljulia,2025-09-11,JULIANO RIBEIRO CALDAS,55
+nct,ext_cardclar,2025-09-03,CLARA DE SOUSA CARDOSO ,6
+nct,ext_cardclar,2025-09-04,CLARA DE SOUSA CARDOSO ,33
+nct,ext_cardclar,2025-09-05,CLARA DE SOUSA CARDOSO ,39
+nct,ext_cardclar,2025-09-08,CLARA DE SOUSA CARDOSO ,33
+nct,ext_cardclar,2025-09-09,CLARA DE SOUSA CARDOSO ,45
+nct,ext_cardclar,2025-09-10,CLARA DE SOUSA CARDOSO ,36
+nct,ext_cardclar,2025-09-11,CLARA DE SOUSA CARDOSO ,54
+nct,ext_cardclar,2025-09-12,CLARA DE SOUSA CARDOSO ,76
+nct,ext_cealenca,2025-09-03,CESAR FELLIPE LUCENA DE ALENCAR,99
+nct,ext_cealenca,2025-09-04,CESAR FELLIPE LUCENA DE ALENCAR,128
+nct,ext_cealenca,2025-09-08,CESAR FELLIPE LUCENA DE ALENCAR,92
+nct,ext_cealenca,2025-09-09,CESAR FELLIPE LUCENA DE ALENCAR,103
+nct,ext_cealenca,2025-09-10,CESAR FELLIPE LUCENA DE ALENCAR,139
+nct,ext_cealenca,2025-09-12,CESAR FELLIPE LUCENA DE ALENCAR,148
+nct,ext_chraiol,2025-09-03,Chayane Silveira Raiol,102
+nct,ext_chraiol,2025-09-04,Chayane Silveira Raiol,65
+nct,ext_chraiol,2025-09-05,Chayane Silveira Raiol,71
+nct,ext_chraiol,2025-09-06,Chayane Silveira Raiol,90
+nct,ext_chraiol,2025-09-08,Chayane Silveira Raiol,65
+nct,ext_chraiol,2025-09-09,Chayane Silveira Raiol,107
+nct,ext_chraiol,2025-09-10,Chayane Silveira Raiol,158
+nct,ext_chraiol,2025-09-11,Chayane Silveira Raiol,76
+nct,ext_chraiol,2025-09-12,Chayane Silveira Raiol,67
+nct,ext_chraiol,2025-09-13,Chayane Silveira Raiol,22
+nct,ext_correhen,2025-09-12,Henrique Oliveira Correa,1
+nct,ext_crislaij,2025-09-03,Crislainy Serafim de Jesus,35
+nct,ext_crislaij,2025-09-04,Crislainy Serafim de Jesus,53
+nct,ext_crislaij,2025-09-05,Crislainy Serafim de Jesus,62
+nct,ext_crislaij,2025-09-06,Crislainy Serafim de Jesus,41
+nct,ext_crislaij,2025-09-08,Crislainy Serafim de Jesus,54
+nct,ext_crislaij,2025-09-09,Crislainy Serafim de Jesus,47
+nct,ext_crislaij,2025-09-10,Crislainy Serafim de Jesus,75
+nct,ext_crislaij,2025-09-11,Crislainy Serafim de Jesus,41
+nct,ext_crislaij,2025-09-12,Crislainy Serafim de Jesus,47
+nct,ext_crislaij,2025-09-13,Crislainy Serafim de Jesus,6
+nct,ext_danieb,2025-09-03,DANIEL LIMA BARBOSA,9
+nct,ext_danieb,2025-09-04,DANIEL LIMA BARBOSA,7
+nct,ext_danieb,2025-09-05,DANIEL LIMA BARBOSA,20
+nct,ext_danieb,2025-09-08,DANIEL LIMA BARBOSA,10
+nct,ext_danieb,2025-09-09,DANIEL LIMA BARBOSA,7
+nct,ext_danieb,2025-09-10,DANIEL LIMA BARBOSA,12
+nct,ext_danieb,2025-09-11,DANIEL LIMA BARBOSA,8
+nct,ext_danieb,2025-09-12,DANIEL LIMA BARBOSA,1
+nct,ext_dousa,2025-09-03,DOUGLAS OLIVEIRA DOS SANTOS ,11
+nct,ext_dousa,2025-09-04,DOUGLAS OLIVEIRA DOS SANTOS ,26
+nct,ext_dousa,2025-09-05,DOUGLAS OLIVEIRA DOS SANTOS ,43
+nct,ext_dousa,2025-09-08,DOUGLAS OLIVEIRA DOS SANTOS ,43
+nct,ext_dousa,2025-09-09,DOUGLAS OLIVEIRA DOS SANTOS ,30
+nct,ext_dousa,2025-09-10,DOUGLAS OLIVEIRA DOS SANTOS ,20
+nct,ext_dousa,2025-09-11,DOUGLAS OLIVEIRA DOS SANTOS ,12
+nct,ext_dousa,2025-09-12,DOUGLAS OLIVEIRA DOS SANTOS ,58
+nct,ext_edisjuni,2025-09-06,EDISON GALDINO JUNIOR ,10
+nct,ext_edisjuni,2025-09-08,EDISON GALDINO JUNIOR ,10
+nct,ext_edisjuni,2025-09-09,EDISON GALDINO JUNIOR ,11
+nct,ext_edisjuni,2025-09-10,EDISON GALDINO JUNIOR ,6
+nct,ext_edisjuni,2025-09-11,EDISON GALDINO JUNIOR ,6
+nct,ext_edisjuni,2025-09-12,EDISON GALDINO JUNIOR ,8
+nct,ext_edisjuni,2025-09-13,EDISON GALDINO JUNIOR ,1
+nct,ext_emills,2025-09-04,Emilly Neves Da Silva,25
+nct,ext_emo,2025-09-03,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,11
+nct,ext_emo,2025-09-04,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,6
+nct,ext_emo,2025-09-05,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,1
+nct,ext_emo,2025-09-06,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,1
+nct,ext_emo,2025-09-08,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,8
+nct,ext_emo,2025-09-09,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,6
+nct,ext_emo,2025-09-10,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,8
+nct,ext_emo,2025-09-12,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,6
+nct,ext_emo,2025-09-13,EMILLY GABRIELLY ALMEIDA DE OLIVEIRA ,2
+nct,ext_erickrio,2025-09-04,Erick Fernando Da Conceicao Rios,1
+nct,ext_erickrio,2025-09-05,Erick Fernando Da Conceicao Rios,1
+nct,ext_erickrio,2025-09-08,Erick Fernando Da Conceicao Rios,1
+nct,ext_erickrio,2025-09-10,Erick Fernando Da Conceicao Rios,17
+nct,ext_erickrio,2025-09-11,Erick Fernando Da Conceicao Rios,2
+nct,ext_fekaic,2025-09-04,Kaic Miguel da Silva Ferreira,28
+nct,ext_fekaic,2025-09-06,Kaic Miguel da Silva Ferreira,1
+nct,ext_fekaic,2025-09-08,Kaic Miguel da Silva Ferreira,8
+nct,ext_fekaic,2025-09-09,Kaic Miguel da Silva Ferreira,3
+nct,ext_fekaic,2025-09-11,Kaic Miguel da Silva Ferreira,2
+nct,ext_fekaic,2025-09-12,Kaic Miguel da Silva Ferreira,3
+nct,ext_fekaic,2025-09-13,Kaic Miguel da Silva Ferreira,1
+nct,ext_gabrlibe,2025-09-03,Gabriel Ferreira Liberato,1
+nct,ext_gabrlibe,2025-09-04,Gabriel Ferreira Liberato,2
+nct,ext_gabrlibe,2025-09-08,Gabriel Ferreira Liberato,2
+nct,ext_gabrlibe,2025-09-09,Gabriel Ferreira Liberato,1
+nct,ext_gabrlibe,2025-09-10,Gabriel Ferreira Liberato,5
+nct,ext_gabrlibe,2025-09-11,Gabriel Ferreira Liberato,2
+nct,ext_gbilpere,2025-09-09,Gabriel Rodrigues Pereira ,1
+nct,ext_gbilpere,2025-09-10,Gabriel Rodrigues Pereira ,1
+nct,ext_gbilpere,2025-09-11,Gabriel Rodrigues Pereira ,1
+nct,ext_gianmend,2025-09-03,Giana Gisely de Sousa Mendes,29
+nct,ext_gianmend,2025-09-04,Giana Gisely de Sousa Mendes,44
+nct,ext_gianmend,2025-09-05,Giana Gisely de Sousa Mendes,80
+nct,ext_gianmend,2025-09-06,Giana Gisely de Sousa Mendes,28
+nct,ext_gianmend,2025-09-08,Giana Gisely de Sousa Mendes,95
+nct,ext_gianmend,2025-09-09,Giana Gisely de Sousa Mendes,148
+nct,ext_gianmend,2025-09-10,Giana Gisely de Sousa Mendes,118
+nct,ext_gianmend,2025-09-11,Giana Gisely de Sousa Mendes,76
+nct,ext_gianmend,2025-09-12,Giana Gisely de Sousa Mendes,60
+nct,ext_giog,2025-09-03,Giovanna Soares Araújo Gonçalves,51
+nct,ext_giog,2025-09-04,Giovanna Soares Araújo Gonçalves,68
+nct,ext_giog,2025-09-05,Giovanna Soares Araújo Gonçalves,75
+nct,ext_giog,2025-09-06,Giovanna Soares Araújo Gonçalves,62
+nct,ext_giog,2025-09-08,Giovanna Soares Araújo Gonçalves,61
+nct,ext_giog,2025-09-09,Giovanna Soares Araújo Gonçalves,45
+nct,ext_giog,2025-09-10,Giovanna Soares Araújo Gonçalves,78
+nct,ext_giog,2025-09-11,Giovanna Soares Araújo Gonçalves,110
+nct,ext_giog,2025-09-12,Giovanna Soares Araújo Gonçalves,74
+nct,ext_giog,2025-09-13,Giovanna Soares Araújo Gonçalves,9
+nct,ext_giso,2025-09-10,Geovani Lucio Soares,1
+nct,ext_giso,2025-09-11,Geovani Lucio Soares,1
+nct,ext_gomesj,2025-09-03,JOÃO VITOR DOS SANTOS GOMES,4
+nct,ext_gomesj,2025-09-04,JOÃO VITOR DOS SANTOS GOMES,25
+nct,ext_grazielg,2025-09-03,Maria Graziella Oliveira Gomes,22
+nct,ext_grazielg,2025-09-04,Maria Graziella Oliveira Gomes,45
+nct,ext_grazielg,2025-09-05,Maria Graziella Oliveira Gomes,51
+nct,ext_grazielg,2025-09-08,Maria Graziella Oliveira Gomes,78
+nct,ext_grazielg,2025-09-09,Maria Graziella Oliveira Gomes,43
+nct,ext_grazielg,2025-09-10,Maria Graziella Oliveira Gomes,29
+nct,ext_grazielg,2025-09-11,Maria Graziella Oliveira Gomes,31
+nct,ext_grazielg,2025-09-12,Maria Graziella Oliveira Gomes,25
+nct,ext_guilhec,2025-09-03,GUILHERME DANIEL GARCIA DA COSTA,88
+nct,ext_guilhec,2025-09-05,GUILHERME DANIEL GARCIA DA COSTA,99
+nct,ext_guilhec,2025-09-06,GUILHERME DANIEL GARCIA DA COSTA,79
+nct,ext_guilhec,2025-09-08,GUILHERME DANIEL GARCIA DA COSTA,79
+nct,ext_guilhec,2025-09-09,GUILHERME DANIEL GARCIA DA COSTA,62
+nct,ext_guilhec,2025-09-10,GUILHERME DANIEL GARCIA DA COSTA,65
+nct,ext_guilhec,2025-09-11,GUILHERME DANIEL GARCIA DA COSTA,87
+nct,ext_guilhec,2025-09-12,GUILHERME DANIEL GARCIA DA COSTA,51
+nct,ext_guilhec,2025-09-13,GUILHERME DANIEL GARCIA DA COSTA,19
+nct,ext_hajunior,2025-09-03,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,83
+nct,ext_hajunior,2025-09-04,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,83
+nct,ext_hajunior,2025-09-05,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,101
+nct,ext_hajunior,2025-09-06,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,84
+nct,ext_hajunior,2025-09-08,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,76
+nct,ext_hajunior,2025-09-09,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,111
+nct,ext_hajunior,2025-09-11,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,57
+nct,ext_hajunior,2025-09-12,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,113
+nct,ext_hajunior,2025-09-13,HASENCLEVER GUIMARAES DE FREITAS LIMA JUNIOR ,27
+nct,ext_hiavieir,2025-09-03,Hiago Victor De Souza Vieira,38
+nct,ext_hiavieir,2025-09-04,Hiago Victor De Souza Vieira,31
+nct,ext_hiavieir,2025-09-05,Hiago Victor De Souza Vieira,34
+nct,ext_hiavieir,2025-09-08,Hiago Victor De Souza Vieira,18
+nct,ext_hiavieir,2025-09-09,Hiago Victor De Souza Vieira,23
+nct,ext_hiavieir,2025-09-10,Hiago Victor De Souza Vieira,14
+nct,ext_hiavieir,2025-09-11,Hiago Victor De Souza Vieira,15
+nct,ext_hiavieir,2025-09-12,Hiago Victor De Souza Vieira,44
+nct,ext_igso,2025-09-03,IGOR DE ARAUJO SOUSA,23
+nct,ext_igso,2025-09-04,IGOR DE ARAUJO SOUSA,23
+nct,ext_igso,2025-09-05,IGOR DE ARAUJO SOUSA,22
+nct,ext_igso,2025-09-06,IGOR DE ARAUJO SOUSA,34
+nct,ext_igso,2025-09-08,IGOR DE ARAUJO SOUSA,14
+nct,ext_igso,2025-09-09,IGOR DE ARAUJO SOUSA,46
+nct,ext_igso,2025-09-10,IGOR DE ARAUJO SOUSA,33
+nct,ext_igso,2025-09-11,IGOR DE ARAUJO SOUSA,16
+nct,ext_igso,2025-09-12,IGOR DE ARAUJO SOUSA,16
+nct,ext_igso,2025-09-13,IGOR DE ARAUJO SOUSA,4
+nct,ext_incardoz,2025-09-03,INGRID SIQUEIRA CARDOZO,18
+nct,ext_incardoz,2025-09-04,INGRID SIQUEIRA CARDOZO,21
+nct,ext_incardoz,2025-09-05,INGRID SIQUEIRA CARDOZO,17
+nct,ext_incardoz,2025-09-06,INGRID SIQUEIRA CARDOZO,8
+nct,ext_incardoz,2025-09-08,INGRID SIQUEIRA CARDOZO,61
+nct,ext_incardoz,2025-09-09,INGRID SIQUEIRA CARDOZO,12
+nct,ext_incardoz,2025-09-10,INGRID SIQUEIRA CARDOZO,16
+nct,ext_incardoz,2025-09-11,INGRID SIQUEIRA CARDOZO,17
+nct,ext_incardoz,2025-09-12,INGRID SIQUEIRA CARDOZO,15
+nct,ext_iosousa,2025-09-03,Ione Daina De Sousa,16
+nct,ext_iosousa,2025-09-04,Ione Daina De Sousa,3
+nct,ext_iosousa,2025-09-08,Ione Daina De Sousa,7
+nct,ext_iosousa,2025-09-10,Ione Daina De Sousa,2
+nct,ext_iosousa,2025-09-11,Ione Daina De Sousa,12
+nct,ext_iosousa,2025-09-12,Ione Daina De Sousa,16
+nct,ext_issanto,2025-09-03,ISABELA MENEZES DOS SANTOS,26
+nct,ext_issanto,2025-09-04,ISABELA MENEZES DOS SANTOS,35
+nct,ext_issanto,2025-09-05,ISABELA MENEZES DOS SANTOS,28
+nct,ext_issanto,2025-09-06,ISABELA MENEZES DOS SANTOS,21
+nct,ext_issanto,2025-09-08,ISABELA MENEZES DOS SANTOS,39
+nct,ext_issanto,2025-09-09,ISABELA MENEZES DOS SANTOS,32
+nct,ext_issanto,2025-09-10,ISABELA MENEZES DOS SANTOS,18
+nct,ext_issanto,2025-09-11,ISABELA MENEZES DOS SANTOS,15
+nct,ext_issanto,2025-09-12,ISABELA MENEZES DOS SANTOS,43
+nct,ext_issanto,2025-09-13,ISABELA MENEZES DOS SANTOS,12
+nct,ext_its,2025-09-03,Italo Rian Alves da Silva,18
+nct,ext_its,2025-09-04,Italo Rian Alves da Silva,24
+nct,ext_its,2025-09-05,Italo Rian Alves da Silva,14
+nct,ext_its,2025-09-06,Italo Rian Alves da Silva,40
+nct,ext_its,2025-09-08,Italo Rian Alves da Silva,20
+nct,ext_its,2025-09-09,Italo Rian Alves da Silva,16
+nct,ext_its,2025-09-11,Italo Rian Alves da Silva,22
+nct,ext_its,2025-09-12,Italo Rian Alves da Silva,16
+nct,ext_its,2025-09-13,Italo Rian Alves da Silva,8
+nct,ext_jeff,2025-09-03,Jefferson Rodrigues Fernandes,38
+nct,ext_jeff,2025-09-04,Jefferson Rodrigues Fernandes,68
+nct,ext_jeff,2025-09-05,Jefferson Rodrigues Fernandes,46
+nct,ext_jeff,2025-09-08,Jefferson Rodrigues Fernandes,41
+nct,ext_jeff,2025-09-09,Jefferson Rodrigues Fernandes,51
+nct,ext_jeff,2025-09-10,Jefferson Rodrigues Fernandes,94
+nct,ext_jeff,2025-09-11,Jefferson Rodrigues Fernandes,74
+nct,ext_jeff,2025-09-12,Jefferson Rodrigues Fernandes,39
+nct,ext_jhenifso,2025-09-03,JHENIFFER ALVES DE SOUSA,128
+nct,ext_jhenifso,2025-09-04,JHENIFFER ALVES DE SOUSA,72
+nct,ext_jhenifso,2025-09-05,JHENIFFER ALVES DE SOUSA,182
+nct,ext_jhenifso,2025-09-08,JHENIFFER ALVES DE SOUSA,30
+nct,ext_jhenifso,2025-09-09,JHENIFFER ALVES DE SOUSA,135
+nct,ext_jhenifso,2025-09-10,JHENIFFER ALVES DE SOUSA,131
+nct,ext_jhenifso,2025-09-11,JHENIFFER ALVES DE SOUSA,151
+nct,ext_jhenifso,2025-09-12,JHENIFFER ALVES DE SOUSA,141
+nct,ext_jhenifso,2025-09-13,JHENIFFER ALVES DE SOUSA,31
+nct,ext_jhonngom,2025-09-03,Jhonnys Junior Gomes De Sousa,75
+nct,ext_jhonngom,2025-09-04,Jhonnys Junior Gomes De Sousa,89
+nct,ext_jhonngom,2025-09-05,Jhonnys Junior Gomes De Sousa,103
+nct,ext_jhonngom,2025-09-08,Jhonnys Junior Gomes De Sousa,103
+nct,ext_jhonngom,2025-09-09,Jhonnys Junior Gomes De Sousa,86
+nct,ext_jhonngom,2025-09-10,Jhonnys Junior Gomes De Sousa,75
+nct,ext_jhonngom,2025-09-11,Jhonnys Junior Gomes De Sousa,51
+nct,ext_jhonngom,2025-09-12,Jhonnys Junior Gomes De Sousa,106
+nct,ext_joafe,2025-09-03,JOAO PAULO RODRIGUES FERNANDES,23
+nct,ext_joafe,2025-09-04,JOAO PAULO RODRIGUES FERNANDES,50
+nct,ext_joafe,2025-09-08,JOAO PAULO RODRIGUES FERNANDES,35
+nct,ext_joafe,2025-09-09,JOAO PAULO RODRIGUES FERNANDES,30
+nct,ext_joigoula,2025-09-03,JOICE COSTA GOULART,34
+nct,ext_joigoula,2025-09-04,JOICE COSTA GOULART,33
+nct,ext_joigoula,2025-09-05,JOICE COSTA GOULART,47
+nct,ext_joigoula,2025-09-06,JOICE COSTA GOULART,49
+nct,ext_joigoula,2025-09-08,JOICE COSTA GOULART,60
+nct,ext_joigoula,2025-09-09,JOICE COSTA GOULART,35
+nct,ext_joigoula,2025-09-10,JOICE COSTA GOULART,32
+nct,ext_joigoula,2025-09-12,JOICE COSTA GOULART,42
+nct,ext_joigoula,2025-09-13,JOICE COSTA GOULART,15
+nct,ext_josiaand,2025-09-03,Joseane de Andrade Rego,63
+nct,ext_josiaand,2025-09-04,Joseane de Andrade Rego,69
+nct,ext_josiaand,2025-09-05,Joseane de Andrade Rego,67
+nct,ext_josiaand,2025-09-06,Joseane de Andrade Rego,98
+nct,ext_josiaand,2025-09-08,Joseane de Andrade Rego,69
+nct,ext_josiaand,2025-09-09,Joseane de Andrade Rego,65
+nct,ext_josiaand,2025-09-10,Joseane de Andrade Rego,79
+nct,ext_josiaand,2025-09-11,Joseane de Andrade Rego,53
+nct,ext_josiaand,2025-09-12,Joseane de Andrade Rego,78
+nct,ext_josiaand,2025-09-13,Joseane de Andrade Rego,24
+nct,ext_julgraca,2025-09-03,Julia Oliveira da Graça,106
+nct,ext_julgraca,2025-09-04,Julia Oliveira da Graça,131
+nct,ext_julgraca,2025-09-05,Julia Oliveira da Graça,148
+nct,ext_julgraca,2025-09-06,Julia Oliveira da Graça,113
+nct,ext_julgraca,2025-09-08,Julia Oliveira da Graça,142
+nct,ext_julgraca,2025-09-09,Julia Oliveira da Graça,135
+nct,ext_julgraca,2025-09-10,Julia Oliveira da Graça,149
+nct,ext_julgraca,2025-09-11,Julia Oliveira da Graça,116
+nct,ext_julgraca,2025-09-12,Julia Oliveira da Graça,86
+nct,ext_julgraca,2025-09-13,Julia Oliveira da Graça,22
+nct,ext_juligoul,2025-09-04,JULIA COSTA GOULART ,3
+nct,ext_juligoul,2025-09-05,JULIA COSTA GOULART ,25
+nct,ext_juligoul,2025-09-06,JULIA COSTA GOULART ,10
+nct,ext_juligoul,2025-09-08,JULIA COSTA GOULART ,26
+nct,ext_juligoul,2025-09-09,JULIA COSTA GOULART ,81
+nct,ext_juligoul,2025-09-10,JULIA COSTA GOULART ,51
+nct,ext_jullyssa,2025-09-08,JHULLY RAMOS DOS SANTOS ,1
+nct,ext_karicsil,2025-09-04,Karoline Rodrigues da Silva,15
+nct,ext_kasmarqu,2025-09-03,Kassia Nathalia Marques De Matos,16
+nct,ext_kasmarqu,2025-09-04,Kassia Nathalia Marques De Matos,24
+nct,ext_kasmarqu,2025-09-08,Kassia Nathalia Marques De Matos,22
+nct,ext_kasmarqu,2025-09-09,Kassia Nathalia Marques De Matos,25
+nct,ext_kasmarqu,2025-09-10,Kassia Nathalia Marques De Matos,12
+nct,ext_kasmarqu,2025-09-11,Kassia Nathalia Marques De Matos,18
+nct,ext_kaymateu,2025-09-11,Kayro Mateus Mendes Ribeiro,4
+nct,ext_kevebarb,2025-09-11,KEVEN SAMUEL SOUSA BARBOSA ,1
+nct,ext_kevebarb,2025-09-12,KEVEN SAMUEL SOUSA BARBOSA ,2
+nct,ext_lauramac,2025-09-03,LAURA VICENTE MACIEL,34
+nct,ext_lauramac,2025-09-04,LAURA VICENTE MACIEL,13
+nct,ext_lauramac,2025-09-05,LAURA VICENTE MACIEL,16
+nct,ext_lauramac,2025-09-06,LAURA VICENTE MACIEL,5
+nct,ext_lauramac,2025-09-08,LAURA VICENTE MACIEL,17
+nct,ext_lauramac,2025-09-09,LAURA VICENTE MACIEL,19
+nct,ext_lauramac,2025-09-10,LAURA VICENTE MACIEL,3
+nct,ext_lauramac,2025-09-11,LAURA VICENTE MACIEL,5
+nct,ext_lauramac,2025-09-12,LAURA VICENTE MACIEL,15
+nct,ext_lauramac,2025-09-13,LAURA VICENTE MACIEL,1
+nct,ext_leroc,2025-09-03,LEONARDO DOS SANTOS ROCHA ,6
+nct,ext_leroc,2025-09-05,LEONARDO DOS SANTOS ROCHA ,15
+nct,ext_leroc,2025-09-08,LEONARDO DOS SANTOS ROCHA ,6
+nct,ext_leroc,2025-09-09,LEONARDO DOS SANTOS ROCHA ,24
+nct,ext_leroc,2025-09-10,LEONARDO DOS SANTOS ROCHA ,1
+nct,ext_leroc,2025-09-11,LEONARDO DOS SANTOS ROCHA ,8
+nct,ext_leroc,2025-09-12,LEONARDO DOS SANTOS ROCHA ,13
+nct,ext_letico,2025-09-03,Leticia Mirella Carvalho De Oliveira,52
+nct,ext_letico,2025-09-04,Leticia Mirella Carvalho De Oliveira,36
+nct,ext_letico,2025-09-05,Leticia Mirella Carvalho De Oliveira,47
+nct,ext_letico,2025-09-06,Leticia Mirella Carvalho De Oliveira,30
+nct,ext_letico,2025-09-08,Leticia Mirella Carvalho De Oliveira,36
+nct,ext_letico,2025-09-09,Leticia Mirella Carvalho De Oliveira,59
+nct,ext_letico,2025-09-10,Leticia Mirella Carvalho De Oliveira,50
+nct,ext_letico,2025-09-11,Leticia Mirella Carvalho De Oliveira,32
+nct,ext_letico,2025-09-12,Leticia Mirella Carvalho De Oliveira,107
+nct,ext_letico,2025-09-13,Leticia Mirella Carvalho De Oliveira,6
+nct,ext_lilaisa,2025-09-03,LAISA VIANA LIMA ,29
+nct,ext_lilaisa,2025-09-04,LAISA VIANA LIMA ,48
+nct,ext_lilaisa,2025-09-05,LAISA VIANA LIMA ,35
+nct,ext_lilaisa,2025-09-06,LAISA VIANA LIMA ,15
+nct,ext_lilaisa,2025-09-08,LAISA VIANA LIMA ,26
+nct,ext_lilaisa,2025-09-09,LAISA VIANA LIMA ,22
+nct,ext_lilaisa,2025-09-11,LAISA VIANA LIMA ,18
+nct,ext_lilaisa,2025-09-12,LAISA VIANA LIMA ,54
+nct,ext_lilaisa,2025-09-13,LAISA VIANA LIMA ,12
+nct,ext_lofreire,2025-09-04,Lorenne Araujo Freire ,15
+nct,ext_lofreire,2025-09-05,Lorenne Araujo Freire ,36
+nct,ext_lofreire,2025-09-06,Lorenne Araujo Freire ,5
+nct,ext_lofreire,2025-09-08,Lorenne Araujo Freire ,2
+nct,ext_lofreire,2025-09-09,Lorenne Araujo Freire ,2
+nct,ext_lofreire,2025-09-10,Lorenne Araujo Freire ,15
+nct,ext_lofreire,2025-09-11,Lorenne Araujo Freire ,4
+nct,ext_lofreire,2025-09-12,Lorenne Araujo Freire ,4
+nct,ext_lucmat,2025-09-03,Lucas Oliveira Matos,4
+nct,ext_lucmat,2025-09-04,Lucas Oliveira Matos,3
+nct,ext_lucmat,2025-09-05,Lucas Oliveira Matos,1
+nct,ext_lucmat,2025-09-09,Lucas Oliveira Matos,2
+nct,ext_lucmat,2025-09-10,Lucas Oliveira Matos,1
+nct,ext_lucmor,2025-09-03,Lucas Pires Moreira,1
+nct,ext_lucmor,2025-09-04,Lucas Pires Moreira,3
+nct,ext_lucmor,2025-09-05,Lucas Pires Moreira,5
+nct,ext_lucmor,2025-09-08,Lucas Pires Moreira,6
+nct,ext_lucmor,2025-09-09,Lucas Pires Moreira,3
+nct,ext_lucmor,2025-09-10,Lucas Pires Moreira,3
+nct,ext_lucmor,2025-09-11,Lucas Pires Moreira,2
+nct,ext_lucmor,2025-09-12,Lucas Pires Moreira,2
+nct,ext_luin,2025-09-12,Luiz Gustavo Nascimento,1
+nct,ext_luizn,2025-09-03,Luiz Eduardo de Souza Nascimento,8
+nct,ext_luizn,2025-09-04,Luiz Eduardo de Souza Nascimento,36
+nct,ext_luizn,2025-09-05,Luiz Eduardo de Souza Nascimento,11
+nct,ext_luizn,2025-09-06,Luiz Eduardo de Souza Nascimento,11
+nct,ext_luizn,2025-09-08,Luiz Eduardo de Souza Nascimento,19
+nct,ext_luizn,2025-09-09,Luiz Eduardo de Souza Nascimento,13
+nct,ext_luizn,2025-09-10,Luiz Eduardo de Souza Nascimento,2
+nct,ext_luizn,2025-09-11,Luiz Eduardo de Souza Nascimento,6
+nct,ext_luizn,2025-09-12,Luiz Eduardo de Souza Nascimento,13
+nct,ext_machavei,2025-09-03,MANUELLE LUIZA GOVEIA CHAVEIRO ,13
+nct,ext_machavei,2025-09-04,MANUELLE LUIZA GOVEIA CHAVEIRO ,17
+nct,ext_machavei,2025-09-08,MANUELLE LUIZA GOVEIA CHAVEIRO ,15
+nct,ext_machavei,2025-09-09,MANUELLE LUIZA GOVEIA CHAVEIRO ,35
+nct,ext_mapi,2025-09-09,Maria Clara Da Silva Pinheiro,1
+nct,ext_mapi,2025-09-10,Maria Clara Da Silva Pinheiro,1
+nct,ext_maranna,2025-09-03,Anna Carolina Dantas Martins,48
+nct,ext_maranna,2025-09-04,Anna Carolina Dantas Martins,48
+nct,ext_maranna,2025-09-05,Anna Carolina Dantas Martins,59
+nct,ext_maranna,2025-09-06,Anna Carolina Dantas Martins,55
+nct,ext_maranna,2025-09-08,Anna Carolina Dantas Martins,60
+nct,ext_maranna,2025-09-09,Anna Carolina Dantas Martins,73
+nct,ext_maranna,2025-09-10,Anna Carolina Dantas Martins,94
+nct,ext_maranna,2025-09-11,Anna Carolina Dantas Martins,80
+nct,ext_maranna,2025-09-12,Anna Carolina Dantas Martins,89
+nct,ext_marcuama,2025-09-03,MARCUS HYAN DE JESUS AMADO,23
+nct,ext_marcuama,2025-09-04,MARCUS HYAN DE JESUS AMADO,102
+nct,ext_marcuama,2025-09-05,MARCUS HYAN DE JESUS AMADO,96
+nct,ext_marcuama,2025-09-08,MARCUS HYAN DE JESUS AMADO,34
+nct,ext_marcuama,2025-09-09,MARCUS HYAN DE JESUS AMADO,36
+nct,ext_marcuama,2025-09-10,MARCUS HYAN DE JESUS AMADO,28
+nct,ext_marcuama,2025-09-11,MARCUS HYAN DE JESUS AMADO,44
+nct,ext_marcuama,2025-09-12,MARCUS HYAN DE JESUS AMADO,31
+nct,ext_marcuama,2025-09-13,MARCUS HYAN DE JESUS AMADO,5
+nct,ext_mardeus,2025-09-03,MARIA RITA MEDEIROS DE DEUS ,21
+nct,ext_mardeus,2025-09-04,MARIA RITA MEDEIROS DE DEUS ,15
+nct,ext_mardeus,2025-09-05,MARIA RITA MEDEIROS DE DEUS ,7
+nct,ext_mardeus,2025-09-06,MARIA RITA MEDEIROS DE DEUS ,8
+nct,ext_mardeus,2025-09-08,MARIA RITA MEDEIROS DE DEUS ,2
+nct,ext_mardeus,2025-09-11,MARIA RITA MEDEIROS DE DEUS ,10
+nct,ext_mardeus,2025-09-12,MARIA RITA MEDEIROS DE DEUS ,1
+nct,ext_mardeus,2025-09-13,MARIA RITA MEDEIROS DE DEUS ,1
+nct,ext_marienro,2025-09-13,Mariene Vitoria Rodrigues Do O,1
+nct,ext_marifr,2025-09-03,MARIA EDUARDA DOS SANTOS FREITAS ,32
+nct,ext_marifr,2025-09-04,MARIA EDUARDA DOS SANTOS FREITAS ,53
+nct,ext_marifr,2025-09-05,MARIA EDUARDA DOS SANTOS FREITAS ,66
+nct,ext_marifr,2025-09-06,MARIA EDUARDA DOS SANTOS FREITAS ,73
+nct,ext_marifr,2025-09-08,MARIA EDUARDA DOS SANTOS FREITAS ,64
+nct,ext_marifr,2025-09-09,MARIA EDUARDA DOS SANTOS FREITAS ,44
+nct,ext_marifr,2025-09-10,MARIA EDUARDA DOS SANTOS FREITAS ,48
+nct,ext_marifr,2025-09-11,MARIA EDUARDA DOS SANTOS FREITAS ,42
+nct,ext_marifr,2025-09-12,MARIA EDUARDA DOS SANTOS FREITAS ,87
+nct,ext_marifr,2025-09-13,MARIA EDUARDA DOS SANTOS FREITAS ,15
+nct,ext_marisnaa,2025-09-03,MARIA ISABELA PEREIRA SANTANA,26
+nct,ext_marisnaa,2025-09-04,MARIA ISABELA PEREIRA SANTANA,24
+nct,ext_marisnaa,2025-09-05,MARIA ISABELA PEREIRA SANTANA,25
+nct,ext_marisnaa,2025-09-08,MARIA ISABELA PEREIRA SANTANA,32
+nct,ext_marisnaa,2025-09-09,MARIA ISABELA PEREIRA SANTANA,34
+nct,ext_marisnaa,2025-09-10,MARIA ISABELA PEREIRA SANTANA,25
+nct,ext_marisnaa,2025-09-11,MARIA ISABELA PEREIRA SANTANA,15
+nct,ext_marisnaa,2025-09-12,MARIA ISABELA PEREIRA SANTANA,26
+nct,ext_mattimot,2025-09-03,Matheus Henrique Souza Timoteo,1
+nct,ext_mattimot,2025-09-04,Matheus Henrique Souza Timoteo,2
+nct,ext_mattimot,2025-09-05,Matheus Henrique Souza Timoteo,2
+nct,ext_mattimot,2025-09-08,Matheus Henrique Souza Timoteo,8
+nct,ext_mattimot,2025-09-09,Matheus Henrique Souza Timoteo,3
+nct,ext_mattimot,2025-09-10,Matheus Henrique Souza Timoteo,1
+nct,ext_mattimot,2025-09-11,Matheus Henrique Souza Timoteo,3
+nct,ext_mattimot,2025-09-12,Matheus Henrique Souza Timoteo,2
+nct,ext_maylrodr,2025-09-03,MAYLA SILVA RODRIGUES ,8
+nct,ext_maylrodr,2025-09-04,MAYLA SILVA RODRIGUES ,5
+nct,ext_maylrodr,2025-09-05,MAYLA SILVA RODRIGUES ,6
+nct,ext_maylrodr,2025-09-09,MAYLA SILVA RODRIGUES ,23
+nct,ext_maylrodr,2025-09-10,MAYLA SILVA RODRIGUES ,5
+nct,ext_melqalve,2025-09-04,Melquiana Alves De Deus Lisboa,13
+nct,ext_melqalve,2025-09-05,Melquiana Alves De Deus Lisboa,18
+nct,ext_melqalve,2025-09-10,Melquiana Alves De Deus Lisboa,25
+nct,ext_melqalve,2025-09-11,Melquiana Alves De Deus Lisboa,28
+nct,ext_melqalve,2025-09-12,Melquiana Alves De Deus Lisboa,25
+nct,ext_melqalve,2025-09-13,Melquiana Alves De Deus Lisboa,4
+nct,ext_miguearc,2025-09-03,Miguel Arcanjo Pereira Da Silva,6
+nct,ext_miguearc,2025-09-04,Miguel Arcanjo Pereira Da Silva,13
+nct,ext_miguearc,2025-09-05,Miguel Arcanjo Pereira Da Silva,9
+nct,ext_miguearc,2025-09-08,Miguel Arcanjo Pereira Da Silva,6
+nct,ext_miguearc,2025-09-09,Miguel Arcanjo Pereira Da Silva,4
+nct,ext_miguearc,2025-09-10,Miguel Arcanjo Pereira Da Silva,2
+nct,ext_miguearc,2025-09-11,Miguel Arcanjo Pereira Da Silva,3
+nct,ext_miguearc,2025-09-12,Miguel Arcanjo Pereira Da Silva,6
+nct,ext_moa,2025-09-03,ANA JULIA OLIVEIRA DE MORAIS ,2
+nct,ext_moa,2025-09-05,ANA JULIA OLIVEIRA DE MORAIS ,1
+nct,ext_mroso,2025-09-11,MARCO ANTONIO GOMES DE SOUZA,1
+nct,ext_mroso,2025-09-12,MARCO ANTONIO GOMES DE SOUZA,3
+nct,ext_mycbezer,2025-09-03,Myckaelly Eduarda Da Silva Bezerra,26
+nct,ext_mycbezer,2025-09-04,Myckaelly Eduarda Da Silva Bezerra,32
+nct,ext_mycbezer,2025-09-05,Myckaelly Eduarda Da Silva Bezerra,47
+nct,ext_mycbezer,2025-09-08,Myckaelly Eduarda Da Silva Bezerra,76
+nct,ext_mycbezer,2025-09-09,Myckaelly Eduarda Da Silva Bezerra,41
+nct,ext_mycbezer,2025-09-10,Myckaelly Eduarda Da Silva Bezerra,67
+nct,ext_mycbezer,2025-09-11,Myckaelly Eduarda Da Silva Bezerra,39
+nct,ext_mycbezer,2025-09-12,Myckaelly Eduarda Da Silva Bezerra,63
+nct,ext_naslaura,2025-09-03,Laura Nicole Ferreira Do Nascimento,18
+nct,ext_naslaura,2025-09-04,Laura Nicole Ferreira Do Nascimento,24
+nct,ext_naslaura,2025-09-05,Laura Nicole Ferreira Do Nascimento,24
+nct,ext_naslaura,2025-09-08,Laura Nicole Ferreira Do Nascimento,21
+nct,ext_naslaura,2025-09-09,Laura Nicole Ferreira Do Nascimento,9
+nct,ext_naslaura,2025-09-10,Laura Nicole Ferreira Do Nascimento,14
+nct,ext_naslaura,2025-09-11,Laura Nicole Ferreira Do Nascimento,6
+nct,ext_naslaura,2025-09-12,Laura Nicole Ferreira Do Nascimento,21
+nct,ext_nathanim,2025-09-03,Nathaniel Mendes De Moraes ,4
+nct,ext_nathanim,2025-09-04,Nathaniel Mendes De Moraes ,2
+nct,ext_nathanim,2025-09-05,Nathaniel Mendes De Moraes ,5
+nct,ext_nawribei,2025-09-03,Nawhan da Silva Ribeiro,20
+nct,ext_nawribei,2025-09-04,Nawhan da Silva Ribeiro,57
+nct,ext_nawribei,2025-09-05,Nawhan da Silva Ribeiro,29
+nct,ext_nevitor,2025-09-03,Vitor Gabriel Batista Neves,2
+nct,ext_nevitor,2025-09-04,Vitor Gabriel Batista Neves,4
+nct,ext_nevitor,2025-09-05,Vitor Gabriel Batista Neves,10
+nct,ext_nevitor,2025-09-08,Vitor Gabriel Batista Neves,6
+nct,ext_nevitor,2025-09-09,Vitor Gabriel Batista Neves,4
+nct,ext_nevitor,2025-09-10,Vitor Gabriel Batista Neves,4
+nct,ext_nevitor,2025-09-11,Vitor Gabriel Batista Neves,2
+nct,ext_nevitor,2025-09-12,Vitor Gabriel Batista Neves,3
+nct,ext_nimeira,2025-09-03,NICKOLAS MENDES MEIRA,1
+nct,ext_nimeira,2025-09-04,NICKOLAS MENDES MEIRA,1
+nct,ext_nimeira,2025-09-05,NICKOLAS MENDES MEIRA,1
+nct,ext_nubiansi,2025-09-03,NUBIANE PEREIRA DA SILVA,31
+nct,ext_nubiansi,2025-09-04,NUBIANE PEREIRA DA SILVA,54
+nct,ext_nubiansi,2025-09-05,NUBIANE PEREIRA DA SILVA,32
+nct,ext_nubiansi,2025-09-06,NUBIANE PEREIRA DA SILVA,48
+nct,ext_nubiansi,2025-09-08,NUBIANE PEREIRA DA SILVA,24
+nct,ext_nubiansi,2025-09-09,NUBIANE PEREIRA DA SILVA,18
+nct,ext_nubiansi,2025-09-10,NUBIANE PEREIRA DA SILVA,29
+nct,ext_nubiansi,2025-09-11,NUBIANE PEREIRA DA SILVA,11
+nct,ext_nubiansi,2025-09-12,NUBIANE PEREIRA DA SILVA,5
+nct,ext_oliveray,2025-09-03,RAYSSA FALCAO DE MACEDO ,32
+nct,ext_oliveray,2025-09-04,RAYSSA FALCAO DE MACEDO ,24
+nct,ext_oliveray,2025-09-05,RAYSSA FALCAO DE MACEDO ,11
+nct,ext_oliveray,2025-09-06,RAYSSA FALCAO DE MACEDO ,5
+nct,ext_oliveray,2025-09-08,RAYSSA FALCAO DE MACEDO ,28
+nct,ext_oliveray,2025-09-09,RAYSSA FALCAO DE MACEDO ,1
+nct,ext_oliveray,2025-09-10,RAYSSA FALCAO DE MACEDO ,25
+nct,ext_oliveray,2025-09-11,RAYSSA FALCAO DE MACEDO ,13
+nct,ext_oliveray,2025-09-12,RAYSSA FALCAO DE MACEDO ,10
+nct,ext_pabgama,2025-09-03,Pablo Henrique Torres Gama,9
+nct,ext_pabgama,2025-09-04,Pablo Henrique Torres Gama,8
+nct,ext_pabgama,2025-09-05,Pablo Henrique Torres Gama,15
+nct,ext_pabgama,2025-09-06,Pablo Henrique Torres Gama,13
+nct,ext_pabgama,2025-09-08,Pablo Henrique Torres Gama,6
+nct,ext_pabgama,2025-09-09,Pablo Henrique Torres Gama,12
+nct,ext_pabgama,2025-09-10,Pablo Henrique Torres Gama,19
+nct,ext_pabgama,2025-09-11,Pablo Henrique Torres Gama,7
+nct,ext_pabgama,2025-09-12,Pablo Henrique Torres Gama,44
+nct,ext_pabgama,2025-09-13,Pablo Henrique Torres Gama,5
+nct,ext_paulassu,2025-09-03,Paulo Ricardo Pereira De Asuncao Grangeiro,57
+nct,ext_paulassu,2025-09-04,Paulo Ricardo Pereira De Asuncao Grangeiro,62
+nct,ext_paulassu,2025-09-05,Paulo Ricardo Pereira De Asuncao Grangeiro,70
+nct,ext_paulassu,2025-09-06,Paulo Ricardo Pereira De Asuncao Grangeiro,34
+nct,ext_paulassu,2025-09-08,Paulo Ricardo Pereira De Asuncao Grangeiro,84
+nct,ext_paulassu,2025-09-09,Paulo Ricardo Pereira De Asuncao Grangeiro,82
+nct,ext_paulassu,2025-09-10,Paulo Ricardo Pereira De Asuncao Grangeiro,69
+nct,ext_paulassu,2025-09-11,Paulo Ricardo Pereira De Asuncao Grangeiro,90
+nct,ext_paulassu,2025-09-12,Paulo Ricardo Pereira De Asuncao Grangeiro,49
+nct,ext_paulassu,2025-09-13,Paulo Ricardo Pereira De Asuncao Grangeiro,9
+nct,ext_peemeric,2025-09-04,Pedro Augusto Costa Emerick,3
+nct,ext_peresuel,2025-09-03,SUELEN POLLIANA SANTOS PEREIRA ,1
+nct,ext_peresuel,2025-09-04,SUELEN POLLIANA SANTOS PEREIRA ,3
+nct,ext_peresuel,2025-09-05,SUELEN POLLIANA SANTOS PEREIRA ,3
+nct,ext_peresuel,2025-09-08,SUELEN POLLIANA SANTOS PEREIRA ,2
+nct,ext_peresuel,2025-09-09,SUELEN POLLIANA SANTOS PEREIRA ,1
+nct,ext_peresuel,2025-09-10,SUELEN POLLIANA SANTOS PEREIRA ,3
+nct,ext_peresuel,2025-09-11,SUELEN POLLIANA SANTOS PEREIRA ,4
+nct,ext_peresuel,2025-09-12,SUELEN POLLIANA SANTOS PEREIRA ,8
+nct,ext_peresuel,2025-09-13,SUELEN POLLIANA SANTOS PEREIRA ,6
+nct,ext_quelmart,2025-09-03,Quele Alves Martins,2
+nct,ext_quelmart,2025-09-04,Quele Alves Martins,11
+nct,ext_quelmart,2025-09-06,Quele Alves Martins,2
+nct,ext_quelmart,2025-09-08,Quele Alves Martins,24
+nct,ext_quelmart,2025-09-09,Quele Alves Martins,14
+nct,ext_quelmart,2025-09-10,Quele Alves Martins,9
+nct,ext_quelmart,2025-09-11,Quele Alves Martins,17
+nct,ext_quelmart,2025-09-12,Quele Alves Martins,23
+nct,ext_quelmart,2025-09-13,Quele Alves Martins,14
+nct,ext_quereis,2025-09-08,QUEZIA EMANUELA SILVA REIS ,2
+nct,ext_raitavar,2025-09-03,Raissa Regina Da Silva Tavares,5
+nct,ext_raitavar,2025-09-04,Raissa Regina Da Silva Tavares,8
+nct,ext_raitavar,2025-09-08,Raissa Regina Da Silva Tavares,8
+nct,ext_raitavar,2025-09-09,Raissa Regina Da Silva Tavares,5
+nct,ext_raitavar,2025-09-10,Raissa Regina Da Silva Tavares,5
+nct,ext_raitavar,2025-09-12,Raissa Regina Da Silva Tavares,11
+nct,ext_raitavar,2025-09-13,Raissa Regina Da Silva Tavares,2
+nct,ext_raqusil,2025-09-03,Raquel Meneses Fernandes da Silva,34
+nct,ext_raqusil,2025-09-04,Raquel Meneses Fernandes da Silva,69
+nct,ext_raqusil,2025-09-05,Raquel Meneses Fernandes da Silva,64
+nct,ext_raqusil,2025-09-06,Raquel Meneses Fernandes da Silva,56
+nct,ext_raqusil,2025-09-08,Raquel Meneses Fernandes da Silva,55
+nct,ext_raqusil,2025-09-09,Raquel Meneses Fernandes da Silva,75
+nct,ext_raqusil,2025-09-10,Raquel Meneses Fernandes da Silva,57
+nct,ext_raqusil,2025-09-11,Raquel Meneses Fernandes da Silva,30
+nct,ext_raqusil,2025-09-12,Raquel Meneses Fernandes da Silva,33
+nct,ext_raqusil,2025-09-13,Raquel Meneses Fernandes da Silva,13
+nct,ext_riasilv,2025-09-03,MARIA CLARA PEREIRA DA SILVA ,15
+nct,ext_riasilv,2025-09-04,MARIA CLARA PEREIRA DA SILVA ,18
+nct,ext_riasilv,2025-09-05,MARIA CLARA PEREIRA DA SILVA ,19
+nct,ext_riasilv,2025-09-06,MARIA CLARA PEREIRA DA SILVA ,24
+nct,ext_riasilv,2025-09-08,MARIA CLARA PEREIRA DA SILVA ,15
+nct,ext_riasilv,2025-09-09,MARIA CLARA PEREIRA DA SILVA ,25
+nct,ext_riasilv,2025-09-10,MARIA CLARA PEREIRA DA SILVA ,20
+nct,ext_riasilv,2025-09-11,MARIA CLARA PEREIRA DA SILVA ,24
+nct,ext_riasilv,2025-09-12,MARIA CLARA PEREIRA DA SILVA ,72
+nct,ext_riasilv,2025-09-13,MARIA CLARA PEREIRA DA SILVA ,25
+nct,ext_rosoluan,2025-09-03,Luan Rodrigues De Sousa,48
+nct,ext_rosoluan,2025-09-04,Luan Rodrigues De Sousa,143
+nct,ext_rosoluan,2025-09-05,Luan Rodrigues De Sousa,125
+nct,ext_rosoluan,2025-09-06,Luan Rodrigues De Sousa,112
+nct,ext_rosoluan,2025-09-08,Luan Rodrigues De Sousa,96
+nct,ext_rosoluan,2025-09-10,Luan Rodrigues De Sousa,107
+nct,ext_rosoluan,2025-09-11,Luan Rodrigues De Sousa,119
+nct,ext_rosoluan,2025-09-12,Luan Rodrigues De Sousa,138
+nct,ext_rosoluan,2025-09-13,Luan Rodrigues De Sousa,22
+nct,ext_sanrubia,2025-09-08,Rubia Andreia Dos Santos,1
+nct,ext_santdi,2025-09-04,DIEGO VICTOR CARNEIRO DE SANTANA,6
+nct,ext_santdi,2025-09-05,DIEGO VICTOR CARNEIRO DE SANTANA,3
+nct,ext_santdi,2025-09-08,DIEGO VICTOR CARNEIRO DE SANTANA,2
+nct,ext_santdi,2025-09-10,DIEGO VICTOR CARNEIRO DE SANTANA,1
+nct,ext_santdi,2025-09-13,DIEGO VICTOR CARNEIRO DE SANTANA,2
+nct,ext_santle,2025-09-03,LEANDRO BRITO PEREIRA DOS SANTOS,7
+nct,ext_santle,2025-09-04,LEANDRO BRITO PEREIRA DOS SANTOS,10
+nct,ext_santle,2025-09-05,LEANDRO BRITO PEREIRA DOS SANTOS,5
+nct,ext_santle,2025-09-06,LEANDRO BRITO PEREIRA DOS SANTOS,2
+nct,ext_santle,2025-09-08,LEANDRO BRITO PEREIRA DOS SANTOS,7
+nct,ext_santle,2025-09-09,LEANDRO BRITO PEREIRA DOS SANTOS,1
+nct,ext_santle,2025-09-10,LEANDRO BRITO PEREIRA DOS SANTOS,2
+nct,ext_santle,2025-09-11,LEANDRO BRITO PEREIRA DOS SANTOS,4
+nct,ext_santle,2025-09-12,LEANDRO BRITO PEREIRA DOS SANTOS,32
+nct,ext_sarao,2025-09-04,Sarah Cristina Costa de Oliveira,1
+nct,ext_sarao,2025-09-08,Sarah Cristina Costa de Oliveira,1
+nct,ext_sarao,2025-09-09,Sarah Cristina Costa de Oliveira,2
+nct,ext_sarao,2025-09-10,Sarah Cristina Costa de Oliveira,2
+nct,ext_sarao,2025-09-11,Sarah Cristina Costa de Oliveira,2
+nct,ext_sathi,2025-09-03,Thiago Oliveira Santos,7
+nct,ext_sathi,2025-09-04,Thiago Oliveira Santos,5
+nct,ext_sathi,2025-09-05,Thiago Oliveira Santos,3
+nct,ext_sathi,2025-09-08,Thiago Oliveira Santos,6
+nct,ext_sathi,2025-09-09,Thiago Oliveira Santos,28
+nct,ext_sathi,2025-09-10,Thiago Oliveira Santos,8
+nct,ext_sathi,2025-09-11,Thiago Oliveira Santos,9
+nct,ext_sathi,2025-09-12,Thiago Oliveira Santos,26
+nct,ext_sidavyd,2025-09-03,DAVYD LUKAS DA CONCEIÇÃO SILVA,21
+nct,ext_sidavyd,2025-09-04,DAVYD LUKAS DA CONCEIÇÃO SILVA,25
+nct,ext_sidavyd,2025-09-05,DAVYD LUKAS DA CONCEIÇÃO SILVA,17
+nct,ext_sidavyd,2025-09-08,DAVYD LUKAS DA CONCEIÇÃO SILVA,31
+nct,ext_sidavyd,2025-09-09,DAVYD LUKAS DA CONCEIÇÃO SILVA,14
+nct,ext_sidavyd,2025-09-10,DAVYD LUKAS DA CONCEIÇÃO SILVA,2
+nct,ext_sidavyd,2025-09-12,DAVYD LUKAS DA CONCEIÇÃO SILVA,8
+nct,ext_silelien,2025-09-03,Eliene Souza Da Silva,1
+nct,ext_silelien,2025-09-04,Eliene Souza Da Silva,2
+nct,ext_silelien,2025-09-05,Eliene Souza Da Silva,2
+nct,ext_silelien,2025-09-08,Eliene Souza Da Silva,2
+nct,ext_silelien,2025-09-09,Eliene Souza Da Silva,6
+nct,ext_silelien,2025-09-10,Eliene Souza Da Silva,2
+nct,ext_silelien,2025-09-11,Eliene Souza Da Silva,4
+nct,ext_silelien,2025-09-12,Eliene Souza Da Silva,1
+nct,ext_silelien,2025-09-13,Eliene Souza Da Silva,1
+nct,ext_silet,2025-09-03,LETICIA SANTANA DA SILVA ,92
+nct,ext_silet,2025-09-04,LETICIA SANTANA DA SILVA ,88
+nct,ext_silet,2025-09-08,LETICIA SANTANA DA SILVA ,115
+nct,ext_silet,2025-09-09,LETICIA SANTANA DA SILVA ,116
+nct,ext_silsilv,2025-09-03,Maria Eduarda Campos da Silva,60
+nct,ext_silsilv,2025-09-04,Maria Eduarda Campos da Silva,43
+nct,ext_silsilv,2025-09-05,Maria Eduarda Campos da Silva,39
+nct,ext_silsilv,2025-09-06,Maria Eduarda Campos da Silva,12
+nct,ext_silsilv,2025-09-08,Maria Eduarda Campos da Silva,51
+nct,ext_silsilv,2025-09-09,Maria Eduarda Campos da Silva,27
+nct,ext_silsilv,2025-09-10,Maria Eduarda Campos da Silva,77
+nct,ext_silsilv,2025-09-11,Maria Eduarda Campos da Silva,64
+nct,ext_silsilv,2025-09-12,Maria Eduarda Campos da Silva,65
+nct,ext_silsilv,2025-09-13,Maria Eduarda Campos da Silva,12
+nct,ext_silvizab,2025-09-03,Izabella Pereira Da Silva,3
+nct,ext_silvizab,2025-09-04,Izabella Pereira Da Silva,10
+nct,ext_silvizab,2025-09-09,Izabella Pereira Da Silva,2
+nct,ext_silvizab,2025-09-10,Izabella Pereira Da Silva,5
+nct,ext_soaguiar,2025-09-03,LUCAS SOUSA AGUIAR ,126
+nct,ext_soaguiar,2025-09-04,LUCAS SOUSA AGUIAR ,76
+nct,ext_soaguiar,2025-09-05,LUCAS SOUSA AGUIAR ,98
+nct,ext_soaguiar,2025-09-08,LUCAS SOUSA AGUIAR ,101
+nct,ext_soaguiar,2025-09-10,LUCAS SOUSA AGUIAR ,78
+nct,ext_soaraiss,2025-09-04,Raissa Vitoria Rodrigues Feitosa,38
+nct,ext_soaraiss,2025-09-06,Raissa Vitoria Rodrigues Feitosa,42
+nct,ext_soaraiss,2025-09-08,Raissa Vitoria Rodrigues Feitosa,64
+nct,ext_soaraiss,2025-09-10,Raissa Vitoria Rodrigues Feitosa,52
+nct,ext_soaraiss,2025-09-12,Raissa Vitoria Rodrigues Feitosa,52
+nct,ext_sothalyt,2025-09-04,THALYTA GABRIELA FERNANDES DE SOUZA ,3
+nct,ext_sothalyt,2025-09-09,THALYTA GABRIELA FERNANDES DE SOUZA ,1
+nct,ext_stelasou,2025-09-03,Stela Bezerra De Souza,7
+nct,ext_stelasou,2025-09-04,Stela Bezerra De Souza,4
+nct,ext_stelasou,2025-09-05,Stela Bezerra De Souza,8
+nct,ext_stelasou,2025-09-08,Stela Bezerra De Souza,17
+nct,ext_stelasou,2025-09-09,Stela Bezerra De Souza,5
+nct,ext_stelasou,2025-09-10,Stela Bezerra De Souza,3
+nct,ext_stelasou,2025-09-11,Stela Bezerra De Souza,2
+nct,ext_stephas,2025-09-03,STEPHANE SOPHIA GONZAGA DA SILVA,26
+nct,ext_stephas,2025-09-04,STEPHANE SOPHIA GONZAGA DA SILVA,16
+nct,ext_stephas,2025-09-05,STEPHANE SOPHIA GONZAGA DA SILVA,23
+nct,ext_stephas,2025-09-08,STEPHANE SOPHIA GONZAGA DA SILVA,24
+nct,ext_stephas,2025-09-09,STEPHANE SOPHIA GONZAGA DA SILVA,6
+nct,ext_stephas,2025-09-10,STEPHANE SOPHIA GONZAGA DA SILVA,17
+nct,ext_stephas,2025-09-11,STEPHANE SOPHIA GONZAGA DA SILVA,13
+nct,ext_stephas,2025-09-12,STEPHANE SOPHIA GONZAGA DA SILVA,10
+nct,ext_talits,2025-09-03,TALITA GABRIELA CORDEIRO SANTANA,1
+nct,ext_talits,2025-09-04,TALITA GABRIELA CORDEIRO SANTANA,2
+nct,ext_theferre,2025-09-03,Therlys Alencar Ferreira,8
+nct,ext_theferre,2025-09-04,Therlys Alencar Ferreira,5
+nct,ext_theferre,2025-09-05,Therlys Alencar Ferreira,9
+nct,ext_theferre,2025-09-06,Therlys Alencar Ferreira,21
+nct,ext_theferre,2025-09-08,Therlys Alencar Ferreira,2
+nct,ext_theferre,2025-09-09,Therlys Alencar Ferreira,10
+nct,ext_theferre,2025-09-11,Therlys Alencar Ferreira,2
+nct,ext_theferre,2025-09-12,Therlys Alencar Ferreira,2
+nct,ext_theferre,2025-09-13,Therlys Alencar Ferreira,1
+nct,ext_valqucar,2025-09-03,Valquiria Alves Ferreira de Carvalho,31
+nct,ext_valqucar,2025-09-04,Valquiria Alves Ferreira de Carvalho,31
+nct,ext_valqucar,2025-09-05,Valquiria Alves Ferreira de Carvalho,43
+nct,ext_valqucar,2025-09-06,Valquiria Alves Ferreira de Carvalho,34
+nct,ext_valqucar,2025-09-09,Valquiria Alves Ferreira de Carvalho,45
+nct,ext_valqucar,2025-09-10,Valquiria Alves Ferreira de Carvalho,28
+nct,ext_valqucar,2025-09-11,Valquiria Alves Ferreira de Carvalho,34
+nct,ext_valqucar,2025-09-12,Valquiria Alves Ferreira de Carvalho,73
+nct,ext_valqucar,2025-09-13,Valquiria Alves Ferreira de Carvalho,11
+nct,ext_vanec,2025-09-03,Vanessa da Silva Costa,59
+nct,ext_vanec,2025-09-04,Vanessa da Silva Costa,101
+nct,ext_vanec,2025-09-05,Vanessa da Silva Costa,89
+nct,ext_vanec,2025-09-06,Vanessa da Silva Costa,59
+nct,ext_vanec,2025-09-08,Vanessa da Silva Costa,63
+nct,ext_vanec,2025-09-10,Vanessa da Silva Costa,122
+nct,ext_vanec,2025-09-11,Vanessa da Silva Costa,97
+nct,ext_vanec,2025-09-12,Vanessa da Silva Costa,102
+nct,ext_vanec,2025-09-13,Vanessa da Silva Costa,12
+nct,ext_vitomati,2025-09-03,VITOR MORAES MATIAS ,18
+nct,ext_vitomati,2025-09-04,VITOR MORAES MATIAS ,33
+nct,ext_vitomati,2025-09-05,VITOR MORAES MATIAS ,63
+nct,ext_vitomati,2025-09-06,VITOR MORAES MATIAS ,51
+nct,ext_vitomati,2025-09-08,VITOR MORAES MATIAS ,82
+nct,ext_vitomati,2025-09-09,VITOR MORAES MATIAS ,49
+nct,ext_vitomati,2025-09-10,VITOR MORAES MATIAS ,37
+nct,ext_vitomati,2025-09-11,VITOR MORAES MATIAS ,5
+nct,ext_vitomati,2025-09-12,VITOR MORAES MATIAS ,27
+nct,ext_vitomati,2025-09-13,VITOR MORAES MATIAS ,13
+nct,ext_yasms,2025-09-03,YASMIN ALVES DE SOUSA,43
+nct,ext_yasms,2025-09-05,YASMIN ALVES DE SOUSA,23
+nct,ext_yasms,2025-09-06,YASMIN ALVES DE SOUSA,20
+nct,ext_yasms,2025-09-08,YASMIN ALVES DE SOUSA,31
+nct,ext_yasms,2025-09-09,YASMIN ALVES DE SOUSA,24
+nct,ext_yasms,2025-09-10,YASMIN ALVES DE SOUSA,32
+nct,ext_yasms,2025-09-12,YASMIN ALVES DE SOUSA,48
+nct,ext_yasms,2025-09-13,YASMIN ALVES DE SOUSA,12
